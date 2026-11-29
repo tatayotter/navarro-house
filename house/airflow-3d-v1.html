@@ -493,7 +493,8 @@ setTimeout(()=>tag('Window AC in louvre band (bottom 2.10)',(JX0+JX1)/2,RF+2.7,R
 const DZ1=FW+0.64, DZ0=FW+1.54;
 [[RFW,DZ0],[DZ1,-D]].forEach(([a,b])=>{B(0,0.2,RF,RF+1.0,a,b,mat.wall,L3); slopeTop(0,0.2,RF+1.0,a,b,clad);});
 B(0,0.2,RF+2.10,ruY(DZ0)-0.22,DZ0,DZ1,clad,L3);
-B(0,0.2,RF,RF+1.0,FW+4.50,RFW+0.1,mat.wall,L3);   // existing 1 m half wall along the annex edge past the room
+B(0,0.2,RF,RF+1.0,FW+5.33,RFW+0.1,mat.wall,L3);   // 1 m half wall along the annex edge past the room, connected through to column C6 (Rowil 30 Nov)
+slopeTop(0,0.2,RF+1.0,FW+5.33,RFW+0.1,clad);       // cladding above it carried on to C6, closing the covered deck's annex side (Rowil 30 Nov)
 setTimeout(()=>tag('Open stair opening 0.90',0.1,RF+2.3,(DZ0+DZ1)/2,3),0);
 // corridor: 2x2 steel + boards partition (~7 cm) at X 3.21-3.28 from Y 0.57 to 3.67, return wall at Y 0.57-0.64 behind the stair opening, room door 0.80 at Y 1.70-2.50
 {const pw=M(0xf1eee7), CH=RF+2.40;

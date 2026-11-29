@@ -1,7 +1,7 @@
 ---
 title: Rooftop room
 status: For checking
-cost: "₱161k–224k"
+cost: "₱165k–231k"
 price_source: mixed
 updated: 29 Nov 2026
 summary: "The closed room on the rooftop under the existing roof: front wall on the bedroom wall line 3.67 m from the firewall, a walled corridor from the open stair opening to the deck, and a 2.00 × 1.25 m T&B that sticks out onto the covered deck. Container-van style steel outside, insulation and painted Hardiflex inside, on a welded steel frame. Final layout, 29 Nov (late)."
@@ -30,7 +30,7 @@ One note on that drawing: its caption says the T&B sticks out "0.30" onto the de
 
 - **Front wall:** on the 2nd-floor bedroom wall/beam line, **3.67 m from the firewall**, from the T&B side wall to the annex wall (2.10 m long), on 3 courses of CHB (0.60 m) with a small tie beam. The whole front is one straight wall; the roof runs on 2.18 m past it.
 - **Room proper:** 3.21 m wide (outer wall to the corridor partition) × 3.67 m, less the T&B wet wall, plus the back corner behind the stair opening. Floor **≈ 11.8 m²**.
-- **Side walls:** on the existing 1 m concrete half walls. The annex-side wall now stops at the 3.67 m line; past it the old 1 m half wall stays open to the deck.
+- **Side walls:** on the existing 1 m concrete half walls. Past the 3.67 m line, the annex-side 1 m half wall now runs on to **column C6** with the cladding above it up to the roof (Rowil, 30 Nov), so the covered deck is closed on the annex side. The neighbour's and the annex's front half walls line up with C6.
 - **Wall build, from outside in:** charcoal container-van style corrugated steel, insulation, painted Hardiflex. All on a welded steel frame of 2×2 and 2×3 tubes at 50 cm, with no diagonal braces.
 - **Inside (suggested):** queen bed with its head on the firewall in the outer corner, a side table, storage up to 2.10 m that runs into the back corner, a wardrobe on the outer wall (2.00 to 3.30 m from the firewall), and the desk under the window. That leaves about 1.50 m clear between the bed and the T&B wall.
 
@@ -72,14 +72,14 @@ Labour is the house rule: 30–40% of materials, as a starting point for negotia
 
 | Part | Materials (₱) | Labour (₱) | Total (₱) | Source |
 |---|---|---|---|---|
-| 1. CHB walling and steel framing (mason and welder) | 36,275–38,625 | 9,000–11,500 | 45,275–50,125 | Mixed: tubes Local, rest Online |
+| 1. CHB walling and steel framing (mason and welder) | 36,975–39,725 | 9,210–11,940 | 46,185–51,665 | Mixed: tubes Local, rest Online |
 | 1b. T&B rough-in pipes, 4 bores and the vent boot (no fixtures) | 9,200–12,700 | 1,600 | 10,800–14,300 | Mixed: coring, 4″ pipe and plumber Local |
-| 2. Cladding, insulation, Hardiflex, ceiling frame (about 29.5 m² of wall, 17 m² of ceiling) | 44,700–65,000 | 8,500–13,300 | 53,200–78,300 | Online |
+| 2. Cladding, insulation, Hardiflex, ceiling frame (about 33 m² of wall incl. the deck's annex side to C6, 17 m² of ceiling) | 46,800–68,400 | 9,130–14,660 | 55,930–83,060 | Online |
 | Corridor partition, return wall and 0.80 room door (supplier-installed) | 18,000–27,000 | included | 18,000–27,000 | Online |
 | T&B wet wall 15 cm (supplier-installed) | 11,000–14,000 | included | 11,000–14,000 | Online |
-| **Build subtotal** | | | **138,275–183,725** | |
+| **Build subtotal** | | | **141,915–190,025** | |
 | Openings, supplier-installed (see below) | 22,700–40,500 | included | 22,700–40,500 | Online |
-| **Total** | | | **≈ 160,975–224,225** | |
+| **Total** | | | **≈ 164,615–230,525** | |
 
 The earlier 29 Nov layout came to about ₱145k–200k. The corridor partition, room door and wet wall add about ₱29k–41k; the smaller walls, shorter front wall, narrower window and fewer tubes take back about ₱13k–17k.
 
@@ -92,7 +92,7 @@ The earlier 29 Nov layout came to about ₱145k–200k. The corridor partition, 
 | 2×2 tubular, 1.5 mm × 6 m | 28 pcs | 16,800 | Local |
 | 2×3 tubular, 1.5 mm × 6 m (outside-wall plates, jambs, headers, window and aircon frame) | 11 pcs | 9,625 | Local |
 | Welder sundries: rods, discs, primer, angle bar, bolts into the half walls, delivery | lot | 6,450–7,600 | Online |
-| Mason: about 40 CHB (front wall 2.10 m, T&B side and street walls), wet-wall curb, cement, sand, gravel, 10 mm rebar stubs, tie-beam forms | lot | 3,400–4,600 | Online |
+| Mason: about 52 CHB (front wall 2.10 m, T&B side and street walls, the annex-side half wall carried on to C6), wet-wall curb, cement, sand, gravel, 10 mm rebar stubs, tie-beam forms | lot | 4,100–5,700 | Online |
 
 ### Phase 1b: T&B rough-in
 
