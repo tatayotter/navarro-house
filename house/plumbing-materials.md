@@ -1,9 +1,9 @@
 ---
 title: Plumbing materials
 status: Draft
-cost: "₱97k–149k materials"
+cost: "₱101k–157k materials"
 price_source: online
-updated: 20 Nov 2026
+updated: 29 Nov 2026
 summary: Material list for the plumbing plan (new septic tank under the car bay, kitchen and ground T&B on city water, car bay tank with an auto-stop inverter pump for the rest plus a crossover for water schedules, roof T&B, terrace and rooftop faucets, terrace washing machine drain). Quantities come from the plumbing layout; every price is an online estimate until a local shop quotes it.
 ---
 
@@ -17,9 +17,10 @@ See the [plumbing layout](plumbing-layout-v1.html) for where everything goes. Qu
 | Drain and vent pipes | 14,190–24,950 | Online |
 | Water supply | 13,490–23,100 | Online |
 | Tank and pump | 19,500–34,000 | Online |
-| Roof T&B and chase | 5,000–8,500 | Online |
+| Roof T&B and chase | 3,800–6,500 | Online |
+| Bedroom T&B rough-in (new) | 6,000–10,000 | Online |
 | Terrace washing machine drain | 3,500–6,500 | Online |
-| **Materials total** | **96,500–148,950** | |
+| **Materials total** | **101,300–156,950** | |
 
 ## Septic tank (2 chambers, inside about 1.20 × 2.40 m, 1.8 m deep, car-rated cover)
 
@@ -89,9 +90,24 @@ See the [plumbing layout](plumbing-layout-v1.html) for where everything goes. Qu
 | Item | Qty | Price (₱) | Source |
 |---|---|---|---|
 | Fibre-cement board + metal studs to box in the stairwell chase | lot | 1,500–2,500 | Online |
-| Waterproofing membrane for the raised T&B floor | lot | 2,000–3,500 | Online |
-| Lightweight fill for the raised floor (10–15 cm) | lot | 1,500–2,500 | Online |
-| **Subtotal** | | **5,000–8,500** | |
+| Waterproofing membrane for the T&B floor, over a 3–5 cm screed to the drain (no raised floor since 29 Nov) | lot | 2,000–3,500 | Online |
+| Cement and sand for the screed | lot | 300–500 | Online |
+| **Subtotal** | | **3,800–6,500** | |
+
+The final rooftop T&B (29 Nov) sits over the stairwell, 3.80–5.30 m from the firewall. Its WC, lavatory and floor drain go straight down through 3 cores and run in the stairwell ceiling to the stack; core V carries the vent and the water line. The pipes themselves are in the drain and water lists above.
+
+## Bedroom T&B rough-in (new, own pipes)
+
+Added 28 Nov; since 29 Nov it is no longer stacked under the rooftop T&B. Cores B1–B3 go down through the 2nd floor slab in the bedroom's outer front corner, and the drains hang in the ground floor ceiling to the stack foot. Size and fixture spots are provisional.
+
+| Item | Qty | Price (₱) | Source |
+|---|---|---|---|
+| Orange PVC sanitary S1000, 4″ × 3 m (WC line to the stack) | 2 lengths | 900–1,300 | Online |
+| 3″ and 2″ S1000 for the shower and lavatory, fittings, cleanout, pipe hangers for the ground ceiling | lot | 2,600–4,500 | Online |
+| Floor drain 75 mm, stainless | 1 | 300–800 | Online |
+| ½″ water lines off the pump riser, fittings, shut-off valve | lot | 900–1,400 | Online |
+| Waterproofing membrane and screed for the T&B floor | lot | 1,300–2,000 | Online |
+| **Subtotal** | | **6,000–10,000** | |
 
 ## Terrace washing machine drain
 
@@ -106,14 +122,14 @@ See the [plumbing layout](plumbing-layout-v1.html) for where everything goes. Qu
 
 ## Not in this list
 
-With labour and core drilling, the whole plumbing job comes to about ₱132k–213k before fixtures and tiles (online estimate).
+With labour and core drilling, the whole plumbing job comes to about ₱140k–223k before fixtures and tiles (online estimate, coring Local).
 
 
 | Item | Price (₱) | Source |
 |---|---|---|
 | Plumber and helpers: digging, septic build, trenching, pipe work, capping our lines into the old tank | 30,000–55,000 | Online |
-| Core drilling through the roof slab (service) | 2,500–4,000 | Online |
-| Fixtures: 2 toilets, 2 lavatories, 2 shower sets, kitchen faucet | to choose | |
+| Core drilling: 4 roof slab cores (3 T&B drains + V) and 3 bedroom T&B cores, ₱800 each | 5,600 | Local |
+| Fixtures: 3 toilets, 3 lavatories, 3 shower sets, kitchen faucet | to choose | |
 | Pump circuit and outlet | in the electrical plan | |
 
 ## Before buying

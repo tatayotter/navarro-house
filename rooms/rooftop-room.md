@@ -1,191 +1,137 @@
 ---
 title: Rooftop room
-status: Draft
-cost: "₱205k–344k"
-price_source: online
-updated: 18 Nov 2026
-summary: "The closed room on the rooftop under the existing shed roof, with its own T&B, a queen bed, a desk and a window aircon. Walls: 1 m concrete half wall, then container-van style steel outside and Hardiflex inside up to the roof. This page costs the walls, floor, ceiling, doors and windows, and T&B finishes."
+status: For checking
+cost: "₱145k–200k"
+price_source: mixed
+updated: 29 Nov 2026
+summary: "The closed room on the rooftop under the existing roof: 4.18 × 4.50 m from the firewall, with its own T&B that sticks out onto the covered deck. Walls are container-van style steel outside, insulation, and painted Hardiflex inside, on a welded steel frame. Final layout, 29 Nov."
 ---
 
-All prices are online estimates (Sept–Nov 2026) and need local quotes. Sizes are provisional until the site measurements on 19 Nov: room about **4.4 m wide × 5.9 m deep**, walls up to the roof (about 2.65 m at the front, about 3.0 m at the back).
+**Final layout (29 Nov).** This replaces the earlier drafts: the 4.4 × 5.9 m room, the 4.70 × 3.18 room, the front slider, the aircon sleeve and the raised T&B floor are all gone. Measurements from the site on 29 Nov; anything marked "to measure" is still assumed.
 
-## Walls: decided
+![Whole rooftop to scale: room, T&B, columns and roof edge](img/whole-rooftop-to-scale-29nov.png)
 
-**A 1 m concrete half wall all round, with a framed wall above it up to the roof:** container-van style steel outside, insulation in between, painted Hardiflex inside, all on a light steel frame. Decided 18 Nov.
+## The rooftop as measured (29 Nov)
 
-Above the half wall, from the outside in:
+- **Slab:** 4.40 m wide, outer face to outer face. Nearly flat, and it puddles.
+- **Roof:** the existing roof covers **5.85 m from the firewall** toward the street. Its underside falls about 6 cm per metre.
+- **Columns:**
+  - **C1:** firewall corner, outer side, 3.10 m above the roof floor (2.10 above the 1 m half wall).
+  - **C3:** outer side, on the master-bedroom front-wall line about 3.67 m from the firewall, 2.87 m high.
+  - **C4:** firewall corner, annex side.
+  - **C6:** annex side, 5.33 m from C4 (inner faces).
+  - **C7:** a short stub with no roof in the front-outer corner.
+  - **S1:** a red steel post holding the roof beyond the annex half wall, on the neighbour's side (spot to measure).
+  - There is no middle column on either side.
 
-1. **Container-van style steel wall:** pre-painted steel sheets in a deep trapezoidal corrugation (the container-van look), about 0.4–0.5 mm, laid vertically and screwed to the frame. No outside painting. Real container-gauge steel (about 1.6 mm, welded) would be several times heavier and costlier, so this uses the look, not the gauge.
-2. **Insulation core:** 50 mm foil-faced rockwool or glasswool between the frame members, foil toward the steel to reflect heat. Every wall is insulated, including the sun-facing front (SW), outer side and back.
-3. **Frame:** light steel studs or C-purlins at 60 cm, fixed to the columns, a steel angle bolted on top of the half wall, and the purlins at the top.
-4. **Inside:** 6 mm Hardiflex, joints taped, puttied and painted. In the T&B: 12 mm fibre-cement board, waterproofed and tiled (see T&B build below).
+## The room
 
-![Wall cut-through and top view of the rooftop room walls](rooftop-wall-diagram.png)
+- **Size:** 4.18 × 4.50 m inside, starting at the firewall. The front wall sits 1.35 m behind the roof edge, which keeps out wind-driven rain coming in at about 30°.
+- **Side walls:** on the existing 1 m concrete half walls.
+- **Front wall:** on 3 courses of CHB (0.60 m) with a small tie beam.
+- **Wall build, from outside in:** charcoal container-van style corrugated steel, insulation, painted Hardiflex. All on a welded steel frame of 2×2 and 2×3 tubes at 50 cm, with no diagonal braces.
+- **Stair door:** 0.90 m on the annex-side wall, 0.64 m from the firewall, swinging in (unchanged).
+- **Inside (suggested):** queen bed with its head on the firewall in the outer corner, a side table and 1.20 m of storage beside it, a wardrobe on the outer wall between the bed and the T&B, and the desk under the front window. That leaves about 1.82 m clear in front of the bed.
 
-**The 1 m half wall:**
+![Rooftop room top view with dimensions and suggested furniture](img/rooftop-room-plan-29nov.png)
 
-- **Back and outer side:** use the existing concrete parapets. Patch and skim-coat the inside face, then paint.
-- **Front wall and door wall on the annex side (confirmed 18 and 20 Nov):** there's no parapet on these lines, so a new 1 m half wall in 4″ CHB, plastered both sides, goes on both (about 8 m, leaving out the slider and door openings). The look is the same all round and floor-level water never reaches the steel frame.
-- **Top of the half wall:** a steel flashing cap over the joint, so rain running down the steel never gets into the top of the concrete.
+![Front wall seen from the deck](img/front-wall-modern-29nov.png)
 
-**Other details:**
+### Front wall, from the T&B side
 
-- **Top:** stops at the red steel purlins with a flashing that lets the roof move.
-- **Weight:** framed walls about 20 kg per m² (about 0.7 t in all). The new CHB half walls add about 1.6 t.
-- **Hanging things:** Hardiflex alone won't hold heavy items. Mark the stud lines, or add plywood backing behind the desk, TV and storage-wall positions before boarding. Below 1 m you can drill straight into the concrete.
-
-## How the walls compared
-
-For about 43 m² of new outside wall.
-
-| | CHB 4″, plastered | AAC lightweight block | Fibre-cement both sides on steel studs | Container-van steel + insulation + Hardiflex (chosen) |
-|---|---|---|---|---|
-| Weight per m² | ~200 kg | ~90 kg | ~28 kg | ~20 kg |
-| Total wall weight | ~8.6 t | ~3.9 t | ~1.2 t | ~0.9 t |
-| Heat | Poor: soaks up sun, warms the room at night | Good | Very good with insulation | Very good: foil faces the sun |
-| Time to build | 2–3 weeks | 1.5–2 weeks | About 1 week | About 1 week |
-| Source | Online | Online | Online | Online |
-
-## Cost by section
-
-| Section | Low (₱) | High (₱) | Source |
+| Opening | Size | Height | Notes |
 |---|---|---|---|
-| Walls: half walls, framed walls above (container-van steel, insulation, Hardiflex), T&B walls, paint | 84,550 | 130,250 | Online |
-| Floor (porcelain tiles) | 16,500 | 28,700 | Online |
-| Ceiling with vents | 21,000 | 33,000 | Online |
-| Doors and windows | 34,500 | 62,000 | Online |
-| T&B waterproofing, tiles, fixtures | 29,650 | 58,900 | Online |
-| **Total before contingency** | **186,200** | **312,850** | |
-| **With 10% contingency** | **204,820** | **344,135** | |
+| Jalousie, black aluminium, top to bottom | 1.10 × 1.30 | sill 0.80, head 2.10 | Sill just above desk height |
+| Louvre band holding the window aircon | 1.10 × 0.40 | bottom 2.10 | Same black frame as the jalousie; the aircon blows out under the 1.35 m of roof |
+| Front door, tanguile | 0.90 × 2.10 | head 2.10 | In a 4 cm wood jamb, right beside the annex-side wall (C4–C6) |
 
-**Not included:** the window aircon unit (about ₱18,000–26,000 for a 1 HP inverter, Online), bed, desk and storage-wall carpentry, wiring and the T&B exhaust fan (on the [electrical materials page](../house/electrical-materials.html)), pipes, core drilling and the raised T&B floor (on the [plumbing materials page](../house/plumbing-materials.html)), and engineer fees.
+Every head sits on one 2.10 line. The look: black aluminium frames, clear glass (no frosted glass anywhere), charcoal steel on the room, a warm tanguile door, and the T&B box clad in light flat sheet so it reads as its own volume.
 
-## Walls
+## Rooftop T&B
 
-The framed wall above the 1 m half walls covers about 35 m² after the door, slider and window openings.
+![Rooftop T&B final layout](img/tb-final-layout-29nov.png)
 
-| Item | Qty | Low (₱) | High (₱) | Source |
+- **Size and spot:** 1.80 × 1.50 m inside, in the outer front corner, straddling the front wall: 0.70 m inside the room line and 0.80 m out on the covered deck (3.80 to 5.30 m from the firewall).
+- **Door:** 0.70 m, entered from the deck on the T&B's side wall. It swings in, over a 5 cm lip.
+- **Fixtures:** WC on the back wall (centre 0.40 m from the outer wall), lavatory beside it on the same wall, shower 0.90 × 0.80 m in the street-outer corner with one 75 mm floor drain. No glass screen.
+- **Floor:** a 3–5 cm screed falling to the drain, then waterproofing and tiles. No raised floor.
+- **Air and light:** a high jalousie ribbon 1.20 × 0.30 m (2.10 to 2.40) on the street face, and an exhaust fan high on the outer wall.
+- **Pipes:** the WC (110 mm), lavatory (50 mm) and floor drain (75 mm) each go through their own core in the roof slab and drop into the stairwell ceiling below, then to the stack in the stairwell corner. A fourth core on top of the stack, against the T&B's street wall, carries the vent and the water line. Water lines run in the T&B back wall. Details on the [plumbing layout](../house/plumbing-layout-v1.html).
+- **Bedroom T&B below:** the master bedroom's new T&B is no longer stacked under this one. It has its own pipes, on the bedroom wall near the stairs.
+
+## Framing
+
+![Wall framing, wall by wall](img/wall-framing-per-wall-28nov.png)
+
+Seven walls (firewall, stair-door wall, front wall, outer wall, and the T&B's street face, side wall and back wall): about 172 m of 2×2 (32 lengths of 6 m) and about 65 m of 2×3 (12 lengths), each with 10% waste. Studs and girts every 50 cm, no diagonal braces.
+
+## Cost
+
+Labour is the house rule: 30–40% of materials, as a starting point for negotiating. The openings are supplier-installed, so they get no labour markup.
+
+| Phase | Materials (₱) | Labour (₱) | Total (₱) | Source |
 |---|---|---|---|---|
-| New 1 m CHB half walls, plastered both sides, front wall and door wall, dowelled to the slab | ~8 m² | 10,500 | 14,800 | Online |
-| Existing parapets (back, outer side): patch and skim coat inside; paint all half walls (primer + paint) and labour | ~27 m² | 6,400 | 10,350 | Online |
-| Light steel frame (studs or C-purlins at 60 cm), angles on the half walls, frames around openings | 35 m² | 8,750 | 14,000 | Online |
-| Container-van style corrugated steel sheet, pre-painted, 0.4–0.5 mm (with laps and waste) | 40 m² | 14,000 | 22,000 | Online |
-| Breathable wrap behind the steel | 35 m² | 1,750 | 3,150 | Online |
-| Insulation 50 mm, foil-faced rockwool or glasswool | 35 m² | 4,200 | 7,700 | Online |
-| Hardiflex 6 mm inside (with waste) | 38.5 m² | 7,150 | 9,650 | Online |
-| Flashings (incl. half-wall caps), corner trims, screws, joint tape, compound, sealant | 35 m² | 5,950 | 9,750 | Online |
-| Labour (frame, steel, insulation, boards) | 35 m² | 14,000 | 21,000 | Online |
-| T&B inner walls: 3 courses of 4″ CHB (about 60 cm), plastered | ~1.6 m² | 1,800 | 2,500 | Online |
-| T&B inner walls above the block: steel studs, 12 mm fibre-cement both sides, labour | ~4.7 m² | 3,750 | 5,200 | Online |
-| T&B outer walls above the 1 m half wall: 12 mm fibre-cement instead of Hardiflex on the inside face | ~4.6 m² | 1,000 | 1,600 | Online |
-| T&B door frame, head and step curb | lot | 800 | 1,200 | Online |
-| Hardiflex paint: putty, primer, latex, and painting labour | ~41 m² | 4,500 | 7,350 | Online |
-| **Subtotal** | | **84,550** | **130,250** | |
+| 1. CHB walling and steel framing (mason and welder) | 41,750–45,000 | 10,000–13,000 | 51,750–58,000 | Mixed: tubes Local, rest Online |
+| 1b. T&B rough-in pipes and 3 cores (no fixtures) | 7,900–10,900 | 1,600 | 9,500–12,500 | Mixed: coring, 4″ pipe and plumber Local |
+| 2. Cladding, insulation, Hardiflex, ceiling frame | 51,000–74,000 | 9,500–14,800 | 60,500–88,800 | Online |
+| **Build subtotal** | **100,650–129,900** | **21,100–29,400** | **121,750–159,300** | |
+| Openings, supplier-installed (see below) | 23,000–41,000 | included | 23,000–41,000 | Online |
+| **Total** | | | **≈ 144,750–200,300** | |
 
-Inside the T&B, the concrete at the bottom and the fibre-cement above are waterproofed and tiled (see below).
+**Local prices used:** 2×2 tubular ₱600, 2×3 tubular ₱875, 4″ orange S1000 pipe ₱450, coring ₱800 per core, plumber ₱1,600, rods ₱200 per box, primer ₱550.
 
-## T&B build
+### Phase 1: mason and welder
 
-About 1.6 × 1.7 m, in the front corner on the outer side. Shower in the front-outer corner (diagonal from the door, no glass screen), toilet on the outer wall, lavatory on the front wall by the door.
+| Item | Qty | Price (₱) | Source |
+|---|---|---|---|
+| 2×2 tubular, 1.5 mm × 6 m | 32 pcs | 19,200 | Local |
+| 2×3 tubular, 1.5 mm × 6 m (outside-wall plates, jambs, headers, window and aircon frame) | 12 pcs | 10,500 | Local |
+| Welder sundries: rods, discs, primer, angle bar, bolts into the half walls, delivery | lot | 6,450–7,600 | Online |
+| Mason: about 62 CHB (front wall and three T&B walls, 7.5 m run), cement, sand, gravel, 10 mm rebar stubs, tie-beam forms | lot | 5,600–7,700 | Online |
 
-**Walls: concrete at the bottom, framed fibre-cement above** (decided 20 Nov). This keeps the slab load down:
+### Phase 1b: T&B rough-in
 
-- **Two outer walls (front and outer side):** the room's 1 m concrete half wall, then the steel frame above. Container-van steel outside, 12 mm fibre-cement inside instead of Hardiflex.
-- **Two inner walls (toward the room):** **3 courses of 4″ hollow block** (about 60 cm, so about 45 cm above the raised T&B floor), then a steel frame with 12 mm fibre-cement on both sides up to the ceiling.
-- Every wet face gets the waterproofing membrane, then tiles, all the way up to the ceiling. The concrete at the bottom keeps the steel and board edges out of any standing water.
-- **Weight:** the T&B walls come to about 0.9 t, against about 2.4 t for full-height block.
+| Item | Qty | Price (₱) | Source |
+|---|---|---|---|
+| Coring: WC 110, lavatory 50, floor drain 75 | 3 | 2,400 | Local |
+| 4″ S1000 pipe, WC down the stairwell to the ground run | 3 lengths | 1,350 | Local |
+| 3″ and 2″ S1000, fittings, 75 mm floor drain, cleanout, ½″ blue PVC water lines and fittings | lot | 4,150–7,150 | Online |
+| Plumber | 1 | 1,600 | Local |
 
-**Floor, from the slab up:**
+The fourth core (vent and water) and the small electrical core beside it are on the plumbing and electrical plans: ₱800 each (Local).
 
-1. Keep the existing roof waterproofing on the slab; patch it where the pipes go through.
-2. Raised floor: about 10–15 cm of lightweight fill and screed (it hides the pipes and gives the fall). This is on the plumbing page.
-3. Slope the screed 1–2% toward the floor drain in the shower corner. The shower zone sits 2–3 cm lower than the rest of the T&B.
-4. Waterproofing membrane over the whole floor, 30 cm up the walls, and full height (about 2.1 m) on the two shower walls. Collars around every pipe.
-5. Flood test for 24–48 hours, then tile.
-6. Step-up curb at the door, so water can't run into the room.
+### Openings
 
-**Pipes:**
+| Item | Size | Price (₱) | Source |
+|---|---|---|---|
+| Room jalousie, black aluminium | 1.10 × 1.30, sill 0.80 | 6,500–10,000 | Online |
+| Louvre band holding the window aircon | 1.10 × 0.40 | 2,500–4,500 | Online |
+| T&B jalousie ribbon, high | 1.20 × 0.30 | 2,000–3,500 | Online |
+| T&B door | 0.70 × 2.10 | 4,000–8,000 | Online |
+| Front door, tanguile, in a 4 cm wood jamb (carpentry) | 0.90 × 2.10 | 8,000–15,000 | Online (get a Local quote) |
 
-- **Drains:** the T&B sits above the old stairwell, so the toilet, floor drain and lavatory run under the raised floor to the 100 mm stack in the stairwell corner. One core hole through the roof slab, and the stack goes down the stairwell chase to the new septic tank. A vent pipe goes up through the roof.
-- **Water:** a ½″ PPR line comes up the same stairwell chase from the car-bay tank and pump. It has a shut-off valve inside the T&B, and the rooftop faucet outside the front wall tees off it.
-- **Steam:** the exhaust fan sits high on a wall near the shower (on the electrical page).
+**Not in this total:** T&B fixtures and tiles, floor tiles, the ceiling boards (the frame is in Phase 2; the boards go with the one ceiling crew), paint, the window aircon unit (about ₱18,000–26,000 for a 1 HP inverter, Online), wiring (electrical plan), the stair door (already counted), and the bedroom T&B. The 18 Nov estimates for the finishes still hold as a guide: room floor tiles ₱16,500–28,700, T&B waterproofing, tiles and fixtures ₱29,650–58,900 (both Online).
 
-| Item | Qty | Low (₱) | High (₱) | Source |
-|---|---|---|---|---|
-| Waterproofing membrane: floor, full height on the shower walls, 30 cm up the other walls, pipe collars | ~9 m² | 3,000 | 5,500 | Online |
-| Tiles: anti-slip floor + full-height walls (17 m² + 10%) | 19 m² | 6,650 | 13,300 | Online |
-| Tile adhesive and grout | lot | 2,200 | 2,800 | Online |
-| Tiler labour | 17 m² | 6,000 | 8,500 | Online |
-| Toilet | 1 | 5,000 | 12,000 | Online |
-| Lavatory and faucet | 1 | 2,500 | 6,000 | Online |
-| Shower set | 1 | 2,500 | 7,000 | Online |
-| Floor drain, mirror, holders | lot | 1,800 | 3,800 | Online |
-| **Subtotal** | | **29,650** | **58,900** | |
+## Wiring (summary)
 
-Use a flexible tile adhesive on the fibre-cement. Flood-test the T&B floor for 24–48 hours after waterproofing and before tiling, because a leak here drips into the living room below.
+All pending the electrician. Full list on the [electrical layout](../house/electrical-layout-v1.html).
 
-## Floor
-
-The roof slab slopes slightly toward its drains. Tiles laid with tile adhesive can follow that slope, so no heavy levelling screed is needed. SPC (like the bedroom) would need the slab levelled first, which adds weight and cost. Keep the existing waterproofing intact under the tiles.
-
-| Item | Qty | Low (₱) | High (₱) | Source |
-|---|---|---|---|---|
-| 60×60 matte porcelain tiles (21 m² + 10% waste) | 24 m² | 8,400 | 16,800 | Online |
-| Tile adhesive and grout | lot | 2,800 | 3,500 | Online |
-| Tiler labour | 21 m² | 5,300 | 8,400 | Online |
-| **Subtotal** | | **16,500** | **28,700** | |
-
-## Ceiling
-
-The roof is already insulated. The ceiling leaves an air gap under it, with a louvred vent at each end so hot air escapes.
-
-| Item | Qty | Low (₱) | High (₱) | Source |
-|---|---|---|---|---|
-| Gypsum board on metal furring (moisture-resistant board in the T&B) | 24 m² | 13,000 | 20,000 | Online |
-| Ceiling labour | 24 m² | 6,000 | 9,000 | Online |
-| Aluminium louvre vents above the ceiling, front and back | 2 | 2,000 | 4,000 | Online |
-| **Subtotal** | | **21,000** | **33,000** | |
-
-Optional: 50 mm insulation on top of the ceiling boards, about ₱3,600–6,000 (Online).
-
-## Doors and windows
-
-Each opening gets a steel frame (costed under the walls).
-
-| Item | Size | Low (₱) | High (₱) | Source |
-|---|---|---|---|---|
-| Aluminium sliding door, black, 6 mm tempered glass | 1.3 × 2.1 m | 18,000 | 30,000 | Online |
-| Room door from the stair landing, weatherproof (WPC or uPVC) with jamb and lockset | 0.8 × 2.1 m | 8,500 | 16,500 | Online |
-| T&B door, PVC or WPC with jamb | 0.7 × 2.1 m | 3,500 | 7,000 | Online |
-| T&B awning window, clear glass (privacy by curtain) | 0.9 × 0.45 m | 3,000 | 5,500 | Online |
-| Framed opening and bracket for the window aircon | 1 | 1,500 | 3,000 | Online |
-| **Subtotal** | | **34,500** | **62,000** | |
-
-Laminated glass on the slider for typhoons adds about ₱4,000–7,000 (Online). The room door faces the open-air stair, so it must be a waterproof type, not a plain wooden door.
+- **Feed:** up through a small core in the roof slab where the T&B's street wall stands, then up inside that wall to a junction box above the T&B ceiling.
+- **Window aircon:** in the louvre band, with its outlet beside it at about 2.3 m. Same dedicated circuit as before.
+- **T&B:** IP light and an exhaust-fan outlet, switch outside on the front wall beside the T&B door.
+- **Covered deck:** one downlight under the eave over the walkway, and a weatherproof socket on the front wall.
+- **Room:** 2 ceiling lights, 4 sockets (desk, bed head, outer wall by the wardrobe, annex wall).
 
 ## For the engineer
 
-The walls attaching to the roof columns and the slab load are already approved. Please check these details:
-
-1. **Slab load: confirmed OK (18 Nov).** The slab takes the new load: framed walls ~0.7 t, new CHB half walls ~1.6 t, T&B walls ~0.9 t (3-course block + framed fibre-cement, 20 Nov), floor tiles ~0.6 t, raised T&B floor ~0.6–0.9 t, ceiling ~0.3 t.
-2. **Bottom anchoring.** The steel frame bolts onto the top of the half walls (1 m all round). Confirm the anchor type into the old parapets (are they reinforced, and strong enough to hold a 2 m wall above them in typhoon wind?), and how the new CHB half walls are dowelled to the slab without breaking the roof waterproofing.
-3. **Top connection.** The walls stop at the red steel purlins. The roof moves in typhoon winds, so the top fixing should allow movement while still holding the wall against wind.
-4. **Typhoon wind on the walls.** Confirm the frame member size and spacing, the cladding screw spacing, and the fixing of the frame to the columns, especially on the long annex-side wall.
-5. **Slab openings and drains.** Core holes for the T&B pipes, and any existing roof drain inside the room's footprint (move it or keep it as a floor drain).
-6. **T&B corner.** Rowil is still concerned about slab load here: confirm the slab at the T&B corner carries the walls (~0.9 t), the raised floor and tiles (~0.6–0.9 t) and a full shower. Also: rebar dowels for the 3-course block, how the frame fixes on top of it, and that the stack core is clear of the stairwell beams.
-
-## To measure on 19 Nov
-
-- Room front wall to back wall, and inside width.
-- Roof height at the front and back of the room (sets the steel sheet lengths).
-- Slab slope: how much the floor drops from back to front (sets tile vs SPC).
-- Where the roof drains are, and whether any fall inside the room.
+- Mark each core in the roof slab clear of beams and rebar.
+- The front wall and the T&B walls stand on 3 courses of CHB on the roof slab.
 
 ## Order of work
 
-1. Engineer check, then build the new half walls, the T&B block courses and the T&B floor.
-2. Plumbing rough-in and waterproofing; flood test.
-3. Steel frame on the half walls, container-van steel outside, flashing caps, trims and opening frames.
-4. Wiring and boxes inside the frame, insulation, backing boards, then Hardiflex.
-5. Doors, windows, aircon frame; ceiling and vents.
-6. Tiles (T&B, then room floor), half-wall and Hardiflex paint, fixtures.
+1. Mason lays the 3 CHB courses and tie beam on the front wall and the T&B walls, with rebar stubs for the welder.
+2. Coring, then the plumber's T&B rough-in (pipes capped until the fixtures).
+3. Welder builds the frame on the half walls and the tie beam.
+4. Steel cladding outside, wiring and boxes in the frame, insulation, Hardiflex inside, ceiling frame.
+5. Jalousie, louvre band, T&B ribbon and doors, all in one go with the rest of the house's glass and doors.
+6. T&B screed, waterproofing and flood test, tiles, then fixtures.

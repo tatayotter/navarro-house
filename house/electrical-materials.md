@@ -1,13 +1,15 @@
 ---
 title: Electrical materials
 status: Draft
-cost: "₱121k–₱192k"
+cost: "₱123k–₱195k"
 price_source: online
-updated: 20 Nov 2026
+updated: 29 Nov 2026
 summary: Material list for rewiring the whole house to the electrical plan, with quantities counted from the layout. Materials only; labour, permit and appliances are not included.
 ---
 
 All prices are online estimates (Nov 2026) and need local quotes. Quantities are counted from the [electrical layout](electrical-layout-v1.html) and include some waste. The engineer sets the final wire sizes, breakers and main breaker; the draft load calculation is on the [sign-off page](electrical-signoff.html). Treat this as a budget, not a shopping list.
+
+**29 Nov update:** the final rooftop room moves the window aircon outlet to about 2.3 m beside the louvre band, swaps the outside wall light for an eave downlight, re-places the room sockets, and brings the rooftop feed up through a small slab core at the rooftop T&B (electrician to confirm). The new bedroom T&B adds one IP light and one exhaust fan.
 
 ## Cost by section
 
@@ -17,11 +19,11 @@ All prices are online estimates (Nov 2026) and need local quotes. Quantities are
 | Wire (THHN, copper) | 40,075 | 53,375 | Online |
 | Conduit and boxes | 16,950 | 27,100 | Online |
 | Switches and outlets | 14,200 | 22,970 | Online |
-| Lights and fans | 12,730 | 25,650 | Online |
+| Lights and fans | 14,080 | 28,300 | Online |
 | Network | 2,040 | 3,350 | Online |
 | Sundries | 2,000 | 3,500 | Online |
-| **Total before contingency** | **110,395** | **174,745** | |
-| **With 10% contingency** | **121,435** | **192,220** | |
+| **Total before contingency** | **111,745** | **177,395** | |
+| **With 10% contingency** | **122,920** | **195,135** | |
 
 **Not included:** labour, the electrical permit and inspection, the meter or service drop from the power company, the bedroom aircon, the roof window aircon, the water pump, the washing machine, the induction cooktop, the router and mesh units, stand and wall fans, and the living room ceiling fan.
 
@@ -33,7 +35,7 @@ All prices are online estimates (Nov 2026) and need local quotes. Quantities are
 |---|---|
 | Circuits | 15 (2 lighting, outlets by area, bedroom aircon, roof window aircon, induction, water pump, terrace washer) |
 | General outlets | 31, plus dedicated outlets for the aircons, fridge, hood, induction, water pump and terrace washer |
-| Ceiling lights | 20, plus 5 smart pendants and 1 motion-sensor under-cabinet strip |
+| Ceiling lights | 21 (bedroom T&B added 29 Nov), plus 5 smart pendants and 1 motion-sensor under-cabinet strip |
 | Smart switch plates | 12 (4 one-gang, 7 two-gang, 1 three-gang = 21 gangs) |
 | Network | Router at the 2nd-floor counter, 3 wired mesh nodes |
 
@@ -94,13 +96,13 @@ All prices are online estimates (Nov 2026) and need local quotes. Quantities are
 | Item | Qty | Low (₱) | High (₱) | Source |
 |---|---|---|---|---|
 | 15 W+ LED ceiling light (downlight or panel) | 16 | 4,480 | 8,800 | Online |
-| IP-rated LED ceiling light (2 T&Bs, outside, landing) | 4 | 1,800 | 3,400 | Online |
+| IP-rated LED ceiling light (3 T&Bs, deck eave downlight, landing) | 5 | 2,250 | 4,250 | Online |
 | Pendant cord sets for E27 (5) | 5 | 1,500 | 3,500 | Online |
 | Smart E27 bulbs for the pendants | 5 | 1,750 | 3,250 | Online |
 | Under-cabinet LED strip with driver (kitchen) | 1 | 900 | 1,800 | Online |
 | Motion sensor for the counter strip (Tuya PIR or wired PIR switch) | 1 | 500 | 1,300 | Online |
-| Exhaust fans (ground T&B and roof T&B) | 2 | 1,800 | 3,600 | Online |
-| **Subtotal** | | **12,730** | **25,650** | |
+| Exhaust fans (ground, bedroom and roof T&Bs) | 3 | 2,700 | 5,400 | Online |
+| **Subtotal** | | **14,080** | **28,300** | |
 
 ### Network
 

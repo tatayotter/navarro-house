@@ -3,9 +3,11 @@ title: Master bedroom
 status: Planned
 cost: "≈ ₱167k with buffer"
 price_source: online
-updated: 19 Nov 2026
+updated: 29 Nov 2026
 summary: About 418 × 367 cm (15.3 m²) on the 2nd floor, sleeping 2 adults, 2 teens and 1 infant. Prep is mostly DIY, with hired help for masonry, the self-levelling pour, electrical and the double wall.
 ---
+
+> **New 28–29 Nov: the bedroom gets its own T&B.** About 1.80 × 1.50 m in the outer front corner, against the bedroom's front wall on the stairwell side; the bedroom door stays at the annex end. Door 0.70 on the T&B's inner wall near the back, WC and lavatory on the back wall, shower in the front-outer corner. It has its **own pipes** (it is not stacked under the rooftop T&B): 3 cores down through the 2nd floor slab, drains hung in the ground floor ceiling to the stack in the stairwell, water off the pump riser. A 3–5 cm screed to the drain, no raised floor. It takes the corner where the wardrobe was drawn, so the wardrobe needs a new spot. Its rough-in, tiles and fixtures are costed in the [plumbing materials](../house/plumbing-materials.html) and the [build sequence](../house/build-sequence.html) (estimated like the rooftop T&B until measured), not in the total below. Light and exhaust fan: [electrical layout](../house/electrical-layout-v1.html).
 
 ## Cost
 

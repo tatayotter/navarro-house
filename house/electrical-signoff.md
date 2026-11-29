@@ -3,7 +3,7 @@ title: Electrical plan for sign-off
 status: For checking
 cost: ""
 price_source: online
-updated: 20 Nov 2026
+updated: 29 Nov 2026
 summary: The electrical design set for a licensed Professional Electrical Engineer (PEE) to check, correct and sign before wiring starts. Single-line diagram, load schedule, demand calculation, panel schedule and the device layout, following Philippine Electrical Code (PEC) conventions.
 ---
 
@@ -34,18 +34,18 @@ All conductors are copper THHN/THWN-2 in PVC conduit (UV-rated or IMC where expo
 | Ckt | Description | Serves | Outlets | VA | Amps | Breaker | Conductors | Conduit | Length (m) | Volt drop |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Lighting, ground floor | Car bay (2), outside front, dining + pendant, stair, kitchen (2) + motion-sensor counter strip, T&B light + exhaust fan | – | 230 | 1.0 | 15 A, 2P | 2 × 2.0 mm² + 2.0 mm² G | 20 mm | 25 | 0.2% |
-| 2 | Lighting, 2nd floor | Terrace, living (3) + 2 pendants + ceiling fan, annex stair, bedroom (2) + 2 bedside pendants + exhaust fan | – | 300 | 1.3 | 15 A, 2P | 2 × 2.0 mm² + 2.0 mm² G | 20 mm | 25 | 0.3% |
-| 3 | Lighting, rooftop | Roof room (2), roof T&B light + exhaust fan, stair landing, outside WP light | – | 140 | 0.6 | 15 A, 2P RCBO 30 mA | 2 × 2.0 mm² + 2.0 mm² G | 20 mm | 40 | 0.2% |
+| 2 | Lighting, 2nd floor | Terrace, living (3) + 2 pendants + ceiling fan, annex stair, bedroom (2) + 2 bedside pendants + exhaust fan, bedroom T&B light + exhaust fan | – | 340 | 1.3 | 15 A, 2P | 2 × 2.0 mm² + 2.0 mm² G | 20 mm | 25 | 0.3% |
+| 3 | Lighting, rooftop | Roof room (2), roof T&B light + exhaust fan, stair landing, deck eave downlight | – | 140 | 0.6 | 15 A, 2P RCBO 30 mA | 2 × 2.0 mm² + 2.0 mm² G | 20 mm | 40 | 0.2% |
 | 4 | Kitchen counter (small appliance) | 4 counter outlets (incl. bar counter) + high wall-fan outlet | 5 | 1,500 | 6.5 | 20 A, 2P RCBO 30 mA | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 15 | 0.4% |
 | 5 | Fridge + range hood | Fridge outlet (1.0–1.2 m) + hood outlet (1.9 m) | 2 | 400 | 1.7 | 20 A, 2P | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 15 | 0.1% |
 | 6 | Induction cooktop | Built-in 2-burner induction, 30 A outlet/isolator | 1 | 3,500 | 15.2 | 30 A, 2P | 2 × 5.5 mm² + 3.5 mm² G | 25 mm | 15 | 0.7% |
 | 7 | Outlets, ground floor | Car bay (1 WP + 1), dining (2) | 4 | 720 | 3.1 | 20 A, 2P RCBO 30 mA | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 20 | 0.3% |
 | 8 | Outlets, living + terrace | Living (8, incl. TV wall and sofa USB) + terrace (1) | 9 | 1,620 | 7.0 | 20 A, 2P | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 25 | 0.8% |
 | 9 | Living pantry counter (small appliance) | 3 counter outlets, router/ONT | 3 | 1,500 | 6.5 | 20 A, 2P | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 25 | 0.7% |
-| 10 | Outlets, master bedroom | 5 outlets (bedsides with USB, desk, wardrobe) | 5 | 900 | 3.9 | 20 A, 2P | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 30 | 0.5% |
+| 10 | Outlets, master bedroom | 5 outlets (bedsides with USB, desk, outer wall behind the new T&B) | 5 | 900 | 3.9 | 20 A, 2P | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 30 | 0.5% |
 | 11 | Aircon, master bedroom | 1.5 HP inverter split, outlet at 2.0 m | 1 | 1,800 | 7.8 | 20 A, 2P | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 30 | 1.1% |
 | 12 | Outlets, rooftop | Roof room (4) + outside WP (1) | 5 | 900 | 3.9 | 20 A, 2P RCBO 30 mA | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 40 | 0.7% |
-| 13 | Aircon, roof room | Window-type aircon (assumed 1.0 HP), outlet at 1.8 m | 1 | 1,200 | 5.2 | 20 A, 2P RCBO 30 mA | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 40 | 0.9% |
+| 13 | Aircon, roof room | Window-type aircon (assumed 1.0 HP) in the front-wall louvre band, outlet at 2.3 m | 1 | 1,200 | 5.2 | 20 A, 2P RCBO 30 mA | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 40 | 0.9% |
 | 14 | Water pump | 0.5 HP constant-pressure inverter pump, WP outlet at 1.2 m by the tank | 1 | 750 | 3.3 | 20 A, 2P RCBO 30 mA | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 5 | 0.1% |
 | 15 | Washing machine, terrace | Dedicated IP44 outlet at 1.2 m beside the washer tray | 1 | 1,000 | 4.3 | 20 A, 2P RCBO 30 mA | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 25 | 0.5% |
 

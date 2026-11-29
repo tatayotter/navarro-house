@@ -3,11 +3,13 @@ title: Rooftop door opening and back and left wall cladding
 status: Planned
 cost: "₱39k–64k with labour"
 price_source: online
-updated: 22 Nov 2026
+updated: 29 Nov 2026
 summary: "The next two rooftop jobs after the steel stair (due about 28 Nov): the door opening at the stair's left turn, then the outside steel cladding on the back firewall and the left side wall. Drawings with measurements, materials list with quantities and costs, labour at 30–40% of materials. Sizes come from the 3D model until the rooftop is measured."
 ---
 
 All prices are online estimates (Nov 2026). Get local prices before buying and change the tag to Local when you have a receipt. Measure on site first: the quantities here use the 3D model's sizes.
+
+> **Update 29 Nov (final rooftop room):** the room is now 4.18 × 4.50 m from the firewall, and its T&B box sticks out to 5.30 m on the outer side. So the left (outer) wall runs from the firewall to the T&B's street face, about **5.30 m** (not 6.0), from about 2.10 m above the half wall at the firewall down to about 1.78 m at the T&B end. The stair door is now **0.90 m, 0.64 m from the firewall**, so the rough opening is about 1.01 m. The quantities below still use the old sizes; the itemised cladding for the whole room (about 34 m²) is on the [rooftop room page](../rooms/rooftop-room.html), so don't count this job on top of it.
 
 ## What the two jobs are
 
