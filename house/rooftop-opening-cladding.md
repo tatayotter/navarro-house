@@ -9,7 +9,9 @@ summary: "The next two rooftop jobs after the steel stair (due about 28 Nov): th
 
 All prices are online estimates (Nov 2026). Get local prices before buying and change the tag to Local when you have a receipt. Measure on site first: the quantities here use the 3D model's sizes.
 
-> **Update 29 Nov (final rooftop room):** the room is now 4.18 × 4.50 m from the firewall, and its T&B box sticks out to 5.30 m on the outer side. So the left (outer) wall runs from the firewall to the T&B's street face, about **5.30 m** (not 6.0), from about 2.10 m above the half wall at the firewall down to about 1.78 m at the T&B end. The stair door is now **0.90 m, 0.64 m from the firewall**, so the rough opening is about 1.01 m. The quantities below still use the old sizes; the itemised cladding for the whole room (about 34 m²) is on the [rooftop room page](../rooms/rooftop-room.html), so don't count this job on top of it.
+> **Update 29 Nov late (final rooftop room):** the room front moved back to the bedroom wall line (3.67 m) with a walled corridor, and the T&B is now 2.00 × 1.25 m with its street face at 4.88 m. So the left (outer) wall now runs from the firewall to about **4.88 m**. The stair door is gone: the opening stays an **open stair opening 0.90 m wide**, 0.64 m from the firewall, into the corridor (no door frame needed). The annex-side wall stops at 3.67 m. Cladding for the whole room (about 29.5 m²) is on the [rooftop room page](../rooms/rooftop-room.html).
+>
+> **Earlier update 29 Nov:** the room is now 4.18 × 4.50 m from the firewall, and its T&B box sticks out to 5.30 m on the outer side. So the left (outer) wall runs from the firewall to the T&B's street face, about **5.30 m** (not 6.0), from about 2.10 m above the half wall at the firewall down to about 1.78 m at the T&B end. The stair door is now **0.90 m, 0.64 m from the firewall**, so the rough opening is about 1.01 m. The quantities below still use the old sizes; the itemised cladding for the whole room (about 34 m²) is on the [rooftop room page](../rooms/rooftop-room.html), so don't count this job on top of it.
 
 ## What the two jobs are
 

@@ -95,16 +95,17 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 <section class="sheet"><h2>Ground floor <span>inside width 174.5 in = 4.43 m</span></h2><svg id="g"></svg></section>
 <section class="sheet"><h2>2nd floor <span>bedroom + living measured</span></h2><svg id="s"></svg></section>
 </div>
-  <div class="rooflist"><h2>Rooftop (final room, 29 Nov): room 4.18 × 4.50 m from the firewall, T&amp;B 1.80 × 1.50 m in the outer front corner sticking 0.80 m out onto the covered deck, roof 5.85 m from the firewall</h2><ul>
-<li><b>Feed route (new, 29 Nov; electrician to confirm):</b> the old route rose up the T&amp;B's front wall, which has moved. The feed now runs in the living room ceiling to the stairwell corner, up through a small core <b>E</b> (about 50 mm, for a 32 mm conduit) in the roof slab where the T&amp;B's street wall stands, up inside that wall to a junction box above the T&amp;B ceiling (access hatch), then through the T&amp;B back wall into the room's wall frames. Circuits 3, 12 and 13 share it. Core E sits next to the plumbing core V (vent and water) but in its own hole.</li>
-<li><b>Roof room:</b> 2 ceiling LED lights (front half and back half), 4 sockets (desk under the jalousie on the front wall, bed head on the back wall, outer wall by the wardrobe at 1.0 m, annex-side wall between the two doors for a vacuum or fan), 1 two-gang switch inside the stair door (room lights · eave downlight).</li>
-<li><b>Window-type aircon:</b> moved to the louvre band above the front jalousie (bottom 2.10 m), blowing out under the 1.35 m of roof in front. Its own outlet sits beside the band at about 2.3 m. Same circuit 13, 20 A, 3.5 mm².</li>
-<li><b>Roof T&amp;B (door from the deck):</b> 1 IP-rated ceiling LED light, 1 exhaust fan outlet high on the outer wall, 1 two-gang switch outside on the front wall beside the T&amp;B door (light · fan). No socket inside, no water heater.</li>
-<li><b>Covered deck:</b> 1 LED downlight under the eave over the walkway between the front door and the T&amp;B door (replaces the old outside wall light), 1 weatherproof socket on the front wall outside at 1.2 m, at least 30 cm from the hose bib on the T&amp;B wall.</li>
-<li><b>Stair landing</b> (annex side of the room wall): 1 LED light under the roof, 1 one-gang switch at 1.3 m by the stair door.</li>
+  <div class="rooflist"><h2>Rooftop (final room, 29 Nov late): front wall on the bedroom wall line 3.67 m from the firewall, walled 0.90 m corridor from the open stair opening to the deck door, T&amp;B 2.00 × 1.25 m in the outer corner jutting onto the covered deck, roof 5.85 m from the firewall</h2><ul>
+<li><b>Feed route (29 Nov late; electrician to confirm):</b> the feed runs in the living room ceiling into the bedroom ceiling, up through a small bore <b>E</b> (about 50 mm, for a 32 mm conduit) at the end of the T&amp;B wet wall's row of bores (1.95 m from the outer wall), up inside the wet wall to a junction box above the T&amp;B ceiling (access hatch), then into the room's wall frames. Circuits 3, 12 and 13 share it. If the electrician prefers, it can share the plumbing riser instead; it stays in its own conduit either way.</li>
+<li><b>Roof room (≈ 11.8 m²):</b> 2 ceiling LED lights (front half and back half), 4 sockets (desk under the jalousie on the front wall, bed head on the firewall beside the side table, wardrobe on the outer wall at 1.0 m, room side of the corridor partition), 1 one-gang switch inside the room door (both room lights).</li>
+<li><b>Corridor (0.90 m, walled):</b> 1 ceiling LED light, 1 two-gang switch at 1.3 m by the stair opening (corridor light · eave downlight).</li>
+<li><b>Window-type aircon:</b> in the louvre band above the 0.90 jalousie (bottom 2.10 m), blowing out under the roof in front. Its own outlet sits beside the band at about 2.3 m. Same circuit 13, 20 A, 3.5 mm².</li>
+<li><b>Roof T&amp;B (door in its deck-side wall):</b> 1 IP-rated ceiling LED light, 1 exhaust fan outlet high on the outer wall, 1 two-gang switch outside beside the T&amp;B door (light · fan). No socket inside, no water heater.</li>
+<li><b>Covered deck:</b> 1 LED downlight under the eave over the walkway between the deck door and the T&amp;B door, 1 weatherproof socket on the front wall outside at 1.2 m, at least 30 cm from the hose bib on the T&amp;B's deck-side wall.</li>
+<li><b>Stair landing</b> (annex side): 1 LED light under the roof, 1 one-gang switch at 1.3 m by the stair opening.</li>
 <li><b>Mesh node 3:</b> inside the room near the back wall, wired back to the router.</li>
 <li><b>Water:</b> no roof tank. A 1,000 L tank and a 0.5 HP constant-pressure inverter pump sit on the ground floor against the car bay panel wall, with a weatherproof outlet at 1.2 m about 0.9 m from the panel (circuit 14, 20 A, RCD). The roof T&amp;B and the bedroom T&amp;B are fed by the pump's pressure.</li>
-<li><b>Bedroom T&amp;B (2nd floor, new):</b> 1 IP-rated LED light and 1 exhaust fan in its ceiling, 2-gang switch outside its door; both on the bedroom lighting circuit (electrician to confirm, and to choose the fan's duct route).</li></ul>
+<li><b>Bedroom T&amp;B (2nd floor):</b> 1 IP-rated LED light and 1 exhaust fan in its ceiling, 2-gang switch outside its door; both on the bedroom lighting circuit (electrician to confirm, and to choose the fan's duct route). The rooftop drains also hang in its ceiling, so leave room for them.</li></ul>
 <p class="sub">Assumed: the panel is on the car bay wall on your left as you walk in from the street. Tell me if it's the other wall.</p></div>
   </div>
 </div>
@@ -307,8 +308,8 @@ const E={sock:(x,y,l)=>{o+=`<g class="e-s"><circle cx="${X(x)}" cy="${Y(y)}" r="
 
 // ---- ELECTRICAL LAYER (2nd) ----
 // riser arrives from the stairwell
-E.run([[110,270],[160,270]]);
-text(132,262,'riser + roof feed','elr'); text(150,282,'core E up to roof ↑','elr');
+E.run([[110,270],[110,345.2],[97.7,345.2]]);
+text(132,262,'riser + roof feed','elr'); text(86,358,'bore E up to roof ↑','elr','style="text-anchor:end"');
 // terrace
 E.sock(0,50); E.ded(W,72,'WASHER WP'); E.lt(87,48); E.sw(W-8,106,'1','terrace');
 // living

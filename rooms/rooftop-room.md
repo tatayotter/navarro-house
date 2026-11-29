@@ -1,15 +1,17 @@
 ---
 title: Rooftop room
 status: For checking
-cost: "₱145k–200k"
+cost: "₱161k–224k"
 price_source: mixed
 updated: 29 Nov 2026
-summary: "The closed room on the rooftop under the existing roof: 4.18 × 4.50 m from the firewall, with its own T&B that sticks out onto the covered deck. Walls are container-van style steel outside, insulation, and painted Hardiflex inside, on a welded steel frame. Final layout, 29 Nov."
+summary: "The closed room on the rooftop under the existing roof: front wall on the bedroom wall line 3.67 m from the firewall, a walled corridor from the open stair opening to the deck, and a 2.00 × 1.25 m T&B that sticks out onto the covered deck. Container-van style steel outside, insulation and painted Hardiflex inside, on a welded steel frame. Final layout, 29 Nov (late)."
 ---
 
-**Final layout (29 Nov).** This replaces the earlier drafts: the 4.4 × 5.9 m room, the 4.70 × 3.18 room, the front slider, the aircon sleeve and the raised T&B floor are all gone. Measurements from the site on 29 Nov; anything marked "to measure" is still assumed.
+**Final layout (29 Nov, late).** This replaces every earlier version, including the 4.18 × 4.50 m room from earlier on 29 Nov. The room front moved back to the bedroom wall line, a walled corridor now takes everyone from the stair to the deck without walking through the room, and the T&B became 2.00 × 1.25 m with a wet wall. Measurements are from the site on 29 Nov; anything marked "to measure" is still assumed.
 
-![Whole rooftop to scale: room, T&B, columns and roof edge](img/whole-rooftop-to-scale-29nov.png)
+![Rooftop room top view, final 29 Nov late](img/rooftop-room-plan-29nov.png)
+
+One note on that drawing: its caption says the T&B sticks out "0.30" onto the deck. The plan itself (and this page) has it sticking out **1.13 m past the room front** (street face 4.80–4.88 m from the firewall).
 
 ## The rooftop as measured (29 Nov)
 
@@ -26,112 +28,130 @@ summary: "The closed room on the rooftop under the existing roof: 4.18 × 4.50 m
 
 ## The room
 
-- **Size:** 4.18 × 4.50 m inside, starting at the firewall. The front wall sits 1.35 m behind the roof edge, which keeps out wind-driven rain coming in at about 30°.
-- **Side walls:** on the existing 1 m concrete half walls.
-- **Front wall:** on 3 courses of CHB (0.60 m) with a small tie beam.
+- **Front wall:** on the 2nd-floor bedroom wall/beam line, **3.67 m from the firewall**, from the T&B side wall to the annex wall (2.10 m long), on 3 courses of CHB (0.60 m) with a small tie beam. The whole front is one straight wall; the roof runs on 2.18 m past it.
+- **Room proper:** 3.21 m wide (outer wall to the corridor partition) × 3.67 m, less the T&B wet wall, plus the back corner behind the stair opening. Floor **≈ 11.8 m²**.
+- **Side walls:** on the existing 1 m concrete half walls. The annex-side wall now stops at the 3.67 m line; past it the old 1 m half wall stays open to the deck.
 - **Wall build, from outside in:** charcoal container-van style corrugated steel, insulation, painted Hardiflex. All on a welded steel frame of 2×2 and 2×3 tubes at 50 cm, with no diagonal braces.
-- **Stair door:** 0.90 m on the annex-side wall, 0.64 m from the firewall, swinging in (unchanged).
-- **Inside (suggested):** queen bed with its head on the firewall in the outer corner, a side table and 1.20 m of storage beside it, a wardrobe on the outer wall between the bed and the T&B, and the desk under the front window. That leaves about 1.82 m clear in front of the bed.
+- **Inside (suggested):** queen bed with its head on the firewall in the outer corner, a side table, storage up to 2.10 m that runs into the back corner, a wardrobe on the outer wall (2.00 to 3.30 m from the firewall), and the desk under the window. That leaves about 1.50 m clear between the bed and the T&B wall.
 
-![Rooftop room top view with dimensions and suggested furniture](img/rooftop-room-plan-29nov.png)
+### Corridor
 
-![Front wall seen from the deck](img/front-wall-modern-29nov.png)
+- **Open stair opening:** the stair door is gone. The opening stays 0.90 m wide on the annex wall, 0.64 to 1.54 m from the firewall, with no door.
+- **Partition:** 2×2 steel with boards, about 7 cm thick, 0.90 m clear from the annex wall, running from 0.57 m to the 3.67 m line. A short return wall behind the stair opening keeps the back corner in the room.
+- **Deck door:** tanguile, **0.80 m leaf** in a 0.90 rough opening, at the corridor's end on the 3.67 m line. Hinged on the annex side, swings in.
+- **Room door:** 0.80 m in the partition, 1.70 to 2.50 m from the firewall, swinging into the room.
 
 ### Front wall, from the T&B side
 
 | Opening | Size | Height | Notes |
 |---|---|---|---|
-| Jalousie, black aluminium, top to bottom | 1.10 × 1.30 | sill 0.80, head 2.10 | Sill just above desk height |
-| Louvre band holding the window aircon | 1.10 × 0.40 | bottom 2.10 | Same black frame as the jalousie; the aircon blows out under the 1.35 m of roof |
-| Front door, tanguile | 0.90 × 2.10 | head 2.10 | In a 4 cm wood jamb, right beside the annex-side wall (C4–C6) |
+| Jalousie, black aluminium, top to bottom | 0.90 × 1.30 (rough 0.92) | sill 0.80, head 2.10 | Right beside the T&B; sill just above desk height |
+| Louvre band holding the window aircon | 0.90 × 0.40 | bottom 2.10 | Same black frame as the jalousie; the aircon blows out under the roof |
+| Corridor deck door, tanguile | 0.80 leaf, 0.90 rough | head 2.10 | Right beside the annex-side wall |
 
 Every head sits on one 2.10 line. The look: black aluminium frames, clear glass (no frosted glass anywhere), charcoal steel on the room, a warm tanguile door, and the T&B box clad in light flat sheet so it reads as its own volume.
 
 ## Rooftop T&B
 
-![Rooftop T&B final layout](img/tb-final-layout-29nov.png)
-
-- **Size and spot:** 1.80 × 1.50 m inside, in the outer front corner, straddling the front wall: 0.70 m inside the room line and 0.80 m out on the covered deck (3.80 to 5.30 m from the firewall).
-- **Door:** 0.70 m, entered from the deck on the T&B's side wall. It swings in, over a 5 cm lip.
-- **Fixtures:** WC on the back wall (centre 0.40 m from the outer wall), lavatory beside it on the same wall, shower 0.90 × 0.80 m in the street-outer corner with one 75 mm floor drain. No glass screen.
+- **Size and spot:** 2.00 × 1.25 m inside, in the outer corner, 3.55 to 4.80 m from the firewall. It sticks out 1.13 m past the room front onto the covered deck.
+- **Wet wall:** 15 cm thick on its back side (3.40–3.55 m): two rows of 2×2 steel, Hardiflex on the room side, 9 mm fibre-cement, waterproofing and tiles on the T&B side, on a 10 cm concrete curb, with an access panel on the room side behind the lavatory. It holds every water, drain and vent pipe.
+- **Fixtures, one row on the wet wall facing the street:** faucet (about 1.0–1.1 m; shower head about 2.0 m; optional pail tap 0.6 m) with a wall-side linear drain, then a rear-outlet WC (centre 1.15 m from the outer wall), then the lavatory at the door end. Open shower strip 0.75 m along the outer wall, no glass screen.
+- **Door:** 0.70 m in its deck-side wall, near the street end, hinged at the street end, swinging in over a 5 cm lip.
 - **Floor:** a 3–5 cm screed falling to the drain, then waterproofing and tiles. No raised floor.
-- **Air and light:** a high jalousie ribbon 1.20 × 0.30 m (2.10 to 2.40) on the street face, and an exhaust fan high on the outer wall.
-- **Pipes:** the WC (110 mm), lavatory (50 mm) and floor drain (75 mm) each go through their own core in the roof slab and drop into the stairwell ceiling below, then to the stack in the stairwell corner. A fourth core on top of the stack, against the T&B's street wall, carries the vent and the water line. Water lines run in the T&B back wall. Details on the [plumbing layout](../house/plumbing-layout-v1.html).
-- **Bedroom T&B below:** the master bedroom's new T&B is no longer stacked under this one. It has its own pipes, on the bedroom wall near the stairs.
+- **Air and light:** a high jalousie ribbon **1.80 × 0.30 m** (2.10 to 2.40) across the street face, and an exhaust fan high on the outer wall.
+- **Pipes:** all the bores sit in one row inside the wet wall, about 0.37 m behind the bedroom wall line and clear of the beam: water (0.20 m from the outer wall), floor drain 75 (0.55), WC 110 (1.15) and lavatory 50 (**moved to 1.65** so it doesn't land on the bedroom T&B's side wall). They drop into the **bedroom T&B ceiling**; the floor-drain trap hangs there behind an access hatch. The drains then go down a new riser core **B4** in the bedroom T&B corner into the ground floor ceiling and on to the stack. Water comes off the pump riser tee in the bedroom T&B ceiling. The 50 mm vent rises inside the wet wall and out through the roof sheet with a flashing boot (no slab core). Details on the [plumbing layout](../house/plumbing-layout-v1.html).
+- **Beam (from a photo, measure before boring):** the roof-slab beam on the bedroom front wall is about 20 cm wide and drops about 16 cm; its lip into the bedroom is at most 10 cm.
 
 ## Framing
 
-![Wall framing, wall by wall](img/wall-framing-per-wall-28nov.png)
-
-Seven walls (firewall, stair-door wall, front wall, outer wall, and the T&B's street face, side wall and back wall): about 172 m of 2×2 (32 lengths of 6 m) and about 65 m of 2×3 (12 lengths), each with 10% waste. Studs and girts every 50 cm, no diagonal braces.
+About 28 lengths of 2×2 and 11 lengths of 2×3 (6 m), down from 32 and 12: the annex-side wall stops at 3.67 m, the front wall is only 2.10 m long, and the T&B walls changed. The corridor partition, return wall and wet wall are framed by the partition supplier and priced with them. The welder confirms the count on the cut list. Studs and girts every 50 cm, no diagonal braces.
 
 ## Cost
 
-Labour is the house rule: 30–40% of materials, as a starting point for negotiating. The openings are supplier-installed, so they get no labour markup.
+Labour is the house rule: 30–40% of materials, as a starting point for negotiating. Supplier-installed items (openings, partition, wet wall) get no labour markup.
 
-| Phase | Materials (₱) | Labour (₱) | Total (₱) | Source |
+| Part | Materials (₱) | Labour (₱) | Total (₱) | Source |
 |---|---|---|---|---|
-| 1. CHB walling and steel framing (mason and welder) | 41,750–45,000 | 10,000–13,000 | 51,750–58,000 | Mixed: tubes Local, rest Online |
-| 1b. T&B rough-in pipes and 3 cores (no fixtures) | 7,900–10,900 | 1,600 | 9,500–12,500 | Mixed: coring, 4″ pipe and plumber Local |
-| 2. Cladding, insulation, Hardiflex, ceiling frame | 51,000–74,000 | 9,500–14,800 | 60,500–88,800 | Online |
-| **Build subtotal** | **100,650–129,900** | **21,100–29,400** | **121,750–159,300** | |
-| Openings, supplier-installed (see below) | 23,000–41,000 | included | 23,000–41,000 | Online |
-| **Total** | | | **≈ 144,750–200,300** | |
+| 1. CHB walling and steel framing (mason and welder) | 36,275–38,625 | 9,000–11,500 | 45,275–50,125 | Mixed: tubes Local, rest Online |
+| 1b. T&B rough-in pipes, 4 bores and the vent boot (no fixtures) | 9,200–12,700 | 1,600 | 10,800–14,300 | Mixed: coring, 4″ pipe and plumber Local |
+| 2. Cladding, insulation, Hardiflex, ceiling frame (about 29.5 m² of wall, 17 m² of ceiling) | 44,700–65,000 | 8,500–13,300 | 53,200–78,300 | Online |
+| Corridor partition, return wall and 0.80 room door (supplier-installed) | 18,000–27,000 | included | 18,000–27,000 | Online |
+| T&B wet wall 15 cm (supplier-installed) | 11,000–14,000 | included | 11,000–14,000 | Online |
+| **Build subtotal** | | | **138,275–183,725** | |
+| Openings, supplier-installed (see below) | 22,700–40,500 | included | 22,700–40,500 | Online |
+| **Total** | | | **≈ 160,975–224,225** | |
 
-**Local prices used:** 2×2 tubular ₱600, 2×3 tubular ₱875, 4″ orange S1000 pipe ₱450, coring ₱800 per core, plumber ₱1,600, rods ₱200 per box, primer ₱550.
+The earlier 29 Nov layout came to about ₱145k–200k. The corridor partition, room door and wet wall add about ₱29k–41k; the smaller walls, shorter front wall, narrower window and fewer tubes take back about ₱13k–17k.
+
+**Local prices used:** 2×2 tubular ₱600, 2×3 tubular ₱875, 4″ orange S1000 pipe ₱450, coring ₱800 per bore, plumber ₱1,600, rods ₱200 per box, primer ₱550.
 
 ### Phase 1: mason and welder
 
 | Item | Qty | Price (₱) | Source |
 |---|---|---|---|
-| 2×2 tubular, 1.5 mm × 6 m | 32 pcs | 19,200 | Local |
-| 2×3 tubular, 1.5 mm × 6 m (outside-wall plates, jambs, headers, window and aircon frame) | 12 pcs | 10,500 | Local |
+| 2×2 tubular, 1.5 mm × 6 m | 28 pcs | 16,800 | Local |
+| 2×3 tubular, 1.5 mm × 6 m (outside-wall plates, jambs, headers, window and aircon frame) | 11 pcs | 9,625 | Local |
 | Welder sundries: rods, discs, primer, angle bar, bolts into the half walls, delivery | lot | 6,450–7,600 | Online |
-| Mason: about 62 CHB (front wall and three T&B walls, 7.5 m run), cement, sand, gravel, 10 mm rebar stubs, tie-beam forms | lot | 5,600–7,700 | Online |
+| Mason: about 40 CHB (front wall 2.10 m, T&B side and street walls), wet-wall curb, cement, sand, gravel, 10 mm rebar stubs, tie-beam forms | lot | 3,400–4,600 | Online |
 
 ### Phase 1b: T&B rough-in
 
 | Item | Qty | Price (₱) | Source |
 |---|---|---|---|
-| Coring: WC 110, lavatory 50, floor drain 75 | 3 | 2,400 | Local |
-| 4″ S1000 pipe, WC down the stairwell to the ground run | 3 lengths | 1,350 | Local |
-| 3″ and 2″ S1000, fittings, 75 mm floor drain, cleanout, ½″ blue PVC water lines and fittings | lot | 4,150–7,150 | Online |
+| Coring: water, floor drain 75, WC 110, lavatory 50 | 4 | 3,200 | Local |
+| 4″ S1000 pipe, WC line through the bedroom T&B ceiling to riser B4 | 3 lengths | 1,350 | Local |
+| 3″ and 2″ S1000, fittings, linear drain, cleanout, ½″ water lines and fittings | lot | 4,150–7,150 | Online |
+| 50 mm vent flashing boot and cap through the roof sheet | 1 | 500–1,000 | Online |
 | Plumber | 1 | 1,600 | Local |
 
-The fourth core (vent and water) and the small electrical core beside it are on the plumbing and electrical plans: ₱800 each (Local).
+Riser core B4 in the bedroom T&B and the small electrical bore E are on the plumbing and electrical plans: ₱800 each (Local).
 
 ### Openings
 
 | Item | Size | Price (₱) | Source |
 |---|---|---|---|
-| Room jalousie, black aluminium | 1.10 × 1.30, sill 0.80 | 6,500–10,000 | Online |
-| Louvre band holding the window aircon | 1.10 × 0.40 | 2,500–4,500 | Online |
-| T&B jalousie ribbon, high | 1.20 × 0.30 | 2,000–3,500 | Online |
+| Room jalousie, black aluminium | 0.90 × 1.30, sill 0.80 | 5,500–8,500 | Online |
+| Louvre band holding the window aircon | 0.90 × 0.40 | 2,200–4,000 | Online |
+| T&B jalousie ribbon, high | 1.80 × 0.30 | 3,000–5,000 | Online |
 | T&B door | 0.70 × 2.10 | 4,000–8,000 | Online |
-| Front door, tanguile, in a 4 cm wood jamb (carpentry) | 0.90 × 2.10 | 8,000–15,000 | Online (get a Local quote) |
+| Corridor deck door, tanguile, with jamb (carpentry) | 0.80 leaf, 0.90 rough | 8,000–15,000 | Online (get a Local quote) |
 
-**Not in this total:** T&B fixtures and tiles, floor tiles, the ceiling boards (the frame is in Phase 2; the boards go with the one ceiling crew), paint, the window aircon unit (about ₱18,000–26,000 for a 1 HP inverter, Online), wiring (electrical plan), the stair door (already counted), and the bedroom T&B. The 18 Nov estimates for the finishes still hold as a guide: room floor tiles ₱16,500–28,700, T&B waterproofing, tiles and fixtures ₱29,650–58,900 (both Online).
+**Not in this total:** T&B fixtures and tiles, floor tiles, the ceiling boards (the frame is in part 2; the boards go with the one ceiling crew), paint, the window aircon unit (about ₱18,000–26,000 for a 1 HP inverter, Online), wiring (electrical plan) and the bedroom T&B. There is no stair door any more. As a guide: room and corridor floor tiles about ₱13,700–23,800 (scaled from the 18 Nov estimate), T&B waterproofing, tiles and fixtures ₱29,650–58,900 (both Online).
 
 ## Wiring (summary)
 
 All pending the electrician. Full list on the [electrical layout](../house/electrical-layout-v1.html).
 
-- **Feed:** up through a small core in the roof slab where the T&B's street wall stands, then up inside that wall to a junction box above the T&B ceiling.
+- **Feed:** from the living room ceiling into the bedroom ceiling, up through a small bore E at the end of the wet wall's row of bores, then up inside the wet wall to a junction box above the T&B ceiling.
 - **Window aircon:** in the louvre band, with its outlet beside it at about 2.3 m. Same dedicated circuit as before.
-- **T&B:** IP light and an exhaust-fan outlet, switch outside on the front wall beside the T&B door.
+- **Corridor:** one ceiling light; a two-gang switch by the stair opening (corridor light · eave downlight).
+- **Room:** 2 ceiling lights on a one-gang switch inside the room door; 4 sockets (desk, bed head, wardrobe on the outer wall, room side of the partition).
+- **T&B:** IP light and an exhaust-fan outlet, switch outside beside the T&B door.
 - **Covered deck:** one downlight under the eave over the walkway, and a weatherproof socket on the front wall.
-- **Room:** 2 ceiling lights, 4 sockets (desk, bed head, outer wall by the wardrobe, annex wall).
 
 ## For the engineer
 
-- Mark each core in the roof slab clear of beams and rebar.
-- The front wall and the T&B walls stand on 3 courses of CHB on the roof slab.
+- Measure the bedroom front-wall beam, then mark each bore in the roof slab clear of it, and riser core B4 in the 2nd floor slab.
+- The front wall and the T&B side and street walls stand on 3 courses of CHB on the roof slab; the wet wall on a 10 cm curb.
+
+## Earlier drawings (for reference)
+
+These show the earlier 29 Nov layout (room to 4.50 m, T&B 1.80 × 1.50, front door instead of a corridor). The framing per wall, the front-wall view and the T&B layout have **not** been redrawn yet; use the top view above where they differ.
+
+![Whole rooftop to scale (earlier 29 Nov layout)](img/whole-rooftop-to-scale-29nov.png)
+
+![Front wall seen from the deck (earlier: 1.10 jalousie and front door)](img/front-wall-modern-29nov.png)
+
+![Rooftop T&B layout (earlier: 1.80 × 1.50)](img/tb-final-layout-29nov.png)
+
+![Wall framing, wall by wall (earlier count: 32 + 12 tubes)](img/wall-framing-per-wall-28nov.png)
 
 ## Order of work
 
-1. Mason lays the 3 CHB courses and tie beam on the front wall and the T&B walls, with rebar stubs for the welder.
-2. Coring, then the plumber's T&B rough-in (pipes capped until the fixtures).
+1. Mason lays the 3 CHB courses and tie beam on the front wall and the T&B walls, plus the wet-wall curb, with rebar stubs for the welder.
+2. Coring of the bore row, then the plumber's T&B rough-in (pipes capped until the fixtures) and the vent boot.
 3. Welder builds the frame on the half walls and the tie beam.
 4. Steel cladding outside, wiring and boxes in the frame, insulation, Hardiflex inside, ceiling frame.
-5. Jalousie, louvre band, T&B ribbon and doors, all in one go with the rest of the house's glass and doors.
-6. T&B screed, waterproofing and flood test, tiles, then fixtures.
+5. Partition supplier: corridor partition, return wall, room door and the wet wall.
+6. Jalousie, louvre band, T&B ribbon and doors, all in one go with the rest of the house's glass and doors.
+7. T&B screed, waterproofing and flood test, tiles, then fixtures.

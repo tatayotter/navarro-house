@@ -78,12 +78,12 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
 <header>
   <h1>Navarro House, 3D airflow v1 <button id="infoBtn" aria-pressed="false" aria-label="About this model">i</button></h1>
-  <p>Gate faces southwest. Toggle doors and windows, switch the wind, and pick a time of day under Heat to compare setups. Blue dots are fresh air coming in, orange is warm air going out. Room temperatures are a simple heat-balance estimate from local monthly averages (±2–3 °C), not an engineering airflow (CFD) or thermal study. Rooftop room as finalised 29 Nov: 4.18 × 4.50 m from the firewall, T&amp;B jutting onto the covered deck, roof 5.85 m from the firewall; the steel stair follows the stair brief v3.3.</p>
+  <p>Gate faces southwest. Toggle doors and windows, switch the wind, and pick a time of day under Heat to compare setups. Blue dots are fresh air coming in, orange is warm air going out. Room temperatures are a simple heat-balance estimate from local monthly averages (±2–3 °C), not an engineering airflow (CFD) or thermal study. Rooftop room as finalised 29 Nov (late): front wall on the bedroom wall line 3.67 m from the firewall, walled corridor from the open stair opening, 2.00 × 1.25 T&amp;B jutting onto the covered deck, roof 5.85 m from the firewall; the steel stair follows the stair brief v3.3.</p>
 </header>
 <div id="view">
   <div id="eleg" hidden><h2>Electrical key (draft) <span class="chev">▾</span></h2>
    <div><i style="background:#c0392b"></i>Main panel / dedicated outlet / conduit</div><div><i style="background:#2f6f9e"></i>Socket (30 cm; counter 1.1 m)</div>
-   <div><i style="background:#6a4bc4"></i>Tuya switch, 1.3 m</div><div><i style="background:#f2c230"></i>Ceiling light, 15 W+ LED (final count: 21)</div><div><i style="background:#e08a00;border-radius:50%"></i>Smart E27 mood pendant</div>
+   <div><i style="background:#6a4bc4"></i>Tuya switch, 1.3 m</div><div><i style="background:#f2c230"></i>Ceiling light, 15 W+ LED (final count: 22)</div><div><i style="background:#e08a00;border-radius:50%"></i>Smart E27 mood pendant</div>
    <div><i style="background:#1f8a5b"></i>Router / mesh node</div><div><i style="background:linear-gradient(90deg,#e8590c 33%,#1971c2 33% 66%,#2f9e44 66%)"></i>Switch wiring: gang 1 orange, 2 blue, 3 green</div><p>Hung ceilings show when Cutaway is off; conduits run above them. Air dots are hidden while this is on.</p></div>
   <div id="pleg" hidden><h2>Plumbing key (draft v1.1)</h2>
    <div><i style="background:#8d5524"></i>Drain, 100 mm main to the new septic tank</div><div><i style="background:#868e96"></i>Vent above the roof</div><div><i style="background:#1c7ed6"></i>Water: city line (in at the kitchen), 1,000 L tank, pump, riser</div><div><i style="background:#495057;opacity:.5"></i>Old septic tank: shared with neighbours, stays; our lines capped</div><div><i style="background:#6b4f2a;opacity:.5"></i>Septic tank / inspection chamber (underground)</div><p>From the plumbing plan thread; shown through floors.</p></div>
@@ -411,12 +411,15 @@ B(-T,W+T,C2,RF,yL+0.84,-D-T,mat.slab,L3);   // slab reaches 84 cm out over the t
  const fa=new THREE.Mesh(new THREE.BoxGeometry(x1-x0,0.12,0.03),M(0x2a2c2e,{metalness:.3,roughness:.5})); fa.position.set(0,0,L/2); g.add(fa);}
 
 // ---------- ROOF (L3) ----------
-// FINAL rooftop room (Rowil 29 Nov): room 4.18 x 4.50 m inside from the firewall, side walls on the existing 1 m half walls,
-// front wall on 3 courses of CHB. T&B 1.80 x 1.50 straddles the front wall in the outer corner (0.70 in, 0.80 out on the deck).
+// FINAL rooftop room (Rowil 29 Nov, late): front wall on the bedroom wall/beam line 3.67 m from the firewall, on 3 CHB courses.
+// Walled 0.90 corridor along the annex wall from an open stair opening to a 0.80 deck door; room door 0.80 off the corridor.
+// T&B 2.00 x 1.25 inside (Y 3.55-4.80) in the outer corner with a 15 cm wet wall; door in its deck-side wall. Room floor ~11.8 m2.
+// Brief X (outer wall = 0 .. annex = 4.18) maps to model x = W - X; brief Y (firewall = 0) maps to z = -D + Y.
 // Measured: roof 5.85 m from the firewall, C1 3.10 / C3 2.87 high, roof underside falls ~6 cm per metre; no C2/C5 columns.
 // The 3D keeps the CAD house width (4.43 m inside); the site measured the slab 4.40 m outer to outer.
-const FW=-D, RFW=FW+4.50, RZ2=RFW+0.05, RZ=RFW, RFZ=FW+5.85;   // RFW = inner face of the room's front wall, RZ2 = its centre line
-const TBX0=W-1.80, TBZ0=FW+3.80, TBZ1=FW+5.30;                 // rooftop T&B inside faces (z from the firewall)
+const FW=-D, RFW=FW+3.67, RZ2=RFW+0.05, RZ=RFW, RFZ=FW+5.85;   // RFW = inner face of the room's front wall, RZ2 = its centre line
+const TBX0=W-2.00, TBZ0=FW+3.55, TBZ1=FW+4.80;                 // rooftop T&B inside faces (z from the firewall)
+const XX=X=>W-X;                                                 // brief X -> model x
 const clad=M(0x3c3f42,{roughness:.8,metalness:.25}), cladL=M(0xd9d6cf,{roughness:.7}), soffit=M(0x6e3d24), fasc=M(0x2a2c2e,{metalness:.3,roughness:.5}), conc=M(0xdcd8d0), blk=M(0x1f2123,{metalness:.5,roughness:.4});
 // parapets: outer side full length (the room and T&B walls sit on it), half wall along the slab's front edge
 cutables.push(B(W,W+T,RF,RF+1.0,yL+0.84,FW,mat.wall,L3));
@@ -437,7 +440,7 @@ B(AX0-0.05,-T,ARF-0.105,ARF,AZ1-1.2,-D-T,mat.slab,L3);                    // ann
 // short metal stair from the annex landing up to the stair door: 2 risers ~18.5 cm, platform at deck level in front of the door
 {const sx0=AX1-1.0; B(sx0,AX1,ARF+0.16,ARF+0.185,-10.15,-10.42,mat.steel,L3); B(sx0,AX1,RF-0.025,RF,-10.42,-11.65,mat.steel,L3);
  [[-10.15],[-10.42],[-11.0],[-11.65]].forEach(([z])=>B(sx0,sx0+0.05,ARF,RF+0.9,z,z-0.05,mat.rail,L3)); B(sx0,sx0+0.05,RF+0.88,RF+0.92,-10.15,-11.7,mat.rail,L3);
- setTimeout(()=>tag('Metal steps to the stair door',sx0+0.5,RF+1.1,-10.9,3),0);}
+ setTimeout(()=>tag('Metal steps to the stair opening',sx0+0.5,RF+1.1,-10.9,3),0);}
 // existing roof (site photos 18 Nov, measured 29 Nov): single-pitch dark sheet on red steel purlins, high at the firewall,
 // covering 5.85 m from the firewall toward the street and reaching past the annex on the neighbour's side (held there by red post S1)
 const RZF=RFZ, RZB=-D-T-0.3, RZC=(RZF+RZB)/2, RTA=0.06, RH=3.32-RTA*(RZC+D), RX1=AX0-1.35;   // sheet top 3.32 at the firewall (purlins 0.22 deep -> 3.10 underside)
@@ -461,59 +464,67 @@ B(W-0.05,W+T,RF,RF+1.3,yL+0.84,yL+0.64,conc,L3); setTimeout(()=>tag('C7 stub',W,
 B(AX0-0.2,W+T,RF,RF+1.0,-D,-D-T,mat.wall,L3); B(AX0-0.2,W+T,RF+1.0,ruY(-D)-0.22,-D,-D-T,clad,L3);
 for(let x=AX0-0.1;x<W;x+=0.12) B(x,x+0.015,RF+1.0,ruY(-D)-0.22,-D-T-0.005,-D-T-0.02,M(0x2e3134),L3);
 // outer side wall above the parapet: charcoal container-van steel on the room, light flat sheet on the T&B box
-cutables.push(...slopeTop(W,W+T,RF+1.0,TBZ0-0.1,-D,clad), ...slopeTop(W,W+T,RF+1.0,TBZ1+0.1,TBZ0-0.1,cladL));
-// front wall (29 Nov), from the annex side: tanguile door 0.90 x 2.10 in a 4 cm wood jamb right by the annex wall, then one black
-// aluminium unit 1.10 wide (jalousie 1.10 x 1.30, sill 0.80, head 2.10; louvre band 1.10 x 0.40 above it holding the window AC), then the T&B
-const FWX1=TBX0-0.10, FDX0=0.22, FDX1=FDX0+0.98, JX1=FWX1-0.02, JX0=JX1-1.10;   // window right beside the T&B, door right by the annex wall
-B(0.2,FDX0,RF,RF+0.6,RZ2+0.05,RZ2-0.05,conc,L3); B(FDX1,FWX1,RF,RF+0.6,RZ2+0.05,RZ2-0.05,conc,L3);   // 3 courses of CHB (none under the door)
+cutables.push(...slopeTop(W,W+T,RF+1.0,FW+3.40,-D,clad), ...slopeTop(W,W+T,RF+1.0,TBZ1+0.08,FW+3.40,cladL));
+// front wall (29 Nov late), on the 3.67 line from the T&B side wall to the annex wall: jalousie 0.90 x 1.30 (RO 0.92, X 2.13-3.05, sill 0.80)
+// with the window AC in the louvre band above (bottom 2.10), then the corridor's deck door (0.80 leaf, RO 0.90, hinged on the annex side, swings in)
+const FWX1=XX(2.08), JX0=XX(3.05)+0.01, JX1=XX(2.13)-0.01, FDX0=0.22, FDX1=XX(3.28), PX0=XX(3.28), PX1=XX(3.21);
+B(FDX1,FWX1,RF,RF+0.6,RZ2+0.05,RZ2-0.05,conc,L3);   // 3 courses of CHB (none under the deck door)
 wallX(0.2,FWX1,RZ2,0.1,RF+0.6,ruY(RZ2)-0.22,clad,L3,[[FDX0,FDX1,RF+0.6,RF+2.14],[JX0,JX1,RF+0.6,RF+2.50]]);
-
 const tang=M(0x9a5b34,{roughness:.6});
 [[FDX0,FDX0+0.04],[FDX1-0.04,FDX1]].forEach(([a,b])=>B(a,b,RF,RF+2.14,RZ2+0.06,RZ2-0.06,M(0x7a4a2c),L3)); B(FDX0,FDX1,RF+2.10,RF+2.14,RZ2+0.06,RZ2-0.06,M(0x7a4a2c),L3);
-const rfHinge=new THREE.Group(); rfHinge.position.set(FDX0+0.04,RF,RZ2-0.02); L3.add(rfHinge); B(0,0.90,0,2.10,0.02,-0.02,tang,rfHinge);
-setTimeout(()=>tag('Tanguile front door',(FDX0+FDX1)/2,RF+2.35,RZ2+0.2,3),0);
+const rfHinge=new THREE.Group(); rfHinge.position.set(FDX0+0.04,RF,RZ2-0.02); L3.add(rfHinge); B(0,0.80,0,2.10,0.02,-0.02,tang,rfHinge);
+setTimeout(()=>tag('Corridor deck door 0.80',(FDX0+FDX1)/2,RF+2.35,RZ2+0.2,3),0);
 // black aluminium jalousie + louvre band with the window AC
 [[JX0,JX0+0.04],[JX1-0.04,JX1]].forEach(([a,b])=>B(a,b,RF+0.8,RF+2.5,RZ2+0.05,RZ2-0.05,blk,L3));
 [RF+0.8,RF+2.08,RF+2.47].forEach(y=>B(JX0,JX1,y,y+0.03,RZ2+0.05,RZ2-0.05,blk,L3));
 B(JX0,JX1,RF+0.6,RF+0.8,RZ2+0.05,RZ2-0.05,clad,L3);
 const rjB=[]; {const jl=M(0xa9cfe0,{transparent:true,opacity:.45,roughness:.1,metalness:.1}); for(let k=0;k<12;k++){const g=new THREE.Mesh(new THREE.BoxGeometry(JX1-JX0-0.08,0.105,0.006),jl); g.position.set((JX0+JX1)/2,RF+0.83+(k+0.5)*0.104,RZ2); L3.add(g); rjB.push(g);}}
 for(let k=0;k<4;k++) B(JX0+0.04,JX1-0.04,RF+2.13+k*0.085,RF+2.16+k*0.085,RZ2+0.02,RZ2-0.05,blk,L3);   // louvres around the AC
-B(JX0+0.25,JX1-0.25,RF+2.13,RF+2.45,RZ2+0.35,RZ2-0.25,M(0xe8e8e4),L3); B(JX0+0.28,JX1-0.28,RF+2.16,RF+2.42,RZ2-0.251,RZ2-0.255,M(0x9aa0a2),L3);
-setTimeout(()=>tag('Window AC in louvre band (bottom 2.10)',(JX0+JX1)/2,RF+2.7,RZ2,3),0); setTimeout(()=>tag('Jalousie 1.10 × 1.30',(JX0+JX1)/2,RF+1.45,RZ2+0.15,3),0);
-// annex-side wall on the column line (x 0-0.2): concrete half wall + cladding above, stair door 0.64 m from the firewall (unchanged)
-const DZ1=-D+0.64, DZ0=DZ1+0.90;   // stair door 0.90 at 0.64 m from the firewall, reached by a short metal stair from the annex landing (Rowil 20 Nov)
+B(JX0+0.18,JX1-0.18,RF+2.13,RF+2.45,RZ2+0.35,RZ2-0.25,M(0xe8e8e4),L3); B(JX0+0.21,JX1-0.21,RF+2.16,RF+2.42,RZ2-0.251,RZ2-0.255,M(0x9aa0a2),L3);
+setTimeout(()=>tag('Window AC in louvre band (bottom 2.10)',(JX0+JX1)/2,RF+2.7,RZ2,3),0); setTimeout(()=>tag('Jalousie 0.90 × 1.30',(JX0+JX1)/2,RF+1.45,RZ2+0.15,3),0);
+// annex-side wall (x 0-0.2): concrete half wall + cladding above, now only to the 3.67 line; the stair door is gone: OPEN stair opening 0.90 at Y 0.64-1.54
+const DZ1=FW+0.64, DZ0=FW+1.54;
 [[RFW,DZ0],[DZ1,-D]].forEach(([a,b])=>{B(0,0.2,RF,RF+1.0,a,b,mat.wall,L3); slopeTop(0,0.2,RF+1.0,a,b,clad);});
-B(0,0.2,RF+2.05,ruY(DZ0)-0.22,DZ0,DZ1,clad,L3);
-const rmHinge=new THREE.Group(); rmHinge.position.set(0.16,RF,DZ1); L3.add(rmHinge); B(0,0.04,0,2.05,0,0.88,M(0x3a3633),rmHinge);
-// rooftop T&B (29 Nov): 1.80 x 1.50 inside, z 3.80-5.30 m from the firewall; door 0.70 from the deck on its side wall (swings in, 5 cm lip);
-// WC on the back wall (centre 0.40 from the outer wall), lav beside it, shower 0.90 x 0.80 in the street-outer corner with one 75 mm drain;
-// high jalousie ribbon 1.20 x 0.30 (2.10-2.40) on the street face, exhaust fan high on the outer wall. Box clad in light flat sheet outside.
-{const wt=M(0xe9e6df), por=M(0xf7f7f5,{roughness:.3}), x0=TBX0-0.1;
- B(x0,W,RF,RF+0.6,TBZ0,TBZ0-0.1,conc,L3); B(x0,W,RF+0.6,ruY(TBZ0)-0.22,TBZ0,TBZ0-0.1,wt,L3);                       // back wall (inside the room)
- const TDZ1=RFW+0.10, TDZ0=TDZ1+0.70;                                                                               // door fills the part out on the deck
- B(x0,TBX0,RF,RF+0.6,TBZ0-0.1,TDZ1,conc,L3); B(x0,TBX0,RF+0.6,ruY(TBZ0)-0.22,TBZ0-0.1,TDZ1,wt,L3);
- B(x0,TBX0,RF+2.10,ruY(TBZ1)-0.22,TDZ1,TDZ0,cladL,L3); B(x0,TBX0,RF,ruY(TBZ1)-0.22,TDZ0,TBZ1+0.1,cladL,L3);
- B(x0,W,RF,RF+0.6,TBZ1,TBZ1+0.1,conc,L3); wallX(x0,W,TBZ1+0.05,0.1,RF+0.6,ruY(TBZ1)-0.22,cladL,L3,[[W-1.45,W-0.25,RF+2.10,RF+2.40]]);
- B(W-1.45,W-0.25,RF+2.10,RF+2.40,TBZ1+0.05,TBZ1+0.06,mat.glass,L3); B(W-1.45,W-0.25,RF+2.38,RF+2.41,TBZ1,TBZ1+0.1,blk,L3);
- cutables.push(B(x0,W,RF+2.4,RF+2.43,TBZ0-0.1,TBZ1+0.1,wt,L3));  // T&B ceiling
- const tdH=new THREE.Group(); tdH.position.set(TBX0-0.05,RF+0.05,TDZ1); L3.add(tdH); B(-0.02,0.02,0,2.0,0,0.70,M(0xd4d0c8),tdH); tdH.rotation.y=1.0;   // swings into the T&B
- B(W-0.90,W,RF,RF+0.015,TBZ1,TBZ1-0.80,M(0xbfc4c6),L3);                                                             // shower 0.90 x 0.80, street-outer corner
- B(W-0.40-0.19,W-0.40+0.19,RF,RF+0.4,TBZ0+0.2,TBZ0+0.65,por,L3); B(W-0.40-0.2,W-0.40+0.2,RF+0.4,RF+0.8,TBZ0,TBZ0+0.18,por,L3);  // WC on the back wall
- B(W-1.25,W-0.80,RF+0.8,RF+0.88,TBZ0,TBZ0+0.40,por,L3);                                                             // lav beside it
- B(W-0.04,W,RF+2.05,RF+2.30,TBZ0+0.9,TBZ0+1.15,M(0x9aa0a2),L3);                                                     // exhaust fan, high on the outer wall
- setTimeout(()=>tag('Roof T&B (door from the deck)',W-0.9,RF+1.3,(TBZ0+TBZ1)/2,3),0);}
-// eave downlight over the deck walkway (electrical)
-// room fit-out (suggested layout, rooftop-room plan 29 Nov): queen bed with its head on the firewall in the outer corner, side table and
-// 1.20 m storage beside it along the firewall, wardrobe on the outer wall between the bed foot and the T&B, desk under the jalousie
+B(0,0.2,RF+2.10,ruY(DZ0)-0.22,DZ0,DZ1,clad,L3);
+B(0,0.2,RF,RF+1.0,FW+4.50,RFW+0.1,mat.wall,L3);   // existing 1 m half wall along the annex edge past the room
+setTimeout(()=>tag('Open stair opening 0.90',0.1,RF+2.3,(DZ0+DZ1)/2,3),0);
+// corridor: 2x2 steel + boards partition (~7 cm) at X 3.21-3.28 from Y 0.57 to 3.67, return wall at Y 0.57-0.64 behind the stair opening, room door 0.80 at Y 1.70-2.50
+{const pw=M(0xf1eee7), CH=RF+2.40;
+ B(PX0,PX1,RF,CH,FW+0.57,FW+1.70,pw,L3); B(PX0,PX1,RF+2.10,CH,FW+1.70,FW+2.50,pw,L3); B(PX0,PX1,RF,CH,FW+2.50,RFW,pw,L3);
+ B(0.2,PX1,RF,CH,FW+0.57,FW+0.64,pw,L3);
+ cutables.push(B(0.2,PX0,CH,CH+0.02,FW+0.64,RFW,pw,L3));   // corridor ceiling
+ setTimeout(()=>tag('Corridor 0.90',0.7,RF+1.6,FW+2.6,3),0);}
+const rmHinge=new THREE.Group(); rmHinge.position.set(PX1,RF,FW+1.70); L3.add(rmHinge); B(-0.02,0.02,0,2.05,0,0.80,M(0xb08a62),rmHinge);   // room door, swings into the room
+// rooftop T&B (29 Nov late): 2.00 x 1.25 inside at X 0-2.00, Y 3.55-4.80; 15 cm wet wall at Y 3.40-3.55 holding every pipe;
+// fixtures in one row on the wet wall facing the street: shower strip 0.75 along the outer wall (faucet, wall-side linear drain), WC (centre X 1.15), lav (X 1.58-2.00);
+// door 0.70 in the deck-side wall at Y 4.02-4.72, hinged at the street end, swings in; full-width high jalousie ribbon 1.80 x 0.30 (2.10-2.40); exhaust fan on the outer wall
+{const wt=M(0xe9e6df), por=M(0xf7f7f5,{roughness:.3}), x0=TBX0-0.08;
+ B(x0,W,RF,RF+0.10,FW+3.40,TBZ0,conc,L3); B(x0,W,RF+0.10,RF+2.40,FW+3.40,TBZ0,wt,L3);                               // 15 cm wet wall on a 10 cm curb
+ B(x0,TBX0,RF,RF+0.6,TBZ0,FW+4.02,conc,L3); B(x0,TBX0,RF+0.6,ruY(TBZ0)-0.22,TBZ0,FW+4.02,cladL,L3);                  // deck-side wall
+ B(x0,TBX0,RF+2.10,ruY(TBZ1)-0.22,FW+4.02,FW+4.72,cladL,L3); B(x0,TBX0,RF,ruY(TBZ1)-0.22,FW+4.72,TBZ1+0.08,cladL,L3);
+ B(x0,W,RF,RF+0.6,TBZ1,TBZ1+0.08,conc,L3); wallX(x0,W,TBZ1+0.04,0.08,RF+0.6,ruY(TBZ1)-0.22,cladL,L3,[[XX(1.90),XX(0.10),RF+2.10,RF+2.40]]);
+ B(XX(1.90),XX(0.10),RF+2.10,RF+2.40,TBZ1+0.04,TBZ1+0.05,mat.glass,L3); B(XX(1.90),XX(0.10),RF+2.38,RF+2.41,TBZ1,TBZ1+0.08,blk,L3);
+ B(x0,W,RF+2.40,ruY(FW+3.40)-0.22,FW+3.40,TBZ0,wt,L3);
+ cutables.push(B(x0,W,RF+2.4,RF+2.43,TBZ0,TBZ1+0.08,wt,L3));  // T&B ceiling
+ const tdH=new THREE.Group(); tdH.position.set(TBX0-0.04,RF+0.05,FW+4.72); L3.add(tdH); B(-0.02,0.02,0,2.0,-0.70,0,M(0xd4d0c8),tdH); tdH.rotation.y=-1.0;   // swings into the T&B
+ B(XX(0.75),W,RF,RF+0.015,TBZ0,TBZ1,M(0xbfc4c6),L3);                                                                // open shower strip 0.75 along the outer wall
+ B(XX(0.62),XX(0.48),RF,RF+0.02,TBZ0,TBZ0+0.08,M(0x8a9095),L3);                                                     // wall-side linear drain
+ cyl(0.06,0.02,M(0xc0c4c6,{metalness:.6}),L3,XX(0.20),RF+2.0,TBZ0+0.12);                                           // shower head
+ B(XX(1.15)-0.19,XX(1.15)+0.19,RF,RF+0.4,TBZ0+0.2,TBZ0+0.62,por,L3); B(XX(1.15)-0.2,XX(1.15)+0.2,RF+0.4,RF+0.8,TBZ0,TBZ0+0.18,por,L3);  // rear-outlet WC
+ B(XX(2.00),XX(1.58),RF+0.8,RF+0.88,TBZ0,TBZ0+0.40,por,L3);                                                         // lav
+ B(W-0.04,W,RF+2.05,RF+2.30,TBZ0+0.8,TBZ0+1.05,M(0x9aa0a2),L3);                                                     // exhaust fan, high on the outer wall
+ setTimeout(()=>tag('Roof T&B 2.00 × 1.25',W-1.0,RF+1.3,(TBZ0+TBZ1)/2,3),0);}
+// room fit-out (suggested, rooftop-room plan 29 Nov late): queen bed head on the firewall in the outer corner, side table, storage up to 2.10
+// running into the back corner behind the stair opening, wardrobe on the outer wall at Y 2.00-3.30, desk under the jalousie; 1.50 clear to the T&B wall
 {const sh=M(0xcdb38c), mat2=M(0xeeeae2), ZB=-D;
  B(W-1.52,W,RF,RF+0.32,ZB,ZB+1.90,mat.oak,L3); B(W-1.50,W-0.02,RF+0.32,RF+0.5,ZB+0.02,ZB+1.88,mat2,L3);   // queen bed 152x190
  [[W-1.45,W-0.80],[W-0.72,W-0.07]].forEach(([a,b])=>B(a,b,RF+0.5,RF+0.62,ZB+0.08,ZB+0.45,M(0xf7f5ef),L3));             // 2 pillows
- B(W-2.00,W-1.60,RF,RF+0.5,ZB,ZB+0.40,mat.oak,L3);                                                                  // side table
- B(W-3.30,W-2.10,RF,RF+1.8,ZB,ZB+0.45,sh,L3);                                                                       // storage 1.20
- B(W-0.55,W,RF,RF+2.0,ZB+2.05,ZB+3.62,sh,L3); B(W-0.56,W-0.55,RF+0.1,RF+1.9,ZB+2.82,ZB+2.85,M(0x6b5a45),L3);     // wardrobe on the outer wall
+ B(XX(2.00),XX(1.60),RF,RF+0.5,ZB,ZB+0.40,mat.oak,L3);                                                              // side table
+ B(0.22,XX(2.10),RF,RF+1.8,ZB,ZB+0.50,sh,L3);                                                                        // storage up to 2.10, into the back corner
+ B(W-0.55,W,RF,RF+2.0,ZB+2.00,ZB+3.30,sh,L3); B(W-0.56,W-0.55,RF+0.1,RF+1.9,ZB+2.63,ZB+2.66,M(0x6b5a45),L3);     // wardrobe on the outer wall
  B(JX0+0.02,JX1-0.02,RF+0.72,RF+0.76,RFW-0.6,RFW,mat.oak,L3); [[JX0+0.02,JX0+0.06],[JX1-0.06,JX1-0.02]].forEach(([a,b])=>B(a,b,RF,RF+0.72,RFW-0.58,RFW-0.02,mat.oak,L3));   // desk under the jalousie
- B(JX0+0.35,JX1-0.35,RF,RF+0.45,RFW-0.75,RFW-1.1,M(0x3a3633),L3); B(JX0+0.35,JX1-0.35,RF+0.45,RF+0.9,RFW-1.05,RFW-1.1,M(0x3a3633),L3);   // chair
- B(1.0,2.6,RF,RF+0.01,-8.9,-10.2,M(0xc9bfae),L3);}                                                                  // rug
+ B(JX0+0.25,JX1-0.25,RF,RF+0.45,RFW-0.75,RFW-1.1,M(0x3a3633),L3); B(JX0+0.25,JX1-0.25,RF+0.45,RF+0.9,RFW-1.05,RFW-1.1,M(0x3a3633),L3);   // chair
+ B(1.5,3.0,RF,RF+0.01,ZB+2.1,ZB+3.1,M(0xc9bfae),L3);}                                                                 // rug
 // washer-dryer on the covered deck, against the closed room's SW wall left of the window (RCD circuit, pump-fed water, floor drain)
 // washer-dryer removed (Rowil 18 Nov)
 
@@ -523,11 +534,11 @@ function tag(txt,x,y,z,lv){const d=document.createElement('div');d.className='ta
 tag('Car bay',2.6,1.2,-3.6,1); tag('Dining',1.6,1.3,-6.3,1); tag('Kitchen',1.6,1.3,-9.6,1);
 [['Bar counter',0.3,1.25,-8.8],['Prep',0.3,1.05,-10.0],['Stove',0.3,1.05,-11.0],['Sink',1.37,1.05,-11.9],['Trash',0.81,0.95,-11.6],['Fridge',2.14,1.85,-D+0.36]].forEach(([t,x,y,z])=>{tag(t,x,y,z,1);tags[tags.length-1].only=1;}); tag('T&B',3.4,1.3,-11.5,1);
 tag('Terrace',2.2,Y2+1.2,-2.0,2); tag('Living',1.6,Y2+1.3,-5.5,2); tag('Bedroom',2.2,Y2+1.3,-10.3,2); tag('Stair annex',AX0+0.6,Y2+1.6,-7.6,2);
-tag('Roof deck (open)',2.2,RF+1.0,-4.2,3); tag('Covered deck',1.2,RF+1.0,RFW+0.8,3); tag("Neighbour's slab (shared)",NX0+2.5,RF+0.8,-4.3,3); tag('Roof room',2.8,RF+1.3,-10.2,3);  tag("Neighbour's corrugated roof",(NX0+AX0)/2,RF+0.2,-9.5,3);
+tag('Roof deck (open)',2.2,RF+1.0,-4.2,3); tag('Covered deck',1.2,RF+1.0,RFW+0.9,3); tag("Neighbour's slab (shared)",NX0+2.5,RF+0.8,-4.3,3); tag('Roof room',2.8,RF+1.3,-10.2,3);  tag("Neighbour's corrugated roof",(NX0+AX0)/2,RF+0.2,-9.5,3);
 
 // ---------- fans (Rowil 18 Nov): kitchen wall fan, stand fans on the terrace, in the bedroom and the roof room ----------
 // placed against walls and in corners, clear of doors and walkways. The kitchen has no free floor, so its fan is wall-mounted on the T&B side wall.
-const SF={fk:{par:L1,x:2.42,y:0,z:-10.75,ax:0.9,az:-11.4,wall:true},ft:{par:L2,x:0.35,y:Y2,z:-0.35,ax:2.2,az:-1.3},fb:{par:L2,x:2.3,y:Y2,z:-9.35,ax:2.6,az:-11.2},fr:{par:L3,x:2.2,y:RF,z:-8.3,ax:2.8,az:-10.5}};
+const SF={fk:{par:L1,x:2.42,y:0,z:-10.75,ax:0.9,az:-11.4,wall:true},ft:{par:L2,x:0.35,y:Y2,z:-0.35,ax:2.2,az:-1.3},fb:{par:L2,x:2.3,y:Y2,z:-9.35,ax:2.6,az:-11.2},fr:{par:L3,x:2.0,y:RF,z:-9.5,ax:2.8,az:-11.0}};
 const sfHeads=[];
 {const fm=M(0xf2f2ee,{roughness:.6}), fd=M(0x9aa3a8,{metalness:.4,roughness:.4});
  for(const id in SF){const f=SF[id], g=new THREE.Group(); g.position.set(f.x,f.y,f.z); g.rotation.y=Math.atan2(f.ax-f.x,f.az-f.z); f.par.add(g);
@@ -551,8 +562,8 @@ const OP=[
  {id:'rd',name:'Annex barn door',open:true,pos:[0,Y2+1.0,RDz0-0.4]},
  {id:'cf',name:'Living ceiling fan',open:true,pos:[W/2,C2-0.45,(yL+VZ0)/2]},
  {id:'rj',name:'Roof room jalousie',open:true,pos:[(JX0+JX1)/2,RF+1.45,RZ2]},
- {id:'rf',name:'Roof room front door',open:false,pos:[(FDX0+FDX1)/2,RF+1.0,RZ2]},
- {id:'rm',name:'Roof room door',open:true,pos:[0.1,RF+1.0,(DZ0+DZ1)/2]},
+ {id:'rf',name:'Corridor deck door',open:false,pos:[(FDX0+FDX1)/2,RF+1.0,RZ2]},
+ {id:'rm',name:'Roof room door',open:true,pos:[PX1,RF+1.0,FW+2.1]},
  {id:'fk',name:'Kitchen wall fan',open:true,pos:SF.fk.mk},
  {id:'ft',name:'Terrace stand fan',open:true,pos:SF.ft.mk},
  {id:'fb',name:'Bedroom stand fan',open:true,pos:SF.fb.mk},
@@ -576,8 +587,8 @@ const P=[
   pts:[[1.6,Y2+1.2,-6.4],[0.85,Y2+1.1,yB+0.3],[0.85,Y2+1.1,yB-0.4],[1.4,Y2+1.3,-10.6],[0.6,Y2+2.0,-11.8],[0.28,Y2+2.1,-D],[0.28,Y2+2.2,-D-1.2]]},
  {name:'Roof deck cross-breeze',rooms:['Roof deck'],req:[],modes:['sw','ne'],
   pts:[[2.2,RF+1.6,yL+2.0],[2.2,RF+1.6,yL],[1.8,RF+1.6,-4.6],[0.2,RF+1.7,-5.4],[-1.5,RF+1.7,-5.4],[NX0+1.0,RF+1.6,-5.4],[NX0-1.2,RF+1.6,-5.3]]},
- {name:'Roof room through-flow',rooms:['Roof room'],req:[['rj','rf'],['rm']],modes:['sw','ne'],
-  pts:[[2.1,RF+1.6,-4.6],[2.1,RF+1.5,RZ2+0.4],[2.1,RF+1.4,RZ2-0.5],[1.8,RF+1.3,-9.0],[0.8,RF+1.3,-10.0],[0.1,RF+1.3,(DZ0+DZ1)/2],[-0.5,RF+1.5,(DZ0+DZ1)/2],[AX0+0.4,RF+1.8,-10.8],[AX0-1.2,RF+1.9,-10.6],[NX0-0.8,RF+2.0,-10.2]]},
+ {name:'Roof room through-flow',rooms:['Roof room'],req:[['rj'],['rm']],modes:['sw','ne'],
+  pts:[[1.85,RF+1.6,-4.6],[1.85,RF+1.5,RZ2+0.4],[1.85,RF+1.4,RZ2-0.5],[1.7,RF+1.3,FW+2.6],[1.19,RF+1.3,FW+2.1],[0.7,RF+1.3,FW+1.5],[0.1,RF+1.3,(DZ0+DZ1)/2],[-0.5,RF+1.5,(DZ0+DZ1)/2],[AX0+0.4,RF+1.8,-10.8],[AX0-1.2,RF+1.9,-10.6],[NX0-0.8,RF+2.0,-10.2]]},
  {name:'Living ceiling fan',rooms:['Living'],req:[['cf']],modes:['sw','ne','calm'],fixedDir:true,
   pts:[[CFX,C2-0.4,CFZ],[CFX,Y2+0.9,CFZ],[CFX+1.2,Y2+0.5,CFZ+0.6],[CFX+1.6,Y2+1.4,CFZ-0.4],[CFX+0.9,C2-0.4,CFZ-1.0],[CFX-0.9,C2-0.4,CFZ+1.0],[CFX-1.6,Y2+1.2,CFZ+0.4],[CFX-1.2,Y2+0.5,CFZ-0.6],[CFX,Y2+0.9,CFZ-0.05]]},
  {name:'Kitchen wall fan',rooms:['Kitchen'],req:[['fk']],modes:['sw','ne','calm'],fixedDir:true,
@@ -640,7 +651,7 @@ function rebuild(){
   const score=Object.fromEntries(roomsAll.map(r=>[r,0]));
   P.forEach(p=>{p.on=active(p);p.pts3.visible=p.on;if(p.on)p.rooms.forEach(r=>score[r]+=1);});
   if(O.tb.open&&score['Kitchen']>0)score['T&B']=1;
-  if((O.rj.open||O.rf.open)&&O.rm.open){ if(wind==='sw') score['Roof room']+=1;   // habagat blows into the front jalousie (under the 1.35 m roof) and out the stair door
+  if(O.rj.open&&O.rm.open){ if(wind==='sw') score['Roof room']+=1;   // habagat blows into the front jalousie (under the 1.35 m roof) and out the stair door
     if(wind==='calm') score['Roof room']=Math.max(score['Roof room'],1); }   // no wind: warm air still rises out through the door to the stair opening
   score['Roof T&B']=1+(score['Roof room']>0?1:0);   // high exhaust window + fan, helped when the roof room is flowing
   listEl.innerHTML=roomsAll.map(r=>{const s=score[r];const [c,t]=s>=2?['g','Good']:s===1?['m','Some']:['b','Still air'];const T=roomTemp(r,s);const fanOn=FANS[r]&&O[FANS[r]].open&&!(acOn&&r==='Roof room'); const tt=T==null?'outdoors':Math.round(T)+' °C'+(fanOn?'*':'');return `<div><span>${r}</span><span class="pill ${c}">${t}</span><span class="deg" style="color:${tCol(T)}">${tt}</span></div>`;}).join('')+`<div class="cap">Estimated air temperature, ${SEAS[season].lbl}${acOn?', roof room aircon set to 25 °C (keep its slider and door shut)':''}.${Object.values(FANS).some(id=>O[id].open)?' * stand fan on: feels about 2–3 °C cooler on the skin.':''}</div>`;
@@ -648,7 +659,7 @@ function rebuild(){
   if(!O.rd.open) tips.push('With the stair room barn door shut, the 2nd floor has no outlet on the back side, so cross-flow mostly stops.');
   if(!O.pt.open&&!O.pw.open) tips.push('Partition door and window closed: the ground floor behind the car bay only gets air from the stairwell.');
   if(!O.bd.open) tips.push('Bedroom door shut: only the small exhaust fan moves air (fine with the aircon on).');
-  if(!(O.rj.open||O.rf.open)||!O.rm.open) tips.push('Roof room needs its front jalousie (or front door) and the stair door open for air to pass through.');
+  if(!O.rj.open||!O.rm.open) tips.push('Roof room needs its jalousie and its door to the corridor open, so air runs out through the open stair opening.');
   if(wind==='ne') tips.push('Amihan hits the solid back walls of the house and roof room; on the roof it swings in from the open side over the neighbour\'s roof, and in the house it runs back to front through the stair.');
   if(wind==='calm') tips.push('No wind: warm air rises up the old stairwell and the steel stair and leaves through the stair opening on the roof. The new roof shades that opening, which keeps this chimney effect working.');
   if(score['T&B']===0) tips.push('T&B has no window, so it needs its door open or an exhaust fan.');
@@ -699,25 +710,24 @@ ceil(0,W/IN,0,99,LC,L2); ceil(0,W/IN,99,254,LC,L2); ceil(0,VX0/IN,254,326,LC,L2)
  const run=(pts,par)=>{for(let i=1;i<pts.length;i++){const m=bar(pts[i-1],pts[i],0.018,em.run,par);m.userData.run=1;elec.push(m);}};
  const gR=C1-0.06, uR=Y2+2.37;
  run([[W-0.04,gR,-4*IN],[W-0.04,gR,-205*IN],[110*IN,gR,-205*IN],[110*IN,gR,-270*IN],[110*IN,uR,-270*IN]],L1);
- run([[110*IN,uR,-270*IN],[160*IN,uR,-270*IN],[160*IN,RF,-270.5*IN]],L2);
+ run([[110*IN,uR,-270*IN],[110*IN,uR,-345.2*IN],[97.7*IN,uR,-345.2*IN],[97.7*IN,RF,-345.2*IN]],L2);   // 29 Nov late: living ceiling -> bedroom ceiling -> bore E
  eTag('Riser',110*IN,1.6,-270*IN,1);
- // rooftop feed (29 Nov proposal, electrician to confirm): living ceiling -> small core E through the roof slab where the T&B's street wall
- // sits -> up inside that wall -> junction box above the T&B ceiling (access hatch) -> through the T&B back wall into the room's wall frames
- run([[160*IN,RF,-270.5*IN],[160*IN,RF+2.5,-270.5*IN],[150*IN,RF+2.5,-330*IN],[100*IN,RF+2.5,-334*IN]],L3); eBox(L3,150*IN,RF+2.5,-330*IN,0.14,0.08,0.14,em.ded); eTag('Roof feed: core E, JB above T&B ceiling (to confirm)',140*IN,RF+2.8,-300*IN,3);
+ // rooftop feed (29 Nov late proposal, electrician to confirm): bedroom ceiling -> small bore E (X 1.95) in the T&B wet wall's bore row
+ // -> up inside the wet wall end -> junction box above the T&B ceiling (access hatch) -> into the room's wall frames
+ run([[97.7*IN,RF,-345.2*IN],[97.7*IN,RF+2.5,-345.2*IN],[97.7*IN,RF+2.5,-338*IN],[60*IN,RF+2.5,-338*IN]],L3); eBox(L3,97.7*IN,RF+2.5,-343*IN,0.14,0.08,0.14,em.ded); eTag('Roof feed: bore E, JB above T&B ceiling (to confirm)',100*IN,RF+2.8,-330*IN,3);
  const RP=(x,y)=>[x*IN,-y*IN];
- // lights: room front + back, stair landing, eave downlight over the deck walkway, T&B IP light
- [[75,338,2.6],[87,432,2.75],[-25,400,2.42],[70,288,2.8],[139,303,2.38]].forEach(([x,y,h])=>{const [a,b]=RP(x,y);elec.push(cyl(0.09,0.03,em.lt,L3,a,RF+h,b));});
- eTag('Eave downlight',70*IN,RF+3.0,-288*IN,3);
- // sockets: desk under the jalousie (front wall), bed head, dresser on the outer wall (1.0 m), annex wall between the doors, WP outside on the front wall
- [[95,306.5,0.3],[102,481,0.3],[174.5,360,1.0],[0,395,0.3],[90,303,1.2]].forEach(([x,y,h])=>{const [a,b]=RP(x,y);eBox(L3,EPX(x),RF+h,y>478?-D+0.03:b,0.08,0.11,0.08,em.sock);});
- [[2,418],[-3,375],[97,303]].forEach(([x,y])=>{const [a,b]=RP(x,y);eBox(L3,EPX(x)+(x===-3?-0.08:0),RF+1.3,b,0.09,0.12,0.09,em.sw);});
+ // lights: room front + back, corridor, stair landing (annex), eave downlight over the deck, T&B IP light
+ [[111.5,379.6,2.6],[111.5,442.6,2.75],[27.6,399.3,2.38],[-25,400,2.42],[72,308.8,2.8],[135.1,317.8,2.38]].forEach(([x,y,h])=>{const [a,b]=RP(x,y);elec.push(cyl(0.09,0.03,em.lt,L3,a,RF+h,b));});
+ eTag('Eave downlight',72*IN,RF+3.0,-308.8*IN,3); eTag('Corridor light',27.6*IN,RF+2.6,-399.3*IN,3);
+ // sockets: desk under the jalousie, bed head, wardrobe (outer wall 1.0 m), partition room side, WP outside on the front wall
+ [[72.1,337.3,0.3],[109,481,0.3],[174.5,405,1.0],[48.1,364,0.3],[52.5,333.6,1.2]].forEach(([x,y,h])=>{const [a,b]=RP(x,y);eBox(L3,EPX(x),RF+h,y>478?-D+0.03:b,0.08,0.11,0.08,em.sock);});
+ [[45.4,419],[48.1,381.6],[91.8,326.5]].forEach(([x,y])=>{const [a,b]=RP(x,y);eBox(L3,a,RF+1.3,b,0.09,0.12,0.09,em.sw);});
  eBox(L1,W-0.04,1.2,-138.5*IN,0.08,0.16,0.12,em.ded); eTag('Pump outlet (WP, RCD)',W-0.3,1.45,-138.5*IN,1);   // pump dedicated outlet, layout v22
- eBox(L3,49*IN,RF+2.3,-306.5*IN,0.16,0.12,0.08,em.ded); eTag('AC outlet 2.3 m',49*IN,RF+2.55,-306.5*IN,3);    // window AC moved to the louvre band (29 Nov), same circuit 13
- eBox(L3,W-0.04,RF+2.2,-297*IN,0.06,0.22,0.22,EM(0x7f8c8d)); eTag('Exhaust fan',W-0.3,RF+2.45,-297*IN,3);
+ eBox(L3,51.7*IN,RF+2.3,-337.3*IN,0.16,0.12,0.08,em.ded); eTag('AC outlet 2.3 m',51.7*IN,RF+2.55,-337.3*IN,3);    // window AC in the louvre band over the 0.90 jalousie, same circuit 13
+ eBox(L3,W-0.04,RF+2.2,-308.8*IN,0.06,0.22,0.22,EM(0x7f8c8d)); eTag('Exhaust fan',W-0.3,RF+2.45,-308.8*IN,3);
  // bedroom T&B (2nd floor): IP light, exhaust fan in the ceiling (duct route to confirm), 2-gang switch outside its door
  elec.push(cyl(0.09,0.03,em.lt,L2,139*IN,Y2+2.16,-367*IN)); eBox(L2,155*IN,Y2+2.12,-385*IN,0.22,0.06,0.22,EM(0x7f8c8d)); eBox(L2,99*IN,Y2+1.3,-388*IN,0.09,0.12,0.09,em.sw); eTag('Bedroom T&B 2G',99*IN,Y2+1.55,-388*IN,2);
- eBox(L3,105*IN,RF+1.3,-281*IN,0.09,0.12,0.09,em.sw);
- {const [a,b]=RP(10,470); eBox(L3,a,RF+2.1,b,0.16,0.05,0.24,em.net); eTag('Mesh node 3',a+0.2,RF+2.35,b,3);}
+ {const [a,b]=RP(72,458); eBox(L3,a,RF+2.1,b,0.16,0.05,0.24,em.net); eTag('Mesh node 3',a+0.2,RF+2.35,b,3);}
 // switch -> light connections (gang mapping from the electrical thread): up from the switch, across the ceiling, down to each load
  {const SW=[
   // [floor, label, switch x,y(in) , [[gang loads: [x,y,h] in plan inches, h above that floor]]]
@@ -739,9 +749,9 @@ ceil(0,W/IN,0,99,LC,L2); ceil(0,W/IN,99,254,LC,L2); ceil(0,VX0/IN,254,326,LC,L2)
   // kitchen under-cabinet LED strip (gang 2 of the kitchen switch)
   eBox(L1,1.45,1.48,-D+0.32,1.7,0.02,0.04,em.lt);
   // roof: deck switch -> 2 deck lights, room switch -> room light
-  const rm=EM(gcol[0]),rm2=EM(gcol[1]); [[[-3*IN-0.08,RF+1.3,-375*IN],[[-25*IN,-400*IN]],rm],[[0.03,RF+1.3,-418*IN],[[75*IN,-338*IN],[87*IN,-432*IN]],rm],[[0.07,RF+1.3,-418*IN],[[70*IN,-288*IN]],rm2],[[97*IN,RF+1.3,-303*IN],[[139*IN,-303*IN]],rm],[[97*IN+0.04,RF+1.3,-303*IN],[[W-0.04,-297*IN]],rm2]].forEach(([s0,ls,mm])=>ls.forEach(([x,z])=>{
+  const rm=EM(gcol[0]),rm2=EM(gcol[1]); [[[-3*IN-0.08,RF+1.3,-375*IN],[[-25*IN,-400*IN]],rm],[[45.4*IN,RF+1.3,-419*IN],[[27.6*IN,-399.3*IN]],rm],[[45.4*IN+0.04,RF+1.3,-419*IN],[[72*IN,-308.8*IN]],rm2],[[48.1*IN,RF+1.3,-381.6*IN],[[111.5*IN,-379.6*IN],[111.5*IN,-442.6*IN]],rm],[[91.8*IN,RF+1.3,-326.5*IN],[[135.1*IN,-317.8*IN]],rm],[[91.8*IN+0.04,RF+1.3,-326.5*IN],[[W-0.04,-308.8*IN]],rm2]].forEach(([s0,ls,mm])=>ls.forEach(([x,z])=>{
    const a=s0,b=[s0[0],RF+2.45,s0[2]],c=[x,RF+2.45,z]; [[a,b],[b,c]].forEach(([p0,p1])=>{const me=bar(p0,p1,0.014,mm,L3);me.userData.run=1;elec.push(me);});}));
-  tag('Landing 1G',-3*IN,RF+1.55,-375*IN,3);tags[tags.length-1].el=1; tag('Room 2G',0.2,RF+1.55,-418*IN,3);tags[tags.length-1].el=1; tag('T&B 2G',97*IN,RF+1.55,-303*IN,3);tags[tags.length-1].el=1;}
+  tag('Landing 1G',-3*IN,RF+1.55,-375*IN,3);tags[tags.length-1].el=1; tag('Corridor 2G',45.4*IN,RF+1.55,-419*IN,3);tags[tags.length-1].el=1; tag('Room 1G',48.1*IN,RF+1.55,-381.6*IN,3);tags[tags.length-1].el=1; tag('T&B 2G',91.8*IN,RF+1.55,-326.5*IN,3);tags[tags.length-1].el=1;}
  elec.forEach(m=>{m.visible=false; if(!m.userData.run&&m.material!==em.cord&&m.geometry.type!=='BoxGeometry'||m.geometry.type==='BoxGeometry'&&m.material!==em.ded||m.geometry.parameters.depth<0.5) if(!m.userData.run&&m.material!==em.cord) m.scale.multiplyScalar(1.5);});
 }
 // ---------- levels, cutaway, views ----------
@@ -766,12 +776,17 @@ pRun([[54,466,-0.2],[54,456,-0.22],[116,456,-0.29]],pmD);
 pRun([[166,266,-0.45],[116,250,-0.45]],pmD,0.05);
 pBox(14,92,372,448,-1.4,-0.06,PM(0x495057,{opacity:.3})); pTag('Old septic: shared, stays for neighbours; our lines capped',53,410,-0.3,1);
 curV=0;
-// roof T&B stack + water riser + vent in a boxed chase up the stairwell corner, through one slab core
-// 29 Nov: rooftop T&B pushed out to 3.80-5.30 m from the firewall. 3 cores (WC 110, lav 50, floor drain 75) drop into the stairwell
-// ceiling under the roof slab and run to the stack top; core V (vent 50 + water ½") sits on the stack against the T&B's street wall
-pRun([[166,266,-0.45],[166,266,C2-0.3]],pmD,0.05); pRun([[166,266,C2-0.3],[166,266,RF+3.45]],pmV,0.03);
-pRun([[159,316,RF+0.02],[159,316,C2-0.12],[166,268,C2-0.3]],pmD,0.045); pRun([[134,324.5,RF+0.5],[134,324.5,C2-0.1],[159,316,C2-0.12]],pmD,0.03); pRun([[157,289,RF+0.02],[157,289,C2-0.14],[166,268,C2-0.28]],pmD,0.035);
-pTag('Stack + riser (chase)',166,266,Y2+1.2,2); pTag('Roof T&B: 3 cores, pipes in the stairwell ceiling',150,300,C2-0.35,2); pTag('Core V: vent + water',166,266,RF+1.6,3);
+// ground stack in the stairwell corner chase (unchanged below the 2nd floor)
+pRun([[166,266,-0.45],[166,266,Y2-0.3]],pmD,0.05);
+pTag('Stack + riser (chase)',166,266,Y2+1.2,2);
+// 29 Nov late: rooftop T&B 2.00 x 1.25 (Y 3.55-4.80) with a 15 cm wet wall at Y 3.40-3.55. One row of bores at Y 3.475 (plan y 345.2) behind the beam,
+// landing in the bedroom T&B ceiling: water (X 0.20), floor drain 75 (X 0.55), WC 110 (X 1.15), lav 50 (X 1.65, shifted off the WC), bore E (X 1.95, wiring).
+// Drains hang in the bedroom T&B ceiling to riser core B4 (~100 mm, bedroom T&B corner), drop into the ground ceiling and join the stack chase.
+// The 50 mm vent rises inside the rooftop wet wall and out through the roof sheet (flashing boot).
+pRun([[129.2,345.2,RF+0.02],[129.2,345.2,C2-0.12],[170,341,C2-0.16]],pmD,0.045); pRun([[109.5,345.2,RF+0.5],[109.5,345.2,C2-0.1],[129.2,345.2,C2-0.12]],pmD,0.03); pRun([[152.8,345.2,RF+0.02],[152.8,345.2,C2-0.14],[170,341,C2-0.16]],pmD,0.035);
+pRun([[170,341,C2-0.16],[170,341,Y2-0.2],[166,300,Y2-0.26],[166,266,Y2-0.3]],pmD,0.05);
+pRun([[135,346,RF+0.4],[135,346,ruY(-D+3.475)+0.15]],pmV,0.03);
+pTag('Roof T&B: one bore row into the bedroom T&B ceiling',140,345,C2-0.35,2); pTag('Riser core B4',170,341,Y2+1.2,2); pTag('Vent 50 out through the roof',135,346,RF+3.0,3);
 // master-bedroom T&B (own pipes): cores B1 WC 110, B2 shower 75, B3 lav 50 through the 2nd floor slab, drains hung in the ground ceiling to the stack
 pRun([[159,382,Y2+0.02],[159,382,Y2-0.15],[166,272,Y2-0.3],[166,266,Y2-0.3]],pmD,0.045); pRun([[126,390,Y2+0.5],[126,390,Y2-0.12],[159,382,Y2-0.15]],pmD,0.03); pRun([[167,344,Y2+0.02],[167,344,Y2-0.2],[166,300,Y2-0.26]],pmD,0.035);
 pTag('Bedroom T&B drains (own line, ground ceiling)',150,360,Y2-0.4,1);
@@ -790,8 +805,8 @@ pRun([[168,138,0.4],[168,138,GC+0.15],[173.5,146,GC+0.15],[173.5,240,GC+0.15],[1
 {const D=(a,b)=>{const n=Math.max(2,Math.round(Math.hypot(b[0]-a[0],b[1]-a[1],(b[2]-a[2])/0.0254)/8));for(let k=0;k<n;k+=2){const t0=k/n,t1=Math.min(1,(k+1)/n);pRun([a.map((v,i)=>v+(b[i]-v)*t0),a.map((v,i)=>v+(b[i]-v)*t1)],pmW,0.016);}};
  D([173.5,212,GC+0.15],[170,222,GC+0.15]); D([170,222,GC+0.15],[170,222,1.2]); D([170,222,1.2],[170,227,1.2]); D([170,227,1.2],[170,227,GC+0.1]); D([170,227,GC+0.1],[130,240,GC+0.1]); D([130,240,GC+0.1],[130,425,GC+0.1]);}
 pBox(167,173,219,225,1.1,1.3,pmP); pBox(167,173,225,229,1.1,1.3,pmP);
-// roof T&B riser up the chase
-pRun([[166,262,GC+0.15],[167,268,RF+1.0]],pmW,0.025); pRun([[167,268,RF+1.0],[172,276,RF+1.0],[172,329,RF+1.0],[159,330,RF+0.25]],pmW,0.02); pRun([[172,329,RF+1.0],[134,330,RF+0.6]],pmW,0.02); pRun([[172,295,RF+1.0],[173,295,RF+1.1]],pmW,0.02);
+// roof T&B water: off the bedroom T&B tee, up the corner through the water bore (X 0.20) and along the wet wall to the shower, WC and lav
+pRun([[172,345,Y2+1.0],[166.6,345.2,Y2+1.0],[166.6,345.2,RF+1.0],[166.6,344,RF+1.0],[109.5,344,RF+1.0]],pmW,0.02); pRun([[129.2,344,RF+1.0],[129.2,343,RF+0.25]],pmW,0.018); pRun([[109.5,344,RF+1.0],[109.5,343,RF+0.6]],pmW,0.018);
 pRun([[166,262,Y2+1.0],[172,300,Y2+1.0],[172,392,Y2+1.0],[159,394,Y2+0.25]],pmW,0.02); pRun([[172,392,Y2+1.0],[126,394,Y2+0.6]],pmW,0.02);   // bedroom T&B tee off the pump riser
 // terrace hose faucet (19 Nov, v2): tee off the pump main, painted surface pipe on the car bay ceiling, ~32 mm core up through the 2nd floor slab, stub to the bib
 pRun([[173,170,GC+0.15],[173,170,Y2-0.15],[150,160,Y2-0.15],[150,50,Y2-0.15],[165,36,Y2-0.15],[165,36,Y2+0.1],[174.5,32,Y2+0.1],[174.5,32,Y2+1.0]],pmW,0.018); pBox(147,153,117,123,Y2-0.3,Y2-0.08,pmP);
@@ -800,8 +815,8 @@ pTag('Terrace dual tap (hose + washer)',172,32,Y2+1.25,2);
 B(150.5*IN,W,Y2,Y2+0.85,-38*IN,-62*IN,M(0xf2f2f0,{roughness:.4}),L2); B(146*IN,W,Y2,Y2+0.05,-28*IN,-66*IN,M(0xc9cdd0),L2);
 pRun([[173,56,Y2+0.9],[173,56,Y2+0.05],[173,63,Y2+0.05],[173,0,Y2+0.05],[173,-6,Y2+0.05],[173,-6,0.0]],pmD,0.03); pRun([[149,63,Y2+0.03],[173,63,Y2+0.04]],pmD,0.025);
 pBox(168,178,-11,-1,-0.1,0.0,pmP); pTag('Washer drain (50 mm) to street drain',165,-8,0.4,1); pTag('Washer + floor drain',160,50,Y2+1.1,2); pTag('Terrace faucet valve',150,120,Y2-0.45,1);
-// rooftop outdoor faucet (19 Nov): tee off the T&B supply, through the front wall to a bib outside, by the WP socket
-pRun([[167,268,RF+1.0],[160,268,RF+0.6]],pmW,0.018); pTag('Roof hose bib (on the T&B street wall)',150,264,RF+0.85,3);
+// rooftop outdoor faucet: tee off the T&B supply along the wet wall, out through the T&B deck-side wall to a bib at 0.6 m
+pRun([[109.5,344,RF+1.0],[94,344,RF+1.0],[94,329.6,RF+0.6],[92,329.6,RF+0.6]],pmW,0.018); pTag('Roof hose bib (T&B deck-side wall)',92,329.6,RF+0.85,3);
 // hose bib on the partition, car side
 pRun([[173.5,200,GC+0.15],[88,200,GC+0.1],[88,194,GC+0.1],[88,194,0.6]],pmW,0.02);   // car bay hose bib on the pump
 pTag('City water in',46,486,0.6,1); pTag('Hose bib',88,194,0.85,1); pTag('Water tank 1,000 L',153,175.5,1.85,1); pTag('Pump (auto-stop inverter)',160,138.5,0.7,1); pTag('Check valve (sink cabinet)',53,474,0.75,1); pTag('Crossover valve (normally closed)',170,224,1.45,1);
@@ -838,7 +853,7 @@ function frame(now){const dt=Math.min((now-last)/1000,0.05);last=now;time+=reduc
   pHinge.rotation.y=st.pd*Math.PI/2; tbHinge.rotation.y=-st.tb*Math.PI/2; pgA.position.x=pgA0-st.pw*(30*IN-0.02); ptHinge.rotation.y=st.pt*Math.PI/2;
   blades.forEach(g=>g.rotation.x=-st.tw*1.3);
   slP[1].position.x=slX[1]-st.sl*sq*0.95; slP[2].position.x=slX[2]+st.sl*sq*0.95;
-  rmHinge.rotation.y=1.1*st.rm;   /* opens inward (Rowil 20 Nov) */ rjB.forEach(g=>g.rotation.x=-st.rj*1.3); rfHinge.rotation.y=st.rf*1.4; bdHinge.rotation.y=st.bd*Math.PI/2; rdHinge.position.z=RDz0+0.05-st.rd*0.88;
+  rmHinge.rotation.y=1.4*st.rm;   /* room door swings into the room */ rjB.forEach(g=>g.rotation.x=-st.rj*1.3); rfHinge.rotation.y=st.rf*1.4; bdHinge.rotation.y=st.bd*Math.PI/2; rdHinge.position.z=RDz0+0.05-st.rd*0.88;
   fan.rotation.z+=O.ex.open&&!reduce?dt*8:0; cfRot.rotation.y+=reduce?0:dt*9*st.cf; sfHeads.forEach(h=>h.bl.rotation.z+=reduce?0:dt*16*st[h.id]);
   P.forEach(p=>{if(!p.on)return; p.pts3.visible=!elecOn&&!plumOn&&(level>=2||p.rooms.some(r=>['Car bay','Dining','Kitchen','T&B'].includes(r))); const pos=p.pts3.geometry.attributes.position.array,col=p.pts3.geometry.attributes.color.array;
     const sp=SPEED[wind]*6/p.len; const rev=(wind==='ne'&&!p.fixedDir);

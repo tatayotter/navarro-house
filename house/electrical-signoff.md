@@ -35,7 +35,7 @@ All conductors are copper THHN/THWN-2 in PVC conduit (UV-rated or IMC where expo
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Lighting, ground floor | Car bay (2), outside front, dining + pendant, stair, kitchen (2) + motion-sensor counter strip, T&B light + exhaust fan | – | 230 | 1.0 | 15 A, 2P | 2 × 2.0 mm² + 2.0 mm² G | 20 mm | 25 | 0.2% |
 | 2 | Lighting, 2nd floor | Terrace, living (3) + 2 pendants + ceiling fan, annex stair, bedroom (2) + 2 bedside pendants + exhaust fan, bedroom T&B light + exhaust fan | – | 340 | 1.3 | 15 A, 2P | 2 × 2.0 mm² + 2.0 mm² G | 20 mm | 25 | 0.3% |
-| 3 | Lighting, rooftop | Roof room (2), roof T&B light + exhaust fan, stair landing, deck eave downlight | – | 140 | 0.6 | 15 A, 2P RCBO 30 mA | 2 × 2.0 mm² + 2.0 mm² G | 20 mm | 40 | 0.2% |
+| 3 | Lighting, rooftop | Roof room (2), corridor, roof T&B light + exhaust fan, stair landing, deck eave downlight | – | 155 | 0.7 | 15 A, 2P RCBO 30 mA | 2 × 2.0 mm² + 2.0 mm² G | 20 mm | 40 | 0.2% |
 | 4 | Kitchen counter (small appliance) | 4 counter outlets (incl. bar counter) + high wall-fan outlet | 5 | 1,500 | 6.5 | 20 A, 2P RCBO 30 mA | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 15 | 0.4% |
 | 5 | Fridge + range hood | Fridge outlet (1.0–1.2 m) + hood outlet (1.9 m) | 2 | 400 | 1.7 | 20 A, 2P | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 15 | 0.1% |
 | 6 | Induction cooktop | Built-in 2-burner induction, 30 A outlet/isolator | 1 | 3,500 | 15.2 | 30 A, 2P | 2 × 5.5 mm² + 3.5 mm² G | 25 mm | 15 | 0.7% |
@@ -45,11 +45,11 @@ All conductors are copper THHN/THWN-2 in PVC conduit (UV-rated or IMC where expo
 | 10 | Outlets, master bedroom | 5 outlets (bedsides with USB, desk, outer wall behind the new T&B) | 5 | 900 | 3.9 | 20 A, 2P | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 30 | 0.5% |
 | 11 | Aircon, master bedroom | 1.5 HP inverter split, outlet at 2.0 m | 1 | 1,800 | 7.8 | 20 A, 2P | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 30 | 1.1% |
 | 12 | Outlets, rooftop | Roof room (4) + outside WP (1) | 5 | 900 | 3.9 | 20 A, 2P RCBO 30 mA | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 40 | 0.7% |
-| 13 | Aircon, roof room | Window-type aircon (assumed 1.0 HP) in the front-wall louvre band, outlet at 2.3 m | 1 | 1,200 | 5.2 | 20 A, 2P RCBO 30 mA | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 40 | 0.9% |
+| 13 | Aircon, roof room | Window-type aircon (assumed 1.0 HP) in the louvre band over the 0.90 jalousie, outlet at 2.3 m | 1 | 1,200 | 5.2 | 20 A, 2P RCBO 30 mA | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 40 | 0.9% |
 | 14 | Water pump | 0.5 HP constant-pressure inverter pump, WP outlet at 1.2 m by the tank | 1 | 750 | 3.3 | 20 A, 2P RCBO 30 mA | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 5 | 0.1% |
 | 15 | Washing machine, terrace | Dedicated IP44 outlet at 1.2 m beside the washer tray | 1 | 1,000 | 4.3 | 20 A, 2P RCBO 30 mA | 2 × 3.5 mm² + 2.0 mm² G | 20 mm | 25 | 0.5% |
 
-**Connected load:** 16,460 VA. Every branch is within the 3% voltage-drop guide; the main feeder is short (panel next to the meter wall).
+**Connected load:** 16,475 VA. Every branch is within the 3% voltage-drop guide; the main feeder is short (panel next to the meter wall).
 
 ## E-3 Demand and main breaker sizing
 
@@ -57,17 +57,17 @@ Standard method for dwellings (PEC Article 2.20).
 
 | Step | Basis | VA |
 |---|---|---|
-| A. Lighting (circuits 1–3) | LED fixtures, nameplate estimate | 670 |
+| A. Lighting (circuits 1–3) | LED fixtures, nameplate estimate | 685 |
 | B. General outlets (circuits 7, 8, 10, 12) | 180 VA per outlet, 23 outlets | 4,140 |
 | C. Small appliance (circuits 4, 9) | 1,500 VA per circuit | 3,000 |
-| A + B + C | | 7,810 |
-| Demand on A + B + C | First 3,000 VA at 100%, rest at 35% | 4,684 |
+| A + B + C | | 7,825 |
+| Demand on A + B + C | First 3,000 VA at 100%, rest at 35% | 4,689 |
 | D. Fixed appliances (fridge + hood, pump, washer) | Fewer than 4 appliances, 100% | 2,150 |
 | E. Induction cooktop | Assumed 3.5 kW nameplate, 100% | 3,500 |
 | F. Aircons (circuits 11, 13) | 100% | 3,000 |
 | G. Largest motor | 25% of the 1.5 HP aircon compressor | 450 |
-| **Total demand** | | **13,784** |
-| **Demand current at 230 V** | | **59.9 A** |
+| **Total demand** | | **13,789** |
+| **Demand current at 230 V** | | **60.0 A** |
 
 **Main breaker:** the demand is about 60 A, so a 60 A main has no margin. This set proposes a **70 AT / 100 AF 2-pole main** with **2 × 22 mm² THHN** service entrance conductors and an **8.0 mm²** equipment ground, in 32 mm conduit. Check with the utility that the meter and service drop allow 70 A before buying the panel.
 
