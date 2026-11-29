@@ -105,7 +105,7 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 <li><b>Stair landing</b> (annex side): 1 LED light under the roof, 1 one-gang switch at 1.3 m by the stair opening.</li>
 <li><b>Mesh node 3:</b> inside the room near the back wall, wired back to the router.</li>
 <li><b>Water:</b> no roof tank. A 1,000 L tank and a 0.5 HP constant-pressure inverter pump sit on the ground floor against the car bay panel wall, with a weatherproof outlet at 1.2 m about 0.9 m from the panel (circuit 14, 20 A, RCD). The roof T&amp;B and the bedroom T&amp;B are fed by the pump's pressure.</li>
-<li><b>Bedroom T&amp;B (2nd floor):</b> 1 IP-rated LED light and 1 exhaust fan in its ceiling, 2-gang switch outside its door; both on the bedroom lighting circuit (electrician to confirm, and to choose the fan's duct route). The rooftop drains also hang in its ceiling, so leave room for them.</li></ul>
+<li><b>Bedroom T&amp;B (2nd floor, same layout as the rooftop T&amp;B, 30 Nov):</b> 1 IP-rated LED light and 1 exhaust fan in its ceiling, 2-gang switch outside its door (side wall, firewall end); both on the bedroom lighting circuit (electrician to confirm, and to choose the fan's duct route). The bedroom desk and its socket are removed.</li></ul>
 <p class="sub">Assumed: the panel is on the car bay wall on your left as you walk in from the street. Tell me if it's the other wall.</p></div>
   </div>
 </div>
@@ -285,8 +285,7 @@ line(40,D+2.5,130,D+2.5,'glass'); rect(6,16,D,D+5,'hc'); text(11,D+16,'exhaust f
 // furniture (reserved positions)
 const bx1=W-cm(42), bx0=bx1-cm(193); rect(bx0,bx1,D-cm(202),D,'furn'); text((bx0+bx1)/2,D-40,'King bed','dim');
 rect(0,cm(100),D-cm(200),D,'furn'); text(cm(50),D-42,'Bunk','dim');
-rect(W-cm(190),W,yB,yB+cm(160),'wet'); rect(W-cm(190),W-cm(180),yB,yB+cm(160),'wall'); rect(W-cm(190),W,yB+cm(150),yB+cm(160),'wall'); text(W-cm(95),yB+cm(70),'T&amp;B (new)','lbl'); text(W-cm(95),yB+cm(70)+11,'1.80 × 1.50','dim');
-rect(cm(35)+cm(100)+cm(15),cm(35)+cm(100)+cm(115),yB,yB+cm(55),'furn'); text(cm(35)+cm(165),yB+14,'Desk','dim');
+rect(92.6,W,yB,400.6,'wet'); rect(92.6,W,yB,348.1,'wall'); rect(92.6,95.8,348.1,400.6,'wall'); rect(92.6,W,397.4,400.6,'wall'); rect(92.6,95.8,366.6,394.2,'wet'); text(W-cm(100),yB+cm(85),'T&amp;B','lbl'); text(W-cm(100),yB+cm(85)+11,'2.00 × 1.25','dim');
 rect(W-4,W,D-cm(150),D-cm(100),'wall'); text(W-16,D-cm(125),'AC','dim');
 text(W/2,yB+60,'Master bedroom','lbl'); text(W/2,yB+72,'4.18 × 3.67 m (measured)','dm');
 // dims
@@ -322,9 +321,9 @@ E.sw(6,296,'3','stair top');
 E.lt(-3,232); E.sw(6,205,'1','annex');
 // bedroom
 E.sw(60,344,'2','door'); E.sock(75,480); E.sock(165,480); E.sw(170,466,'1','');
-E.sock(0,425,'bunk'); E.sock(80,341,'desk'); E.sock(W,412); E.ded(W,440,'AC');
-// bedroom T&B (added 28 Nov): IP light, exhaust fan in the ceiling (duct route to confirm), 2-gang switch outside its door
-E.lt(139,367); E.fan(155,385,'exh'); E.sw(99,388,'2','T&B');
+E.sock(0,425,'bunk'); E.sock(W,412); E.ded(W,440,'AC');
+// bedroom T&B (same layout as the rooftop T&B, 30 Nov): IP light, exhaust fan in the ceiling (duct route to confirm), 2-gang switch outside its door
+E.lt(135.1,372.6); E.fan(158.8,383.6,'exh'); E.sw(91.4,363.9,'2','T&B');
 E.fan(11,474,''); E.pend(68,466); E.pend(170,456); E.lt(50,410); E.lt(125,410);
 svg.innerHTML=o;
 })();

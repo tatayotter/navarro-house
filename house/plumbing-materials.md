@@ -1,7 +1,7 @@
 ---
 title: Plumbing materials
 status: Draft
-cost: "₱102k–158k materials"
+cost: "₱101k–157k materials"
 price_source: online
 updated: 29 Nov 2026
 summary: Material list for the plumbing plan (new septic tank under the car bay, kitchen and ground T&B on city water, car bay tank with an auto-stop inverter pump for the rest plus a crossover for water schedules, roof T&B, terrace and rooftop faucets, terrace washing machine drain). Quantities come from the plumbing layout; every price is an online estimate until a local shop quotes it.
@@ -18,9 +18,9 @@ See the [plumbing layout](plumbing-layout-v1.html) for where everything goes. Qu
 | Water supply | 13,490–23,100 | Online |
 | Tank and pump | 19,500–34,000 | Online |
 | Roof T&B and chase | 3,800–6,500 | Online |
-| Bedroom T&B rough-in incl. riser B4 | 6,700–11,200 | Online |
+| Bedroom T&B rough-in (shares the rooftop stacks) | 6,000–10,000 | Online |
 | Terrace washing machine drain | 3,500–6,500 | Online |
-| **Materials total** | **102,000–158,150** | |
+| **Materials total** | **101,300–156,950** | |
 
 ## Septic tank (2 chambers, inside about 1.20 × 2.40 m, 1.8 m deep, car-rated cover)
 
@@ -94,11 +94,11 @@ See the [plumbing layout](plumbing-layout-v1.html) for where everything goes. Qu
 | Cement and sand for the screed | lot | 300–500 | Online |
 | **Subtotal** | | **3,800–6,500** | |
 
-The final rooftop T&B (29 Nov late) is 2.00 × 1.25 m in the outer corner, 3.55–4.80 m from the firewall, with a 15 cm wet wall that holds every pipe (the wet wall itself is costed with the rooftop room). All its bores sit in one row inside that wall, behind the beam: water, floor drain 75, WC 110, lavatory 50 (shifted to 1.65 m from the outer wall to clear the WC) and the small electrical bore E. They drop into the bedroom T&B ceiling, and the drains run there to riser B4. The 50 mm vent goes up inside the wet wall and out through the roof sheet. The pipes themselves are in the drain and water lists above. The stairwell chase now only carries the stack and the pump riser up to the 2nd floor.
+The final rooftop T&B (29 Nov late) is 2.00 × 1.25 m in the outer corner, 3.55–4.80 m from the firewall, with a 15 cm wet wall that holds every pipe (the wet wall itself is costed with the rooftop room). All its bores sit in one row inside that wall, behind the beam: water, floor drain 75, WC 110, lavatory 50 (shifted to 1.65 m from the outer wall to clear the WC) and the small electrical bore E. They drop straight down inside the bedroom T&B's wet wall, which sits right below with the same layout (30 Nov). The 50 mm vent goes up inside the wet wall and out through the roof sheet. The pipes themselves are in the drain and water lists above. The stairwell chase now only carries the stack and the pump riser up to the 2nd floor.
 
 ## Bedroom T&B rough-in (new, own pipes)
 
-Added 28 Nov, with its own pipes. Cores B1–B3 go down through the 2nd floor slab in the bedroom's outer front corner, and the drains hang in the ground floor ceiling to the stack foot. Since 29 Nov late it also takes the rooftop T&B's drains in its ceiling: they drop through a fourth core, riser B4 (about 100 mm), in its corner. Size and fixture spots are provisional.
+Same layout as the rooftop T&B since 30 Nov: 2.00 × 1.25 m in the bedroom's outer front corner, wet wall against the bedroom front wall, stacked right under the rooftop wet wall. Each fixture joins the rooftop line above it inside that wall (WC, lav and drain lines), so the pipes go through the 2nd floor slab in one row of cores B1–B3 and run in the ground floor ceiling to the stack. No separate riser core. The wet wall itself is costed with the partition supplier.
 
 | Item | Qty | Price (₱) | Source |
 |---|---|---|---|
@@ -106,9 +106,8 @@ Added 28 Nov, with its own pipes. Cores B1–B3 go down through the 2nd floor sl
 | 3″ and 2″ S1000 for the shower and lavatory, fittings, cleanout, pipe hangers for the ground ceiling | lot | 2,600–4,500 | Online |
 | Floor drain 75 mm, stainless | 1 | 300–800 | Online |
 | ½″ water lines off the pump riser, fittings, shut-off valve | lot | 900–1,400 | Online |
-| Riser B4: extra 4″ S1000 length, fittings, cleanout and hangers for the rooftop drains in its ceiling | lot | 700–1,200 | Online |
 | Waterproofing membrane and screed for the T&B floor | lot | 1,300–2,000 | Online |
-| **Subtotal** | | **6,700–11,200** | |
+| **Subtotal** | | **6,000–10,000** | |
 
 ## Terrace washing machine drain
 
@@ -123,7 +122,7 @@ Added 28 Nov, with its own pipes. Cores B1–B3 go down through the 2nd floor sl
 
 ## Not in this list
 
-With labour and core drilling, the whole plumbing job comes to about ₱142k–226k before fixtures and tiles (online estimate, coring Local).
+With labour and core drilling, the whole plumbing job comes to about ₱141k–224k before fixtures and tiles (online estimate, coring Local).
 
 
 | Item | Price (₱) | Source |

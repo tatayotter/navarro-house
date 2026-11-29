@@ -1,7 +1,7 @@
 ---
 title: Build sequence
 status: Building
-cost: "≈ ₱1.24M–1.96M with labour"
+cost: "≈ ₱1.25M–1.97M with labour"
 price_source: mixed
 updated: 29 Nov 2026
 summary: The order of the whole renovation, from the steel stair to the last fixture, with the induction cooktop added after fit-out. Each step says who does it and when it counts as done, so after every finished step you know exactly what comes next. This is the master plan; the room and system pages hold the details.
@@ -28,11 +28,11 @@ summary: The order of the whole renovation, from the steel stair to the last fix
 | 1 | Demolition contract, then the steel stair | Demolition crew, welder | 37,284–50,284 | 11,800–18,100 (welder 8,500 agreed) | 20,000–41,000 | **69,084–109,384** |
 | 2 | Weatherproof the rooftop room, re-roof the terrace, clad the terrace frontage | Mason, welder, steel fabricator | 83,305–114,455 | 21,629–40,672 | 3,000–5,000 | **107,934–160,127** |
 | 3 | New CHB walls (terrace side walls, car bay partition), front gate | Mason, welder, shutter shop | 36,570–51,670 | 10,971–20,668 | 17,000–27,000 | **64,541–99,338** |
-| 4 | Plumbing and electrical rough-in, ground floor included | Plumber, electrician | 176,495–267,375 | 52,949–106,950 | 7,200 | **236,644–381,525** |
-| 5 | Close up: partitions and double walls, ceilings in one go, glass and doors in one go, floors, paint | Partition supplier, ceiling crew, glass supplier, carpenter, tiler, painter | 295,910–392,340 | 88,773–156,936 | 191,600–291,900 | **576,283–841,176** |
+| 4 | Plumbing and electrical rough-in, ground floor included | Plumber, electrician | 175,645–265,915 | 52,694–106,366 | 6,400 | **234,739–378,681** |
+| 5 | Close up: partitions and double walls, ceilings in one go, glass and doors in one go, floors, paint | Partition supplier, ceiling crew, glass supplier, carpenter, tiler, painter | 295,910–392,340 | 88,773–156,936 | 202,600–305,900 | **587,283–855,176** |
 | 6 | Final fit-out | Electrician, plumber, carpenter, AC tech | 110,180–218,320 | 33,054–87,328 | 38,632–63,632 | **181,866–369,280** |
-| | **Total before contingency** | | **739,744–1,094,444** | **219,176–430,654** | **277,432–435,732** | **≈ 1,236,000–1,961,000** |
-| | **With 10% contingency on the Online part** | | | | | **≈ 1,357,000–2,154,000** |
+| | **Total before contingency** | | **738,894–1,092,984** | **218,921–430,070** | **287,632–448,932** | **≈ 1,245,000–1,972,000** |
+| | **With 10% contingency on the Online part** | | | | | **≈ 1,367,000–2,166,000** |
 
 After fit-out: the induction cooktop (its 30 A circuit goes in at Phase 4). Optional: kitchen and dining clean-up. Neither is in the total.
 
@@ -140,10 +140,10 @@ The rooftop roof and its columns are **already built**; no roof extension is nee
 | Status | # | Step | Who | Done when |
 |---|---|---|---|---|
 | ✅ | 2.1 | Measure the rooftop room (**done 29 Nov:** slab 4.40 wide, roof 5.85 m from the firewall, C1 3.10 / C3 2.87 high, no middle columns; final room (29 Nov late) with its front wall on the 3.67 m line, a walled corridor and the 2.00 × 1.25 T&B out on the deck, see the [rooftop room page](../rooms/rooftop-room.html)). Still to measure: the S1 post spot and the annex landing size; terrace frontage width wall to wall, half wall height, and the height of the strip above the window up to the terrace roof | Rowil | Numbers sent; 3D model and rooftop page updated with them. |
-| ⬜ | 2.2 | Mark the bores: one row about 3.475 m from the firewall, inside the T&B wet wall and just behind the bedroom front-wall beam: water (0.20 m from the outer wall), floor drain 75 (0.55), WC 110 (1.15), lavatory 50 (1.65) and the small electrical bore E (1.95). Below, mark riser core B4 (about 100 mm) in the bedroom T&B corner. Measure the beam first | Plumber, electrician, Rowil | Every bore marked on the slab and on the drawing, clear of the beam; drop points agreed with the bedroom T&B ceiling below. |
+| ⬜ | 2.2 | Mark the bores: one row about 3.475 m from the firewall, inside the T&B wet wall and just behind the bedroom front-wall beam: water (0.20 m from the outer wall), floor drain 75 (0.55), WC 110 (1.15), lavatory 50 (1.65) and the small electrical bore E (1.95). Below, the bedroom T&B (same layout since 30 Nov) gets cores B1–B3 in the same row, right under them. Measure the beam first | Plumber, electrician, Rowil | Every bore marked on the slab and on the drawing, clear of the beam; the bedroom T&B wet wall lined up underneath. |
 | 🔒 | 2.3 | Engineer check (gate G2) | Engineer | Core positions and the CHB courses on the slab signed off. |
 | ⬜ | 2.4 | 3 courses of CHB with a small tie beam (rebar stubs for the welder) on the room's front wall (3.67 m line, from the T&B to the annex wall) and the T&B's side and street walls; 10 cm concrete curb under the wet wall; patch the old half walls on the firewall, outer side and stair side. The side walls need no new half wall | Mason | Courses up and plastered, tie beam and curb cured, stubs in place. |
-| ⬜ | 2.5 | Coring of the 5 roof slab bores (water, drain, WC, lav, E) and riser core B4, then the plumber's rooftop T&B rough-in (pipes capped until the fixtures); 50 mm vent up the wet wall and out through the roof sheet with a flashing boot | Core-drill service, plumber | Bores cut where marked; drains hung in the bedroom T&B ceiling to B4; vent boot sealed; caps on. |
+| ⬜ | 2.5 | Coring of the 5 roof slab bores (water, drain, WC, lav, E), then the plumber's rooftop T&B rough-in (pipes capped until the fixtures); 50 mm vent up the wet wall and out through the roof sheet with a flashing boot | Core-drill service, plumber | Bores cut where marked; pipes dropped into the bedroom T&B wet wall line; vent boot sealed; caps on. |
 | ⬜ | 2.6 | **First (Rowil, 22 Nov): the back firewall and the left side wall** on the existing parapets, about 21 m², ₱35k–57k with labour ([itemised](rooftop-opening-cladding.html)); then the rest, **including the T&B box** that sticks out 1.13 m past the room front onto the deck. Welded tube frame (2×2 and 2×3 at 50 cm, no diagonal braces) on the half walls and the tie beam up to the roof purlins, wrap, charcoal container-van steel outside (light flat sheet on the T&B box), flashing caps, trims, and the opening frames: corridor deck door 0.90 rough (0.80 leaf), jalousie + louvre band 0.92 rough, T&B door 0.70 in its deck-side wall, T&B ribbon 1.80 × 0.30, all heads on the 2.10 line; the annex-side wall now stops at the 3.67 m line | Welder, steel fabricator | Outer skin closed except the openings; caps over every half wall top; no daylight where the walls meet the roof. |
 | ⬜ | 2.7 | Terrace, same visit, in a dry spell: (a) take off the old roof sheets and rusted framing; put up new primed and painted framing and new roof sheets matching the rooftop roof, with insulation, flashing at the wall and a gutter; (b) frame and clad the frontage strip above the window line to match the rooftop room's cladding, head of the future jalousie framed level | Steel fabricator | (a) New roof on, no daylight and no drips in the hose test, water runs to the gutter; (b) strip fully clad, no water behind it, jalousie head level and straight wall to wall. |
 | ⬜ | 2.8 | Close the jalousie, louvre band, T&B ribbon, deck door and T&B door openings temporarily (plywood or tarp) | Steel fabricator or Rowil | Openings sealed against rain until glass and doors go in at 5.5. |
@@ -178,20 +178,20 @@ The rooftop roof and its columns are **already built**; no roof extension is nee
 **One plumbing package (confirmed 20 Nov):** one plumber takes the ground T&B strip-out and remodel, the new septic tank and all the piping in the house as a single contract, quoted together. **Includes the ground floor:** the ground T&B is remodelled to the new layout, the kitchen sink stays on city water, and all ground floor drains go to the new septic tank. **Includes the washing machine's hook-up** (faucet, drain, RCD outlet); the machine itself is a household purchase, not part of the build.
 🛒 **Buy lists:** [plumbing materials](plumbing-materials.html#summary) (septic, pipes, tank) · [electrical materials](electrical-materials.html#item-list) (panel, wire, conduit and boxes, network, sundries)
 
-**Cost (Online):** phase budget **₱236,644–381,525** before contingency. The electrical permit is not costed yet. See [plumbing materials](plumbing-materials.html) and [electrical materials](electrical-materials.html).
+**Cost (Online):** phase budget **₱234,739–378,681** before contingency. The electrical permit is not costed yet. See [plumbing materials](plumbing-materials.html) and [electrical materials](electrical-materials.html).
 
 | Trade | Materials (₱) | Labour anchor 30–40% (₱) |
 |---|---|---|
-| Plumber, one package: ground T&B strip-out and remodel piping, septic, drains and vents, water lines, tank (pump comes in Phase 6), the rooftop T&B rough-in (no raised floor) and the bedroom T&B rough-in with riser B4 for the rooftop drains (29 Nov late). The plumbing page guessed ₱30,000–55,000 labour | 92,200–140,150 | 27,660–56,060 |
-| Electrician: panel (70 A main, RCBOs), wire incl. the heavier feeder, conduit and boxes, network, sundries; washer circuit included (updated 20 Nov) | 84,295–127,225 | 25,289–50,890 |
-| Core drilling: 5 roof slab bores (3 T&B drains, water, electrical E) and 4 bedroom T&B cores (B1–B3 + riser B4), ₱800 each | 7,200 | included (Local) |
+| Plumber, one package: ground T&B strip-out and remodel piping, septic, drains and vents, water lines, tank (pump comes in Phase 6), the rooftop T&B rough-in (no raised floor) and the bedroom T&B rough-in (same layout, stacked under the rooftop T&B, 30 Nov). The plumbing page guessed ₱30,000–55,000 labour | 91,500–138,950 | 27,450–55,580 |
+| Electrician: panel (70 A main, RCBOs), wire incl. the heavier feeder, conduit and boxes, network, sundries; washer circuit included (updated 20 Nov) | 84,145–126,965 | 25,244–50,786 |
+| Core drilling: 5 roof slab bores (3 T&B drains, water, electrical E) and 3 bedroom T&B cores (B1–B3), ₱800 each | 6,400 | included (Local) |
 
 | Status | # | Step | Who | Done when |
 |---|---|---|---|---|
 | ⬜ | 4.1 | Get the neighbours' written agreement for access to the old shared septic manhole through our kitchen | Rowil | Signed note on access; old tank location marked. |
 | 🔒 | 4.2 | Engineer and plumber confirm the septic size and build (gate G4) | Engineer, plumber | Size, rebar and mix agreed. |
 | ⬜ | 4.3 | Dig and build the new 2-chamber septic under the car bay with a car-rated cover; outflow to the street drain | Plumber and helpers | Tank cast and cured, water-tight test passed, cover in. |
-| ⬜ | 4.4 | Drains and vents: strip out the old ground T&B (fixtures, tiles, old pipes) and re-lay its drains for the new layout; kitchen sink via a grease trap; rooftop T&B drains hung in the bedroom T&B ceiling to riser B4, then in the ground ceiling to the stack in the stairwell corner; bedroom T&B drains (own line) hung in the ground ceiling to the stack; terrace washing machine drain to the facade; cap our old lines into the shared tank | Plumber | All drains run to the new tank; old lines capped; water poured in every drain reaches the tank. |
+| ⬜ | 4.4 | Drains and vents: strip out the old ground T&B (fixtures, tiles, old pipes) and re-lay its drains for the new layout; kitchen sink via a grease trap; rooftop T&B drains straight down the stacked wet walls, picking up the bedroom T&B fixtures, through cores B1–B3, then in the ground ceiling to the stack in the stairwell corner; terrace washing machine drain to the facade; cap our old lines into the shared tank | Plumber | All drains run to the new tank; old lines capped; water poured in every drain reaches the tank. |
 | ⬜ | 4.5 | Water: 1,000 L car bay tank and its plinth, city water to the kitchen and ground T&B with the crossover, PPR to the roof T&B, the terrace washer faucet and the hose faucets, every valve at its marked height | Plumber | **Pressure test held for 24 hours** with no drop; valves match the [water valves page](water-valves.html). |
 | 🔒 | 4.6 | Engineer checks and signs the [electrical sign-off set](electrical-signoff.html) (gate G5) | Licensed electrical engineer (PEE), electrician | Signed and sealed set; permit filed. |
 | ⬜ | 4.7 | New panel on the car bay left wall, conduits and boxes in every room, wires pulled, roof feed through the bedroom ceiling and up bore E at the end of the T&B wet wall to a junction box above the T&B ceiling (proposal 29 Nov late, electrician to confirm), the 30 A induction circuit (cooktop comes later), pump and washer RCD circuits | Electrician | Every box has its wires; **insulation test passed on every circuit**; panel labelled. |
@@ -203,12 +203,12 @@ The rooftop roof and its columns are **already built**; no roof extension is nee
 **Order inside this phase:** plaster and waterproofing, then the partition supplier (one job), then the ceiling crew (all rooms in one go), then glass and doors (one go), then floors and paint.
 🛒 **Buy lists:** [ceilings, all rooms](ceilings.html#cost-by-room) · [glass and aluminium, all 7 items](glass-aluminium.html#rough-cost) · [rooftop room openings](../rooms/rooftop-room.html#openings) · [terrace frontage inner wall and ground T&B tiles](extra-materials.html#terrace-frontage-strip-inner-face-phase-5) · [car bay partition door](car-bay-partition.html#rough-cost) · [living room floor and paint](../rooms/living-room.html#cost-by-section) · [master bedroom](../rooms/master-bedroom.html#cost)
 
-**Cost (Online):** phase budget **₱576,283–841,176** before contingency.
+**Cost (Online):** phase budget **₱587,283–855,176** before contingency.
 
 | Trade or part | Materials (₱) | Labour anchor 30–40% (₱) |
 |---|---|---|
 | Partition and double-wall supplier, one job: rooftop insulation and Hardiflex lining, rooftop T&B framed fibre-cement (bedroom double wall is inside the bedroom line below) | 14,620–21,890 | 4,386–8,756 |
-| Partition supplier, same job, installed (no markup): rooftop corridor partition (2×2 steel + boards, about 3.1 m) and return wall (about 1.0 m) with the 0.80 room door, ₱18,000–27,000; T&B wet wall 15 cm (two rows of 2×2, Hardiflex room side, fibre-cement + waterproofing T&B side, access panel), ₱11,000–14,000 | 29,000–41,000 (supplier-installed) | included |
+| Partition supplier, same job, installed (no markup): rooftop corridor partition (2×2 steel + boards, about 3.1 m) and return wall (about 1.0 m) with the 0.80 room door, ₱18,000–27,000; T&B wet wall 15 cm (two rows of 2×2, Hardiflex room side, fibre-cement + waterproofing T&B side, access panel), ₱11,000–14,000; the same wet wall for the bedroom T&B right below (30 Nov), ₱11,000–14,000 | 40,000–55,000 (supplier-installed) | included |
 | Partition and double-wall supplier, same job: inner face of the terrace frontage strip (frame, insulation, Hardiflex), about 2.5–3.5 m² | 1,390–3,050 | 417–1,220 |
 | Ceiling crew, all rooms in one go: rooftop room, corridor and T&B gypsum and vents (about 17 m²) | 13,000–21,800 | 3,900–8,720 |
 | Ceiling crew, same visit, installed package: PVC in four rooms and terrace gypsum ([ceilings page](ceilings.html)) | 62,900–92,400 | included |
@@ -216,7 +216,7 @@ The rooftop roof and its columns are **already built**; no roof extension is nee
 | Carpenter, same visit as the glass: rooftop corridor tanguile deck door (0.80 leaf, 0.90 rough opening) with jamb (get a Local quote), car bay partition wood door with jamb and hardware. No rooftop stair door any more (open stair opening) | 24,000–47,500 | 7,200–19,000 |
 | Tiler: rooftop room floor, rooftop T&B membrane and tiles | 23,050–41,900 | 6,915–16,760 |
 | Tiler: ground T&B waterproofing and tiles for the new layout (estimated like the rooftop T&B; measure it) | 11,850–21,600 | 3,555–8,640 |
-| Tiler: new bedroom T&B waterproofing and tiles (estimated like the rooftop T&B; measure it) | 11,850–21,600 | 3,555–8,640 |
+| Tiler: bedroom T&B waterproofing and tiles, 2.00 × 1.25 like the rooftop T&B | 11,850–21,600 | 3,555–8,640 |
 | Living room floor (self-leveller, SPC) and wall paint | 39,850–53,850 | 11,955–21,540 |
 | Painter: rooftop Hardiflex putty, primer, paint | 4,500–7,350 | 1,350–2,940 |
 | Master bedroom (whole room page, includes its ceiling, wiring and double wall; much of the prep is DIY, so aim well under the anchor) | 151,800 | 45,540–60,720 |
@@ -225,7 +225,7 @@ The rooftop roof and its columns are **already built**; no roof extension is nee
 |---|---|---|---|---|
 | ⬜ | 5.1 | Plaster and patch every chase and opening; bedroom crack repair after the engineer has opened a rust-streaked crack to check the rebar | Mason, engineer | Walls flat and dry; no open chases. |
 | ⬜ | 5.2 | Waterproofing: ground T&B floor and shower walls (new layout), kitchen splash zone, terrace washer area | Mason or tiler | Flood test passed on each wet floor. |
-| ⬜ | 5.3 | **Partition and double-wall supplier, one job:** rooftop insulation and Hardiflex lining, the corridor partition and return wall with the room door, the 15 cm T&B wet wall, rooftop T&B inside lining (wet faces in fibre-cement), inner face of the terrace frontage strip above the jalousie (insulation and Hardiflex behind the metal cladding), bedroom Wall 1 double wall, backing for the annex barn door track. Then set the provisions for the glass and door installers | Partition supplier | Every wall closed and taped; every window, slider and door opening framed, square and at the size on the glass list, with backing for hinges and tracks. |
+| ⬜ | 5.3 | **Partition and double-wall supplier, one job:** rooftop insulation and Hardiflex lining, the corridor partition and return wall with the room door, the 15 cm wet walls of the rooftop and bedroom T&Bs, rooftop T&B inside lining (wet faces in fibre-cement), inner face of the terrace frontage strip above the jalousie (insulation and Hardiflex behind the metal cladding), bedroom Wall 1 double wall, backing for the annex barn door track. Then set the provisions for the glass and door installers | Partition supplier | Every wall closed and taped; every window, slider and door opening framed, square and at the size on the glass list, with backing for hinges and tracks. |
 | 🔒 | 5.4 | **All ceilings in one go** (gate G6 first): metal furring, then White Oak PVC in the bedroom, living room, kitchen and dining; gypsum on the terrace; gypsum with vents in the rooftop room | Ceiling crew | Every ceiling closed with every light, box and access point marked; fan and pendant hooks fixed to the slab. |
 | ⬜ | 5.5 | **Glass and doors in one go:** measure the finished openings, then install all 7 glass and aluminium items (terrace jalousie wall to wall, after taking out the old aluminium slider window; living room slider, partition window, rooftop jalousie with the aircon louvre band above it, rooftop T&B jalousie ribbon, rooftop T&B door) and hang the rooftop corridor deck door (tanguile, swings in) and the car bay partition door | Glass supplier, carpenter | All installed, sealed and locking; temporary covers gone. Protect the glass and tracks during floor work. |
 | ⬜ | 5.6 | Floors and tiles: rooftop T&B and ground T&B tiles, rooftop room porcelain, self-leveller then SPC in the bedroom and living room | Tiler, floor installer | Floors laid with skirting; the slider bottom track sits flush. |
@@ -266,7 +266,7 @@ The rooftop roof and its columns are **already built**; no roof extension is nee
 |---|---|---|---|
 | ✅ | Rooftop room measurements (29 Nov). Still open: S1 post spot, annex landing size | Phase 2 | Rowil |
 | ⬜ | Local quote for the rooftop corridor deck door (tanguile, 0.80 leaf in a 0.90 rough opening) with jamb | 5.5 | Rowil, carpenter |
-| ⬜ | Bedroom T&B: measure the corner and pick fixtures (added 28 Nov; costed like the rooftop T&B for now) | 4.4, 5.6 | Rowil |
+| ⬜ | Bedroom T&B: measure the corner and pick fixtures (same 2.00 × 1.25 layout as the rooftop T&B since 30 Nov; the desk goes) | 4.4, 5.6 | Rowil |
 | ⬜ | Local quote for the partition's solid wood door and jamb (kiln-dried mahogany or tanguile) | 5.5 | Rowil, carpenter |
 | ⬜ | Electrician's verification of all wiring decisions, including neutral vs no-neutral switches | Gate G5, Phase 4 | Licensed electrician |
 | ⬜ | Front gate: pier widths, height to the beam, which side the door goes, floor slope | 3.4 | Rowil |

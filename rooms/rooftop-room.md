@@ -59,7 +59,7 @@ Every head sits on one 2.10 line. The look: black aluminium frames, clear glass 
 - **Door:** 0.70 m in its deck-side wall, near the street end, hinged at the street end, swinging in over a 5 cm lip.
 - **Floor:** a 3–5 cm screed falling to the drain, then waterproofing and tiles. No raised floor.
 - **Air and light:** a high jalousie ribbon **1.80 × 0.30 m** (2.10 to 2.40) across the street face, and an exhaust fan high on the outer wall.
-- **Pipes:** all the bores sit in one row inside the wet wall, about 0.37 m behind the bedroom wall line and clear of the beam: water (0.20 m from the outer wall), floor drain 75 (0.55), WC 110 (1.15) and lavatory 50 (**moved to 1.65** so it doesn't land on the bedroom T&B's side wall). They drop into the **bedroom T&B ceiling**; the floor-drain trap hangs there behind an access hatch. The drains then go down a new riser core **B4** in the bedroom T&B corner into the ground floor ceiling and on to the stack. Water comes off the pump riser tee in the bedroom T&B ceiling. The 50 mm vent rises inside the wet wall and out through the roof sheet with a flashing boot (no slab core). Details on the [plumbing layout](../house/plumbing-layout-v1.html).
+- **Pipes:** all the bores sit in one row inside the wet wall, about 0.37 m behind the bedroom wall line and clear of the beam: water (0.20 m from the outer wall), floor drain 75 (0.55), WC 110 (1.15) and lavatory 50 (**moved to 1.65** so it doesn't land on the bedroom T&B's side wall). Since 30 Nov the **bedroom T&B below has the same layout**, with its wet wall stacked right under this one, so each drain drops straight down inside it, picks up the bedroom fixture on the same line, and goes through the 2nd floor slab (cores B1–B3) into the ground floor ceiling and on to the stack. Water comes up the same wet wall line from the pump riser. The 50 mm vent rises inside the wet wall and out through the roof sheet with a flashing boot (no slab core). Details on the [plumbing layout](../house/plumbing-layout-v1.html).
 - **Beam (from a photo, measure before boring):** the roof-slab beam on the bedroom front wall is about 20 cm wide and drops about 16 cm; its lip into the bedroom is at most 10 cm.
 
 ## Framing
@@ -99,12 +99,12 @@ The earlier 29 Nov layout came to about ₱145k–200k. The corridor partition, 
 | Item | Qty | Price (₱) | Source |
 |---|---|---|---|
 | Coring: water, floor drain 75, WC 110, lavatory 50 | 4 | 3,200 | Local |
-| 4″ S1000 pipe, WC line through the bedroom T&B ceiling to riser B4 | 3 lengths | 1,350 | Local |
+| 4″ S1000 pipe, WC line straight down the stacked wet walls to the ground ceiling | 3 lengths | 1,350 | Local |
 | 3″ and 2″ S1000, fittings, linear drain, cleanout, ½″ water lines and fittings | lot | 4,150–7,150 | Online |
 | 50 mm vent flashing boot and cap through the roof sheet | 1 | 500–1,000 | Online |
 | Plumber | 1 | 1,600 | Local |
 
-Riser core B4 in the bedroom T&B and the small electrical bore E are on the plumbing and electrical plans: ₱800 each (Local).
+The bedroom T&B cores B1–B3 and the small electrical bore E are on the plumbing and electrical plans: ₱800 each (Local).
 
 ### Openings
 
@@ -131,7 +131,7 @@ All pending the electrician. Full list on the [electrical layout](../house/elect
 
 ## For the engineer
 
-- Measure the bedroom front-wall beam, then mark each bore in the roof slab clear of it, and riser core B4 in the 2nd floor slab.
+- Measure the bedroom front-wall beam, then mark each bore in the roof slab clear of it, and the bedroom T&B cores B1–B3 right below them in the 2nd floor slab.
 - The front wall and the T&B side and street walls stand on 3 courses of CHB on the roof slab; the wet wall on a 10 cm curb.
 
 ## Earlier drawings (for reference)
