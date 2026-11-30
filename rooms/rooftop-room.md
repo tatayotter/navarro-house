@@ -1,9 +1,9 @@
 ---
 title: Rooftop room
 status: For checking
-cost: "₱165k–231k"
+cost: "₱163k–229k"
 price_source: mixed
-updated: 30 Nov 2026
+updated: 1 Dec 2026
 summary: "The closed room on the rooftop under the existing roof: front wall on the bedroom wall line 3.67 m from the firewall, a walled corridor from the open stair opening to the deck, and a 2.00 × 1.25 m T&B that sticks out onto the covered deck. Container-van style steel outside, insulation and painted Hardiflex inside, on a welded steel frame. Final layout, 29 Nov (late)."
 ---
 
@@ -31,7 +31,7 @@ One note on that drawing: its caption says the T&B sticks out "0.30" onto the de
 - **Front wall:** on the 2nd-floor bedroom wall/beam line, **3.67 m from the firewall**, from the T&B side wall to the annex wall (2.10 m long), on 3 courses of CHB (0.60 m) with a small tie beam. The whole front is one straight wall; the roof runs on 2.18 m past it.
 - **Room proper:** 3.21 m wide (outer wall to the corridor partition) × 3.67 m, less the T&B wet wall, plus the back corner behind the stair opening. Floor **≈ 11.8 m²**.
 - **Side walls:** on the existing 1 m concrete half walls. The annex-side wall is **full height up to the roof for its whole length, from C4 to column C6** (Rowil, 30 Nov): framed and clad on the existing 1 m half wall, which already runs to C6. Past the 3.67 m line it closes the covered deck's annex side. The neighbour's and the annex's front half walls line up with C6.
-- **Wall build, from outside in:** light grey container-van style corrugated steel, insulation, painted Hardiflex. All on a welded steel frame of 2×2 and 2×3 tubes at 50 cm, with no diagonal braces.
+- **Wall build, from outside in:** light grey container-van style corrugated steel, insulation, painted Hardiflex. All on a welded steel frame of 2×2 and 2×3 tubes, studs at 61 cm so the 1.22 m Hardiflex joints land on studs, with no diagonal braces.
 - **Inside (suggested):** queen bed with its head on the firewall in the outer corner, a side table, storage up to 2.10 m that runs into the back corner, a wardrobe on the outer wall (2.00 to 3.30 m from the firewall), and the desk under the window. That leaves about 1.50 m clear between the bed and the T&B wall.
 
 ### Corridor
@@ -64,7 +64,9 @@ Every head sits on one 2.10 line. The look: black aluminium frames, clear glass 
 
 ## Framing
 
-About 29 lengths of 2×2 and 11 lengths of 2×3 (6 m), down from 32 and 12: the front wall is only 2.10 m long and the T&B walls changed, while the annex-side wall runs full height all the way to C6. The corridor partition, return wall and wet wall are framed by the partition supplier and priced with them. The welder confirms the count on the cut list. Studs and girts every 50 cm, no diagonal braces.
+About 27 lengths of 2×2 and 11 lengths of 2×3 (6 m), down from 32 and 12: the front wall is only 2.10 m long and the T&B walls changed, while the annex-side wall runs full height all the way to C6. The corridor partition, return wall and wet wall are framed by the partition supplier and priced with them. The welder confirms the count on the cut list. Studs at **61 cm** (Rowil, 1 Dec), measured from each wall's start column so every second stud is a Hardiflex board joint; girts at 0.50, 1.00 and 1.50 above the half wall; no diagonal braces. The first 3 walls (firewall, annex side to C6, outer side to the T&B post) take 8 lengths of 2×3 and 14 of 2×2.
+
+![Framing of the 3 outer walls, studs at 61 cm](rooftop-framing-3walls.png)
 
 ## Cost
 
@@ -72,14 +74,14 @@ Labour is the house rule: 30–40% of materials, as a starting point for negotia
 
 | Part | Materials (₱) | Labour (₱) | Total (₱) | Source |
 |---|---|---|---|---|
-| 1. CHB walling and steel framing (mason and welder) | 36,975–39,725 | 9,210–11,940 | 46,185–51,665 | Mixed: tubes Local, rest Online |
+| 1. CHB walling and steel framing (mason and welder) | 35,775–38,525 | 9,210–11,940 | 44,985–50,465 | Mixed: tubes Local, rest Online |
 | 1b. T&B rough-in pipes, 4 bores and the vent boot (no fixtures) | 9,200–12,700 | 1,600 | 10,800–14,300 | Mixed: coring, 4″ pipe and plumber Local |
 | 2. Cladding, insulation, Hardiflex, ceiling frame (about 33 m² of wall incl. the full-height annex side to C6, 17 m² of ceiling) | 46,800–68,400 | 9,130–14,660 | 55,930–83,060 | Online |
 | Corridor partition, return wall and 0.80 room door (supplier-installed) | 18,000–27,000 | included | 18,000–27,000 | Online |
 | T&B wet wall 15 cm (supplier-installed) | 11,000–14,000 | included | 11,000–14,000 | Online |
-| **Build subtotal** | | | **141,915–190,025** | |
+| **Build subtotal** | | | **140,715–188,825** | |
 | Openings, supplier-installed (see below) | 22,700–40,500 | included | 22,700–40,500 | Online |
-| **Total** | | | **≈ 164,615–230,525** | |
+| **Total** | | | **≈ 163,415–229,325** | |
 
 The earlier 29 Nov layout came to about ₱145k–200k. The corridor partition, room door and wet wall add about ₱29k–41k; the smaller walls, shorter front wall, narrower window and fewer tubes take back about ₱13k–17k.
 
@@ -89,7 +91,7 @@ The earlier 29 Nov layout came to about ₱145k–200k. The corridor partition, 
 
 | Item | Qty | Price (₱) | Source |
 |---|---|---|---|
-| 2×2 tubular, 1.5 mm × 6 m | 29 pcs | 17,400 | Local |
+| 2×2 tubular, 1.5 mm × 6 m (studs at 61 cm) | 27 pcs | 16,200 | Local |
 | 2×3 tubular, 1.5 mm × 6 m (outside-wall plates, jambs, headers, window and aircon frame) | 11 pcs | 9,625 | Local |
 | Welder sundries: rods, discs, primer, angle bar, bolts into the half walls, delivery | lot | 6,450–7,600 | Online |
 | Mason: about 40 CHB (front wall 2.10 m, T&B side and street walls; the annex-side half wall to C6 is already there), wet-wall curb, cement, sand, gravel, 10 mm rebar stubs, tie-beam forms | lot | 3,500–5,100 | Online |
