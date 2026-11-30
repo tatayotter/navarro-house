@@ -59,7 +59,7 @@ This was already in the demolition contract (₱2,000–4,000); it has only move
 | Expansion anchors ⅜″ × 3″ (frame to parapets and columns) | 30 | 750 | 1,350 | Online |
 | Welding rods or frame tek screws | lot | 300 | 600 | Online |
 | Red oxide primer 1 gal + thinner 1 L | 1 set | 900 | 1,400 | Online |
-| Pre-painted corrugated steel, container-van look, 0.4–0.5 mm, about 1.0 m cover, cut to length (laps and waste included) | 25 m | 9,500 | 13,000 | Online |
+| Pre-painted corrugated steel, container-van look, light grey, 0.4–0.5 mm, about 1.0 m cover, cut to length (laps and waste included) | 25 m | 9,500 | 13,000 | Online |
 | Breathable wrap behind the steel | 22 m² | 1,100 | 1,980 | Online |
 | Half-wall cap flashing, pre-painted, bent to fit | 12.5 m | 2,250 | 3,250 | Online |
 | Head flashing at the roof (lets the roof move) | 12.5 m | 1,875 | 2,750 | Online |
