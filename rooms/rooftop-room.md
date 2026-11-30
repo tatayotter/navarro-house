@@ -1,7 +1,7 @@
 ---
 title: Rooftop room
 status: For checking
-cost: "₱163k–229k"
+cost: "₱162k–228k"
 price_source: mixed
 updated: 1 Dec 2026
 summary: "The closed room on the rooftop under the existing roof: front wall on the bedroom wall line 3.67 m from the firewall, a walled corridor from the open stair opening to the deck, and a 2.00 × 1.25 m T&B that sticks out onto the covered deck. Container-van style steel outside, insulation and painted Hardiflex inside, on a welded steel frame. Final layout, 29 Nov (late)."
@@ -74,25 +74,25 @@ Labour is the house rule: 30–40% of materials, as a starting point for negotia
 
 | Part | Materials (₱) | Labour (₱) | Total (₱) | Source |
 |---|---|---|---|---|
-| 1. CHB walling and steel framing (mason and welder) | 35,775–38,525 | 9,210–11,940 | 44,985–50,465 | Mixed: tubes Local, rest Online |
+| 1. CHB walling and steel framing (mason and welder) | 34,205–36,955 | 9,210–11,940 | 43,415–48,895 | Mixed: tubes Local, rest Online |
 | 1b. T&B rough-in pipes, 4 bores and the vent boot (no fixtures) | 9,200–12,700 | 1,600 | 10,800–14,300 | Mixed: coring, 4″ pipe and plumber Local |
 | 2. Cladding, insulation, Hardiflex, ceiling frame (about 33 m² of wall incl. the full-height annex side to C6, 17 m² of ceiling) | 46,800–68,400 | 9,130–14,660 | 55,930–83,060 | Online |
 | Corridor partition, return wall and 0.80 room door (supplier-installed) | 18,000–27,000 | included | 18,000–27,000 | Online |
 | T&B wet wall 15 cm (supplier-installed) | 11,000–14,000 | included | 11,000–14,000 | Online |
-| **Build subtotal** | | | **140,715–188,825** | |
+| **Build subtotal** | | | **139,145–187,255** | |
 | Openings, supplier-installed (see below) | 22,700–40,500 | included | 22,700–40,500 | Online |
-| **Total** | | | **≈ 163,415–229,325** | |
+| **Total** | | | **≈ 161,845–227,755** | |
 
 The earlier 29 Nov layout came to about ₱145k–200k. The corridor partition, room door and wet wall add about ₱29k–41k; the smaller walls, shorter front wall, narrower window and fewer tubes take back about ₱13k–17k.
 
-**Local prices used:** 2×2 tubular ₱600, 2×3 tubular ₱875, 4″ orange S1000 pipe ₱450, coring ₱800 per bore, plumber ₱1,600, rods ₱200 per box, primer ₱550.
+**Local prices used:** 2×2 tubular ₱605, 2×3 tubular ₱720 (store prices, 1 Dec), 4″ orange S1000 pipe ₱450, coring ₱800 per bore, plumber ₱1,600, rods ₱200 per box, primer ₱550.
 
 ### Phase 1: mason and welder
 
 | Item | Qty | Price (₱) | Source |
 |---|---|---|---|
-| 2×2 tubular, 1.5 mm × 6 m (studs at 61 cm) | 27 pcs | 16,200 | Local |
-| 2×3 tubular, 1.5 mm × 6 m (outside-wall plates, jambs, headers, window and aircon frame) | 11 pcs | 9,625 | Local |
+| 2×2 tubular, 1.5 mm × 6 m (studs at 61 cm) | 27 pcs | 16,335 | Local |
+| 2×3 tubular, 1.5 mm × 6 m (outside-wall plates, jambs, headers, window and aircon frame) | 11 pcs | 7,920 | Local |
 | Welder sundries: rods, discs, primer, angle bar, bolts into the half walls, delivery | lot | 6,450–7,600 | Online |
 | Mason: about 40 CHB (front wall 2.10 m, T&B side and street walls; the annex-side half wall to C6 is already there), wet-wall curb, cement, sand, gravel, 10 mm rebar stubs, tie-beam forms | lot | 3,500–5,100 | Online |
 
