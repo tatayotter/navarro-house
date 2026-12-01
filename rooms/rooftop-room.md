@@ -74,10 +74,11 @@ About 31 lengths of 2×2 and 11 lengths of 2×3 (6 m), down from 32 and 12: the 
 The first 3 walls (firewall C1–C4, annex side C4–C6 full height, outer side C1 to the T&B front post) are under way.
 
 - **Framing, bought 1 Dec (Local, ₱16,175 incl. ₱200 delivery):** 8 pcs 2×3 at ₱720, 13 pcs 2×2 at ₱605, angle bar, welding rod, discs, grinding stone, red primer. Rods, discs and stones also come from the stair job's leftovers, plus 1 spare 2×2.
-- **Still to buy for the framing:** 3 more pcs 2×2 (₱1,815) and 30 expansion bolts (the welder's count, about ₱1,350–2,100).
+- **Expansion bolts, bought 2 Dec (Local):** 30 pcs at ₱20 = ₱600 (estimate was ₱1,350–2,100).
+- **Still to buy for the framing:** 3 more pcs 2×2 (₱1,815).
 - **Welder:** ₱16,000 (Local) for framing and cladding the 3 walls, including priming, the stair-opening frame, flashings, sealant and using our rods and discs. ₱5,000 downpayment paid 1 Dec; balance ₱11,000.
 - **Cladding (quoted 1 Dec, Local, ₱16,049.80):** white 0.40 mm pre-painted steel in the supplier's ceiling-panel profile (chosen for the look; no light grey available), 1.08 m effective width, 31.71 m cut to length (₱380/m, ₱12,049.80); 20 bent flashings of 8 ft (₱3,700); delivery ₱300. No foam closure. Still to buy: tek screws and 3 tubes of PU sealant.
-- **3 walls in total:** about ₱54k–56k with labour, under the ₱57k–69k planned.
+- **3 walls in total:** about ₱53k–55k with labour, under the ₱57k–69k planned.
 
 ![Framing of the 3 outer walls, studs at 50 cm plus board-joint studs](rooftop-framing-3walls.png)
 
@@ -112,7 +113,7 @@ The earlier 29 Nov layout came to about ₱145k–200k. The corridor partition, 
 
 ### Phase 1: mason and welder
 
-**Bought 1 Dec (Local, ₱16,175 incl. ₱200 delivery):** 8 pcs 2×3, 13 pcs 2×2 (3 more to buy for the 50 cm layout), angle bar, 2 boxes of welding rod, 5 cutting discs, a grinding stone and a gallon of red metal primer, for the first 3 walls (firewall, annex side to C6, outer side). Still to buy: 3 pcs 2×2 and the expansion bolts; rods, discs and stones are left over from the stair job.
+**Bought 1 Dec (Local, ₱16,175 incl. ₱200 delivery):** 8 pcs 2×3, 13 pcs 2×2 (3 more to buy for the 50 cm layout), angle bar, 2 boxes of welding rod, 5 cutting discs, a grinding stone and a gallon of red metal primer, for the first 3 walls (firewall, annex side to C6, outer side). Still to buy: 3 pcs 2×2 (the 30 expansion bolts were bought 2 Dec, ₱600); rods, discs and stones are left over from the stair job.
 
 
 | Item | Qty | Price (₱) | Source |
