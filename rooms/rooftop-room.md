@@ -89,14 +89,14 @@ The earlier 29 Nov layout came to about ₱145k–200k. The corridor partition, 
 
 ### Phase 1: mason and welder
 
-**Bought 1 Dec (Local, receipt ₱15,370):** 8 pcs 2×3, 12 pcs 2×2, angle bar, 2 boxes of welding rod, 5 cutting discs, a grinding stone and a gallon of red metal primer, for the first 3 walls (firewall, annex side to C6, outer side). One more 2×2 is still needed for those walls, plus the expansion bolts.
+**Bought 1 Dec (Local, ₱15,975):** 8 pcs 2×3, 13 pcs 2×2, angle bar, 2 boxes of welding rod, 5 cutting discs, a grinding stone and a gallon of red metal primer, for the first 3 walls (firewall, annex side to C6, outer side). Only the expansion bolts are still to buy; rods, discs and stones are left over from the stair job.
 
 
 | Item | Qty | Price (₱) | Source |
 |---|---|---|---|
 | 2×2 tubular, 1.5 mm × 6 m (studs at 61 cm) | 27 pcs | 16,335 | Local |
 | 2×3 tubular, 1.5 mm × 6 m (outside-wall plates, jambs, headers, window and aircon frame) | 11 pcs | 7,920 | Local |
-| Welder sundries: rods, discs, primer, angle bar (₱2,350 bought 1 Dec), bolts into the half walls, delivery | lot | 4,800–6,500 | Mixed |
+| Welder sundries: rods, discs, primer, angle bar (bought 1 Dec), bolts into the half walls, delivery | lot | 4,800–6,500 | Mixed |
 | Mason: about 40 CHB (front wall 2.10 m, T&B side and street walls; the annex-side half wall to C6 is already there), wet-wall curb, cement, sand, gravel, 10 mm rebar stubs, tie-beam forms | lot | 3,500–5,100 | Online |
 
 ### Phase 1b: T&B rough-in
