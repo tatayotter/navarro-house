@@ -31,7 +31,7 @@ One note on that drawing: its caption says the T&B sticks out "0.30" onto the de
 - **Front wall:** on the 2nd-floor bedroom wall/beam line, **3.67 m from the firewall**, from the T&B side wall to the annex wall (2.10 m long), on 3 courses of CHB (0.60 m) with a small tie beam. The whole front is one straight wall; the roof runs on 2.18 m past it.
 - **Room proper:** 3.21 m wide (outer wall to the corridor partition) × 3.67 m, less the T&B wet wall, plus the back corner behind the stair opening. Floor **≈ 11.8 m²**.
 - **Side walls:** on the existing 1 m concrete half walls. The annex-side wall is **full height up to the roof for its whole length, from C4 to column C6** (Rowil, 30 Nov): framed and clad on the existing 1 m half wall, which already runs to C6. Past the 3.67 m line it closes the covered deck's annex side. The neighbour's and the annex's front half walls line up with C6.
-- **Wall build, from outside in:** light grey container-van style corrugated steel, insulation, painted Hardiflex. All on a welded steel frame of 2×2 and 2×3 tubes, studs at 50 cm plus a stud on every 1.22 m Hardiflex board joint, with no diagonal braces.
+- **Wall build, from outside in:** white container-van style corrugated steel, insulation, painted Hardiflex. All on a welded steel frame of 2×2 and 2×3 tubes, studs at 50 cm plus a stud on every 1.22 m Hardiflex board joint, with no diagonal braces.
 - **Inside (suggested):** queen bed with its head on the firewall in the outer corner, a side table, storage up to 2.10 m that runs into the back corner, a wardrobe on the outer wall (2.00 to 3.30 m from the firewall), and the desk under the window. That leaves about 1.50 m clear between the bed and the T&B wall.
 
 ### Corridor
@@ -49,7 +49,7 @@ One note on that drawing: its caption says the T&B sticks out "0.30" onto the de
 | Louvre band holding the window aircon | 0.90 × 0.40 | bottom 2.10 | Same black frame as the jalousie; the aircon blows out under the roof |
 | Corridor deck door, tanguile | 0.80 leaf, 0.90 rough | head 2.10 | Right beside the annex-side wall |
 
-Every head sits on one 2.10 line. The look: black aluminium frames, clear glass (no frosted glass anywhere), light grey steel on the room (Rowil, 30 Nov), a warm tanguile door, and the T&B box clad in light flat sheet so it reads as its own volume.
+Every head sits on one 2.10 line. The look: black aluminium frames, clear glass (no frosted glass anywhere), white steel on the room (Rowil, 1 Dec: no light grey available), a warm tanguile door, and the T&B box clad in light flat sheet so it reads as its own volume.
 
 ## Rooftop T&B
 
