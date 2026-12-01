@@ -89,7 +89,7 @@ The earlier 29 Nov layout came to about ₱145k–200k. The corridor partition, 
 
 ### Phase 1: mason and welder
 
-**Bought 1 Dec (Local, ₱15,975):** 8 pcs 2×3, 13 pcs 2×2, angle bar, 2 boxes of welding rod, 5 cutting discs, a grinding stone and a gallon of red metal primer, for the first 3 walls (firewall, annex side to C6, outer side). Only the expansion bolts are still to buy; rods, discs and stones are left over from the stair job.
+**Bought 1 Dec (Local, ₱16,175 incl. ₱200 delivery):** 8 pcs 2×3, 13 pcs 2×2, angle bar, 2 boxes of welding rod, 5 cutting discs, a grinding stone and a gallon of red metal primer, for the first 3 walls (firewall, annex side to C6, outer side). Only the expansion bolts are still to buy; rods, discs and stones are left over from the stair job.
 
 
 | Item | Qty | Price (₱) | Source |
