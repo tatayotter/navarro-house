@@ -69,6 +69,28 @@ About 31 lengths of 2×2 and 11 lengths of 2×3 (6 m), down from 32 and 12: the 
 
 ![Framing of the 3 outer walls, studs at 50 cm plus board-joint studs](rooftop-framing-3walls.png)
 
+## Outer walls: progress (1 Dec)
+
+The first 3 walls (firewall C1–C4, annex side C4–C6 full height, outer side C1 to the T&B front post) are under way.
+
+- **Framing, bought 1 Dec (Local, ₱16,175 incl. ₱200 delivery):** 8 pcs 2×3 at ₱720, 13 pcs 2×2 at ₱605, angle bar, welding rod, discs, grinding stone, red primer. Rods, discs and stones also come from the stair job's leftovers, plus 1 spare 2×2.
+- **Still to buy for the framing:** 3 more pcs 2×2 (₱1,815) and 30 expansion bolts (the welder's count, about ₱1,350–2,100).
+- **Welder:** ₱16,000 (Local) for framing and cladding the 3 walls, including priming, the stair-opening frame, flashings, sealant and using our rods and discs. ₱5,000 downpayment paid 1 Dec; balance ₱11,000.
+- **Cladding (quoted 1 Dec, Local, ₱16,049.80):** white 0.40 mm pre-painted steel in the supplier's ceiling-panel profile (chosen for the look; no light grey available), 1.08 m effective width, 31.71 m cut to length (₱380/m, ₱12,049.80); 20 bent flashings of 8 ft (₱3,700); delivery ₱300. No foam closure. Still to buy: tek screws and 3 tubes of PU sealant.
+- **3 walls in total:** about ₱54k–56k with labour, under the ₱57k–69k planned.
+
+![Framing of the 3 outer walls, studs at 50 cm plus board-joint studs](rooftop-framing-3walls.png)
+
+**Flashings (about 41.5 m, white 0.40 mm):** top closure under the roof, base drip on the half-wall top, outside corners at C1, C4 and the T&B front post, an end stop at C6, and jambs plus a drip head at the stair opening.
+
+![Flashing shapes, leg lengths and bend angles](rooftop-flashing-shapes.png)
+
+![Where each flashing goes on the 3 walls](rooftop-flashing-placement.png)
+
+![Side profile of the wall with the flashings](rooftop-wall-section.png)
+
+![Stair opening: head and jamb flashings](rooftop-stair-opening-flashings.png)
+
 ## Cost
 
 Labour is the house rule: 30–40% of materials, as a starting point for negotiating. Supplier-installed items (openings, partition, wet wall) get no labour markup.
