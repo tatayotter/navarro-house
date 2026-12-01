@@ -3,7 +3,7 @@ title: Rooftop room
 status: For checking
 cost: "₱165k–231k"
 price_source: mixed
-updated: 30 Nov 2026
+updated: 1 Dec 2026
 summary: "The closed room on the rooftop under the existing roof: front wall on the bedroom wall line 3.67 m from the firewall, a walled corridor from the open stair opening to the deck, and a 2.00 × 1.25 m T&B that sticks out onto the covered deck. Container-van style steel outside, insulation and painted Hardiflex inside, on a welded steel frame. Final layout, 29 Nov (late)."
 ---
 
@@ -30,6 +30,7 @@ One note on that drawing: its caption says the T&B sticks out "0.30" onto the de
 
 - **Front wall:** on the 2nd-floor bedroom wall/beam line, **3.67 m from the firewall**, from the T&B side wall to the annex wall (2.10 m long), on 3 courses of CHB (0.60 m) with a small tie beam. The whole front is one straight wall; the roof runs on 2.18 m past it.
 - **Room proper:** 3.21 m wide (outer wall to the corridor partition) × 3.67 m, less the T&B wet wall, plus the back corner behind the stair opening. Floor **≈ 11.8 m²**.
+- **Floor finish (decided 1 Dec):** glue-down **vinyl tiles** in the room and the corridor, to keep the weight on the slab low (about 2–3 kg/m², against 25–30 kg/m² for ceramic). Only the T&B gets ceramic. Skim-coat the slab smooth first; it keeps its fall, so no self-leveller. Lay only on a dry slab with the roof waterproofing sound.
 - **Side walls:** on the existing 1 m concrete half walls. The annex-side wall is **full height up to the roof for its whole length, from C4 to column C6** (Rowil, 30 Nov): framed and clad on the existing 1 m half wall, which already runs to C6. Past the 3.67 m line it closes the covered deck's annex side. The neighbour's and the annex's front half walls line up with C6.
 - **Wall build, from outside in:** light grey container-van style corrugated steel, insulation, painted Hardiflex. All on a welded steel frame of 2×2 and 2×3 tubes at 50 cm, with no diagonal braces.
 - **Inside (suggested):** queen bed with its head on the firewall in the outer corner, a side table, storage up to 2.10 m that runs into the back corner, a wardrobe on the outer wall (2.00 to 3.30 m from the firewall), and the desk under the window. That leaves about 1.50 m clear between the bed and the T&B wall.
@@ -116,7 +117,7 @@ The bedroom T&B cores B1–B3 and the small electrical bore E are on the plumbin
 | T&B door | 0.70 × 2.10 | 4,000–8,000 | Online |
 | Corridor deck door, tanguile, with jamb (carpentry) | 0.80 leaf, 0.90 rough | 8,000–15,000 | Online (get a Local quote) |
 
-**Not in this total:** T&B fixtures and tiles, floor tiles, the ceiling boards (the frame is in part 2; the boards go with the one ceiling crew), paint, the window aircon unit (about ₱18,000–26,000 for a 1 HP inverter, Online), wiring (electrical plan) and the bedroom T&B. There is no stair door any more. As a guide: room and corridor floor tiles about ₱13,700–23,800 (scaled from the 18 Nov estimate), T&B waterproofing, tiles and fixtures ₱29,650–58,900 (both Online).
+**Not in this total:** T&B fixtures and tiles, floor tiles, the ceiling boards (the frame is in part 2; the boards go with the one ceiling crew), paint, the window aircon unit (about ₱18,000–26,000 for a 1 HP inverter, Online), wiring (electrical plan) and the bedroom T&B. There is no stair door any more. As a guide: room and corridor floor in glue-down vinyl tiles, for example 75 Arko 457.2 mm tiles at ₱75 each = ₱5,625 (Local, 1 Dec), plus adhesive and a skim coat (work it out on the [floor and ceiling calculator](../house/floor-ceiling-calculator.html)); T&B waterproofing, tiles and fixtures ₱29,650–58,900 (both Online).
 
 ## Wiring (summary)
 
