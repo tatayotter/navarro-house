@@ -140,6 +140,7 @@ var ROOMS=[
  {id:'kit',name:'Kitchen and dining',on:false,L:'',W:'',fa:29.5,ca:23,edge:23.3,sk:12,doors:2,note:'Floor still includes the old stair and cabinets.'}
 ];
 var FP=[
+ {n:'Arko tile 457.2 × 457.2 mm grey, ₱75/pc (Local, 1 Dec)',w:45.72,l:45.72,box:1,price:75,per:'piece',waste:8,src:'local'},
  {n:'SPC plank 18 × 122 cm, box of 10',w:18,l:122,box:10,price:1650,per:'box',waste:8},
  {n:'Vinyl tile 30 × 30 cm (glue-down)',w:30,l:30,box:36,price:45,per:'piece',waste:8},
  {n:'Vinyl plank 15 × 91 cm, box of 16',w:15,l:91,box:16,price:1100,per:'box',waste:8},
@@ -242,7 +243,7 @@ function fill(){
 Object.keys(FMAP).forEach(function(id){$(id).addEventListener('input',function(){S.f[FMAP[id]]=$(id).value;if(id!=='fSrc'&&id!=='fPrice'&&id!=='fPer'&&id!=='fWaste'){S.f.preset=-1;$('fPreset').value=-1}calc()})});
 Object.keys(CMAP).forEach(function(id){$(id).addEventListener('input',function(){S.c[CMAP[id]]=$(id).value;if(id==='cW'||id==='cL'){S.c.preset=-1;$('cPreset').value=-1}calc()})});
 ['fSrc','fPer','cSrc'].forEach(function(id){$(id).addEventListener('change',function(){$(id).dispatchEvent(new Event('input'))})});
-$('fPreset').onchange=function(){var i=+this.value;S.f.preset=i;if(i>=0){var p=FP[i];S.f.w=p.w;S.f.l=p.l;S.f.box=p.box;S.f.price=p.price;S.f.per=p.per;S.f.waste=p.waste;S.f.src='online';fill()}calc()};
+$('fPreset').onchange=function(){var i=+this.value;S.f.preset=i;if(i>=0){var p=FP[i];S.f.w=p.w;S.f.l=p.l;S.f.box=p.box;S.f.price=p.price;S.f.per=p.per;S.f.waste=p.waste;S.f.src=p.src||'online';fill()}calc()};
 $('cPreset').onchange=function(){var i=+this.value;S.c.preset=i;if(i>=0){var p=CP[i];S.c.w=p.w;S.c.l=p.l;S.c.price=p.price;S.c.waste=p.waste;S.c.src='online';fill()}calc()};
 ['labLo','labHi','labQuote'].forEach(function(id){$(id).addEventListener('input',function(){S.lab[{labLo:'lo',labHi:'hi',labQuote:'q'}[id]]=$(id).value;calc()})});
 
