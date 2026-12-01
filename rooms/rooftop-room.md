@@ -91,6 +91,7 @@ The earlier 29 Nov layout came to about ₱145k–200k. The corridor partition, 
 
 **Bought 1 Dec (Local, receipt ₱15,370):** 8 pcs 2×3, 12 pcs 2×2, angle bar, 2 boxes of welding rod, 5 cutting discs, a grinding stone and a gallon of red metal primer, for the first 3 walls (firewall, annex side to C6, outer side). One more 2×2 is still needed for those walls, plus the expansion bolts.
 
+
 | Item | Qty | Price (₱) | Source |
 |---|---|---|---|
 | 2×2 tubular, 1.5 mm × 6 m (studs at 61 cm) | 27 pcs | 16,335 | Local |
