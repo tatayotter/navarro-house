@@ -1,0 +1,309 @@
+---
+title: Floor and ceiling calculator
+status: Tool
+cost: "Enter your own prices"
+price_source: mixed
+updated: 1 Dec 2026
+summary: "Pick the rooms, enter the tile or panel size and price, and get how many pieces to buy and what it costs, with wastage, extras and labour. Starts with the rooftop room; works for every room. Your entries are saved in this browser."
+---
+<style>
+.calc{--r:14px}
+.calc fieldset{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:14px 16px 16px;margin:0 0 14px;min-width:0}
+.calc legend{font-weight:600;padding:0 6px}
+.calc label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted);min-width:0}
+.calc input,.calc select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;width:100%;min-width:0}
+.calc input:focus,.calc select:focus{outline:2px solid var(--accent);outline-offset:0;border-color:transparent}
+.calc .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.calc .room{border-top:1px solid var(--line);padding:12px 0 4px}
+.calc .room:first-of-type{border-top:0;padding-top:4px}
+.calc .rh{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.calc .rh input[type=checkbox]{width:20px;height:20px;flex:none;accent-color:var(--accent)}
+.calc .rh input.nm{font-weight:600}
+.calc .note{font-size:13px;color:var(--muted);margin:6px 0 0}
+.calc .btn{font:inherit;font-size:14px;font-weight:600;border-radius:10px;padding:9px 14px;cursor:pointer;border:1px solid var(--accent);background:var(--accent);color:var(--card)}
+.calc .btn.ghost{background:transparent;color:var(--accent)}
+.calc .btn.x{border-color:var(--line);background:transparent;color:var(--muted);padding:6px 10px;font-size:13px}
+.calc .ex{display:grid;grid-template-columns:24px 1.6fr 1fr 1fr 1fr .9fr;gap:8px;align-items:end;padding:8px 0;border-top:1px solid var(--line)}
+.calc .ex:first-of-type{border-top:0}
+.calc .ex input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent);margin-bottom:10px}
+.calc .ex .bt{font-size:12px;color:var(--muted);grid-column:2/-1;margin-top:-4px}
+@media (max-width:640px){.calc .ex{grid-template-columns:24px 1fr 1fr}.calc .ex .nmw{grid-column:2/-1}.calc .ex .bt{grid-column:1/-1}}
+.calc .tag{font-size:11px;font-weight:600;padding:2px 8px;border-radius:6px;white-space:nowrap}
+.calc .t-local{color:var(--done);background:var(--done-bg)}
+.calc .t-online{color:var(--wait);background:var(--wait-bg)}
+.calc .res{position:sticky;top:0}
+.calc table{display:table;width:100%}
+.calc .tw table{border:0}
+.calc td.n,.calc th.n{text-align:right;white-space:nowrap}
+.calc tr.sub td{color:var(--muted);font-size:13px}
+.calc .warn{font-size:13px;color:var(--wait);background:var(--wait-bg);border-radius:10px;padding:8px 12px;margin:8px 0 0}
+.calc .big{margin:12px 0}
+</style>
+
+<div class="calc" id="calc">
+
+<p>Prices below start as <span class="tag t-online">Online</span> estimates. Type in the price from the shop and switch the tag to <span class="tag t-local">Local</span>. Areas come from the plans and are provisional until measured.</p>
+
+<h2>1. Rooms</h2>
+<fieldset>
+<legend>Tick the rooms to price</legend>
+<div id="rooms"></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+<button class="btn ghost" type="button" id="addRoom">+ Add a room</button>
+<button class="btn x" type="button" id="resetRooms">Reset rooms</button>
+</div>
+<p class="note">Type a length and width to fill the area and edges for you, or type the areas straight in for odd-shaped rooms. Skirting is the wall length that gets skirting (doors and open edges left out). Ceiling edge is the full edge where the ceiling meets the walls.</p>
+</fieldset>
+
+<h2>2. Floor</h2>
+<fieldset>
+<legend>Floor tile or plank</legend>
+<div class="g">
+<label>Quick pick<select id="fPreset"></select></label>
+<label>Width (cm)<input id="fW" type="number" inputmode="decimal" step="any" min="0"></label>
+<label>Length (cm)<input id="fL" type="number" inputmode="decimal" step="any" min="0"></label>
+<label>Pieces per box<input id="fBox" type="number" inputmode="numeric" step="1" min="1"></label>
+<label>Price (₱)<input id="fPrice" type="number" inputmode="decimal" step="any" min="0"></label>
+<label>Price is per<select id="fPer"><option value="box">box</option><option value="piece">piece</option></select></label>
+<label>Wastage (%)<input id="fWaste" type="number" inputmode="decimal" step="any" min="0"></label>
+<label>Price source<select id="fSrc"><option value="online">Online</option><option value="local">Local</option></select></label>
+</div>
+<p class="note" id="fInfo"></p>
+</fieldset>
+<fieldset>
+<legend>Floor extras</legend>
+<div id="fEx"></div>
+</fieldset>
+
+<h2>3. Ceiling</h2>
+<fieldset>
+<legend>Ceiling panel or board</legend>
+<div class="g">
+<label>Quick pick<select id="cPreset"></select></label>
+<label>Width (cm)<input id="cW" type="number" inputmode="decimal" step="any" min="0"></label>
+<label>Length (cm)<input id="cL" type="number" inputmode="decimal" step="any" min="0"></label>
+<label>Price per piece (₱)<input id="cPrice" type="number" inputmode="decimal" step="any" min="0"></label>
+<label>Wastage (%)<input id="cWaste" type="number" inputmode="decimal" step="any" min="0"></label>
+<label>Price source<select id="cSrc"><option value="online">Online</option><option value="local">Local</option></select></label>
+</div>
+<p class="note" id="cInfo"></p>
+</fieldset>
+<fieldset>
+<legend>Ceiling extras</legend>
+<div id="cEx"></div>
+</fieldset>
+
+<h2>4. Labour</h2>
+<fieldset>
+<legend>Labour as a share of materials</legend>
+<div class="g">
+<label>Low (%)<input id="labLo" type="number" inputmode="decimal" step="any" min="0"></label>
+<label>High (%)<input id="labHi" type="number" inputmode="decimal" step="any" min="0"></label>
+<label>Or a quoted labour price (₱)<input id="labQuote" type="number" inputmode="decimal" step="any" min="0" placeholder="leave empty"></label>
+</div>
+<p class="note">Budget labour at 30–40% of materials as a starting point for negotiating. If you get an actual labour quote, type it in and it replaces the range (tagged Local).</p>
+</fieldset>
+
+<h2>5. Result</h2>
+<div class="big" id="stats"></div>
+<div id="warn"></div>
+<h3>Pieces per room</h3>
+<div class="tw"><table id="perRoom"></table></div>
+<h3>Buy list</h3>
+<div class="tw"><table id="buy"></table></div>
+<p class="note">Pieces are counted on the total area of the ticked rooms, so buy them in one order from the same batch so the shade matches. The per-room counts are each rounded up, so they add up to a few more.</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
+<button class="btn" type="button" id="copy">Copy buy list</button>
+<button class="btn x" type="button" id="resetAll">Reset everything</button>
+<span class="note" id="copied" aria-live="polite"></span>
+</div>
+
+<h2>Where the room sizes come from</h2>
+<ul>
+<li><b>Rooftop room:</b> the final layout (29 Nov). 3.21 × 3.67 m less the T&amp;B wet wall, plus the back corner behind the stair opening: about 11.8 m². The T&amp;B is tiled, so it is not in here.</li>
+<li><b>Rooftop corridor:</b> 0.90 m clear × about 3.0 m, from the open stair opening to the deck door.</li>
+<li><b>Master bedroom:</b> 4.18 × 3.67 m (15.3 m²). The floor leaves out the new T&amp;B and its wet wall (about 3.0 m², tiled). The ceiling covers the whole room including the T&amp;B.</li>
+<li><b>Living room:</b> floor 19 m² and ceiling 22 m², measured 20 Nov. No skirting along the stair-void guardrail or the slider wall.</li>
+<li><b>Kitchen and dining:</b> the ground floor behind the car bay partition (4.43 × 7.24 m) less the T&amp;B. The ceiling also leaves out the stairwell, which is open to the 2nd floor. The floor still includes the old stair and the kitchen cabinets, so take those off once measured.</li>
+</ul>
+
+</div>
+
+<script>
+(function(){
+var KEY='navarro-floor-ceiling-calc-v1';
+var ROOMS=[
+ {id:'roof',name:'Rooftop room',on:true,L:'',W:'',fa:11.8,ca:11.8,edge:15.7,sk:14.9,doors:1,note:'Final layout 29 Nov. T&B not included (tiled).'},
+ {id:'corr',name:'Rooftop corridor',on:false,L:0.9,W:3.0,fa:2.7,ca:2.7,edge:7.8,sk:5.3,doors:3,note:'Stair opening, room door and deck door.'},
+ {id:'bed',name:'Master bedroom',on:false,L:'',W:'',fa:12.3,ca:15.3,edge:15.7,sk:14.2,doors:2,note:'Floor leaves out the new T&B; ceiling includes it.'},
+ {id:'liv',name:'Living room',on:false,L:'',W:'',fa:19,ca:22,edge:18.8,sk:10,doors:2,note:'Measured 20 Nov. No skirting at the guardrail or slider.'},
+ {id:'kit',name:'Kitchen and dining',on:false,L:'',W:'',fa:29.5,ca:23,edge:23.3,sk:12,doors:2,note:'Floor still includes the old stair and cabinets.'}
+];
+var FP=[
+ {n:'SPC plank 18 × 122 cm, box of 10',w:18,l:122,box:10,price:1650,per:'box',waste:8},
+ {n:'Vinyl tile 30 × 30 cm (glue-down)',w:30,l:30,box:36,price:45,per:'piece',waste:8},
+ {n:'Vinyl plank 15 × 91 cm, box of 16',w:15,l:91,box:16,price:1100,per:'box',waste:8},
+ {n:'Porcelain tile 60 × 60 cm, box of 4',w:60,l:60,box:4,price:720,per:'box',waste:10}
+];
+var CP=[
+ {n:'Decolite PVC 25 × 290 cm (White Oak)',w:25,l:290,price:236.25,waste:12},
+ {n:'Gypsum board 122 × 244 cm',w:122,l:244,price:480,waste:10},
+ {n:'Fibre-cement (Hardiflex) 122 × 244 cm',w:122,l:244,price:650,waste:10}
+];
+// basis: area | sk (skirting m) | edge (ceiling edge m) | joint (one joint line per room ≈ edge/4) | doors (count) | fa/ca by part
+var FEX=[
+ {on:true,n:'Self-leveller, 25 kg bag (about 3 mm)',b:'area',cov:5.2,u:'m² per bag',price:950,src:'online'},
+ {on:false,n:'Underlay foam roll',b:'area',cov:10,u:'m² per roll',price:600,src:'online'},
+ {on:false,n:'Vinyl adhesive, 4 L pail',b:'area',cov:15,u:'m² per pail',price:750,src:'online'},
+ {on:true,n:'Skirting, 2.4 m length',b:'sk',cov:2.4,u:'m per length',price:180,src:'online'},
+ {on:true,n:'Door edge trim (one per door)',b:'doors',cov:1,u:'per door',price:250,src:'online'}
+];
+var CEX=[
+ {on:true,n:'Metal furring, carrying channel, hangers',b:'area',cov:1,u:'per m²',price:340,src:'online'},
+ {on:true,n:'Wall angle trim, 2.9 m',b:'edge',cov:2.9,u:'m per length',price:120,src:'online'},
+ {on:true,n:'H-trim at the joint line, 2.9 m',b:'joint',cov:2.9,u:'m per length',price:150,src:'online'},
+ {on:true,n:'Screws, rivets, wire',b:'area',cov:1,u:'per m²',price:25,src:'online'}
+];
+var BASIS={area:'Area',sk:'Skirting length',edge:'Ceiling edge',joint:'Joint line (about ¼ of the edge)',doors:'Doors'};
+function clone(o){return JSON.parse(JSON.stringify(o))}
+function def(){var f=FP[0],c=CP[0];return {rooms:clone(ROOMS),f:{w:f.w,l:f.l,box:f.box,price:f.price,per:f.per,waste:f.waste,src:'online',preset:0},c:{w:c.w,l:c.l,price:c.price,waste:c.waste,src:'online',preset:0},fex:clone(FEX),cex:clone(CEX),lab:{lo:30,hi:40,q:''}}}
+var S;
+try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
+if(!S||!S.rooms)S=def();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function $(id){return document.getElementById(id)}
+function num(v){v=parseFloat(v);return isFinite(v)?v:0}
+function peso(v){return '₱'+Math.round(v).toLocaleString('en-PH')}
+function peso2(v){return '₱'+(Math.round(v*100)/100).toLocaleString('en-PH',{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2})}
+function fx(v,d){return (Math.round(v*Math.pow(10,d))/Math.pow(10,d)).toLocaleString('en-PH')}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function tag(s){return '<span class="tag t-'+(s==='local'?'local':'online')+'">'+(s==='local'?'Local':'Online')+'</span>'}
+
+function drawRooms(){
+ var h='';
+ S.rooms.forEach(function(r,i){
+  h+='<div class="room" data-i="'+i+'"><div class="rh"><input type="checkbox" data-k="on" '+(r.on?'checked':'')+' aria-label="Include '+esc(r.name)+'"><input class="nm" data-k="name" value="'+esc(r.name)+'" aria-label="Room name">'+(r.custom?'<button class="btn x" type="button" data-del="'+i+'">Remove</button>':'')+'</div>'+
+  '<div class="g">'+
+  '<label>Length (m)<input type="number" inputmode="decimal" step="any" min="0" data-k="L" value="'+r.L+'" placeholder="optional"></label>'+
+  '<label>Width (m)<input type="number" inputmode="decimal" step="any" min="0" data-k="W" value="'+r.W+'" placeholder="optional"></label>'+
+  '<label>Floor area (m²)<input type="number" inputmode="decimal" step="any" min="0" data-k="fa" value="'+r.fa+'"></label>'+
+  '<label>Ceiling area (m²)<input type="number" inputmode="decimal" step="any" min="0" data-k="ca" value="'+r.ca+'"></label>'+
+  '<label>Skirting (m)<input type="number" inputmode="decimal" step="any" min="0" data-k="sk" value="'+r.sk+'"></label>'+
+  '<label>Ceiling edge (m)<input type="number" inputmode="decimal" step="any" min="0" data-k="edge" value="'+r.edge+'"></label>'+
+  '<label>Doors<input type="number" inputmode="numeric" step="1" min="0" data-k="doors" value="'+r.doors+'"></label>'+
+  '</div>'+(r.note?'<p class="note">'+esc(r.note)+'</p>':'')+'</div>';
+ });
+ $('rooms').innerHTML=h;
+}
+$('rooms').addEventListener('input',function(e){
+ var t=e.target,k=t.getAttribute('data-k');if(!k)return;
+ var box=t.closest('.room'),r=S.rooms[+box.getAttribute('data-i')];
+ r[k]=t.type==='checkbox'?t.checked:(k==='name'?t.value:t.value);
+ if((k==='L'||k==='W')&&num(r.L)>0&&num(r.W)>0){
+  var a=Math.round(num(r.L)*num(r.W)*100)/100,p=Math.round(2*(num(r.L)+num(r.W))*100)/100;
+  r.fa=a;r.ca=a;r.edge=p;r.sk=Math.max(0,Math.round((p-0.8*num(r.doors))*100)/100);
+  ['fa','ca','edge','sk'].forEach(function(f){box.querySelector('[data-k='+f+']').value=r[f]});
+ }
+ if(k==='doors'&&num(r.L)>0&&num(r.W)>0){r.sk=Math.max(0,Math.round((2*(num(r.L)+num(r.W))-0.8*num(r.doors))*100)/100);box.querySelector('[data-k=sk]').value=r.sk}
+ calc();
+});
+$('rooms').addEventListener('change',function(e){if(e.target.type==='checkbox'){S.rooms[+e.target.closest('.room').getAttribute('data-i')].on=e.target.checked;calc()}});
+$('rooms').addEventListener('click',function(e){var d=e.target.getAttribute('data-del');if(d!==null){S.rooms.splice(+d,1);drawRooms();calc()}});
+$('addRoom').onclick=function(){S.rooms.push({id:'c'+Date.now(),name:'New room',on:true,L:'',W:'',fa:0,ca:0,edge:0,sk:0,doors:1,custom:true,note:''});drawRooms();calc();var all=$('rooms').querySelectorAll('.room');all[all.length-1].querySelector('[data-k=L]').focus()};
+$('resetRooms').onclick=function(){S.rooms=clone(ROOMS);drawRooms();calc()};
+$('resetAll').onclick=function(){S=def();init();calc()};
+
+function drawEx(id,list){
+ var h='';
+ list.forEach(function(x,i){
+  h+='<div class="ex" data-i="'+i+'"><input type="checkbox" data-k="on" '+(x.on?'checked':'')+' aria-label="Include">'+
+  '<label class="nmw">Item<input data-k="n" value="'+esc(x.n)+'"></label>'+
+  '<label>'+esc(x.u)+'<input type="number" inputmode="decimal" step="any" min="0" data-k="cov" value="'+x.cov+'"></label>'+
+  '<label>Price each (₱)<input type="number" inputmode="decimal" step="any" min="0" data-k="price" value="'+x.price+'"></label>'+
+  '<label>Source<select data-k="src"><option value="online"'+(x.src!=='local'?' selected':'')+'>Online</option><option value="local"'+(x.src==='local'?' selected':'')+'>Local</option></select></label>'+
+  '<label>Qty<input data-k="qty" readonly tabindex="-1" style="background:transparent;border-color:transparent;padding-left:0"></label>'+
+  '<div class="bt">Counted on: '+BASIS[x.b]+'</div></div>';
+ });
+ $(id).innerHTML=h;
+ $(id).oninput=$(id).onchange=function(e){var t=e.target,k=t.getAttribute('data-k');if(!k||k==='qty')return;var x=list[+t.closest('.ex').getAttribute('data-i')];x[k]=t.type==='checkbox'?t.checked:t.value;calc()};
+}
+
+function presets(){
+ $('fPreset').innerHTML=FP.map(function(p,i){return '<option value="'+i+'">'+esc(p.n)+'</option>'}).join('')+'<option value="-1">My own size</option>';
+ $('cPreset').innerHTML=CP.map(function(p,i){return '<option value="'+i+'">'+esc(p.n)+'</option>'}).join('')+'<option value="-1">My own size</option>';
+}
+var FMAP={fW:'w',fL:'l',fBox:'box',fPrice:'price',fPer:'per',fWaste:'waste',fSrc:'src'},CMAP={cW:'w',cL:'l',cPrice:'price',cWaste:'waste',cSrc:'src'};
+function fill(){
+ Object.keys(FMAP).forEach(function(id){$(id).value=S.f[FMAP[id]]});
+ Object.keys(CMAP).forEach(function(id){$(id).value=S.c[CMAP[id]]});
+ $('fPreset').value=S.f.preset;$('cPreset').value=S.c.preset;
+ $('labLo').value=S.lab.lo;$('labHi').value=S.lab.hi;$('labQuote').value=S.lab.q;
+}
+Object.keys(FMAP).forEach(function(id){$(id).addEventListener('input',function(){S.f[FMAP[id]]=$(id).value;if(id!=='fSrc'&&id!=='fPrice'&&id!=='fPer'&&id!=='fWaste'){S.f.preset=-1;$('fPreset').value=-1}calc()})});
+Object.keys(CMAP).forEach(function(id){$(id).addEventListener('input',function(){S.c[CMAP[id]]=$(id).value;if(id==='cW'||id==='cL'){S.c.preset=-1;$('cPreset').value=-1}calc()})});
+['fSrc','fPer','cSrc'].forEach(function(id){$(id).addEventListener('change',function(){$(id).dispatchEvent(new Event('input'))})});
+$('fPreset').onchange=function(){var i=+this.value;S.f.preset=i;if(i>=0){var p=FP[i];S.f.w=p.w;S.f.l=p.l;S.f.box=p.box;S.f.price=p.price;S.f.per=p.per;S.f.waste=p.waste;S.f.src='online';fill()}calc()};
+$('cPreset').onchange=function(){var i=+this.value;S.c.preset=i;if(i>=0){var p=CP[i];S.c.w=p.w;S.c.l=p.l;S.c.price=p.price;S.c.waste=p.waste;S.c.src='online';fill()}calc()};
+['labLo','labHi','labQuote'].forEach(function(id){$(id).addEventListener('input',function(){S.lab[{labLo:'lo',labHi:'hi',labQuote:'q'}[id]]=$(id).value;calc()})});
+
+var lastText='';
+function calc(){
+ save();
+ var rs=S.rooms.filter(function(r){return r.on});
+ var F=S.f,C=S.c;
+ var fpa=num(F.w)*num(F.l)/1e4, cpa=num(C.w)*num(C.l)/1e4;
+ var fw=1+num(F.waste)/100, cw=1+num(C.waste)/100, box=Math.max(1,Math.round(num(F.box))||1);
+ var tot={fa:0,ca:0,sk:0,edge:0,doors:0};
+ rs.forEach(function(r){tot.fa+=num(r.fa);tot.ca+=num(r.ca);tot.sk+=num(r.sk);tot.edge+=num(r.edge);tot.doors+=Math.round(num(r.doors))});
+ $('fInfo').textContent=fpa?('One piece covers '+fx(fpa,3)+' m²'+(F.per==='box'||box>1?', one box '+fx(fpa*box,2)+' m²':'')+(F.per==='box'&&fpa?'. That works out to '+peso2(num(F.price)/(fpa*box))+' per m².':F.per==='piece'?'. That works out to '+peso2(num(F.price)/fpa)+' per m².':'.')):'Enter the tile size.';
+ $('cInfo').textContent=cpa?('One piece covers '+fx(cpa,3)+' m². That works out to '+peso2(num(C.price)/cpa)+' per m².'):'Enter the panel size.';
+ // per room
+ var pr='<thead><tr><th>Room</th><th class="n">Floor m²</th><th class="n">Floor pcs</th><th class="n">Ceiling m²</th><th class="n">Ceiling pcs</th></tr></thead><tbody>';
+ rs.forEach(function(r){pr+='<tr><td>'+esc(r.name)+'</td><td class="n">'+fx(num(r.fa),2)+'</td><td class="n">'+(fpa&&num(r.fa)?Math.ceil(num(r.fa)*fw/fpa):'–')+'</td><td class="n">'+fx(num(r.ca),2)+'</td><td class="n">'+(cpa&&num(r.ca)?Math.ceil(num(r.ca)*cw/cpa):'–')+'</td></tr>'});
+ if(!rs.length)pr+='<tr><td colspan="5" class="muted">Tick at least one room above.</td></tr>';
+ pr+='</tbody>';$('perRoom').innerHTML=pr;
+ // buy list
+ var rows=[],matF=0,matC=0;
+ var fPcs=fpa&&tot.fa?Math.ceil(tot.fa*fw/fpa):0,fBoxes=Math.ceil(fPcs/box);
+ if(fPcs){var fq,fu,fc;if(F.per==='box'){fBoxes=Math.ceil(fPcs/box);fq=fBoxes+' boxes ('+(fBoxes*box)+' pcs)';fu=num(F.price);fc=fBoxes*fu}else{fq=fPcs+' pcs'+(box>1?' ('+fBoxes+' boxes)':'');fu=num(F.price);fc=fPcs*fu}
+  rows.push({g:'Floor',n:'Floor: '+fx(num(F.w),1)+' × '+fx(num(F.l),1)+' cm, '+fx(tot.fa,2)+' m² + '+fx(num(F.waste),1)+'% wastage',q:fq,u:fu+(F.per==='box'?' /box':' /pc'),c:fc,s:F.src});matF+=fc}
+ function exRows(list,g,area){list.forEach(function(x,i){
+  var q=0,inp=$(g==='Floor'?'fEx':'cEx').querySelectorAll('[data-k=qty]')[i];
+  var basis={area:area,sk:tot.sk,edge:tot.edge,joint:tot.edge/4,doors:tot.doors}[x.b];
+  if(x.on&&basis>0&&num(x.cov)>0)q=x.b==='doors'?Math.round(basis):Math.ceil(basis/num(x.cov)-1e-9);
+  if(inp)inp.value=x.on?(x.u.indexOf('per m²')===0?fx(q,0)+' m²':q):'–';
+  if(!x.on||!q)return;var c=q*num(x.price);
+  rows.push({g:g,n:x.n,q:(x.u==='per m²'?q+' m²':q),u:num(x.price)+(x.u==='per m²'?' /m²':''),c:c,s:x.src});if(g==='Floor')matF+=c;else matC+=c})}
+ exRows(S.fex,'Floor',tot.fa);
+ var cPcs=cpa&&tot.ca?Math.ceil(tot.ca*cw/cpa):0;
+ if(cPcs){var cc=cPcs*num(C.price);rows.push({g:'Ceiling',n:'Ceiling: '+fx(num(C.w),1)+' × '+fx(num(C.l),1)+' cm, '+fx(tot.ca,2)+' m² + '+fx(num(C.waste),1)+'% wastage',q:cPcs+' pcs',u:num(C.price)+' /pc',c:cc,s:C.src});matC+=cc}
+ exRows(S.cex,'Ceiling',tot.ca);
+ var mat=matF+matC,q=num(S.lab.q),lo,hi;
+ if(q>0){lo=hi=q}else{lo=mat*num(S.lab.lo)/100;hi=mat*num(S.lab.hi)/100}
+ var b='<thead><tr><th>Item</th><th class="n">Qty</th><th class="n">Each (₱)</th><th class="n">Amount</th><th>Source</th></tr></thead><tbody>';
+ var txt=['Floor and ceiling estimate: '+rs.map(function(r){return r.name}).join(', '),''];
+ var lastG='';
+ rows.forEach(function(r){if(r.g!==lastG){b+='<tr class="sub"><td colspan="5"><b>'+r.g+'</b></td></tr>';lastG=r.g}
+  b+='<tr><td>'+esc(r.n)+'</td><td class="n">'+r.q+'</td><td class="n">'+String(r.u).replace(/^([\d.]+)/,function(m){return fx(+m,2)})+'</td><td class="n">'+peso(r.c)+'</td><td>'+tag(r.s)+'</td></tr>';
+  txt.push(r.n+': '+r.q+' = '+peso(r.c)+' ('+(r.s==='local'?'Local':'Online')+')')});
+ if(!rows.length)b+='<tr><td colspan="5" class="muted">Nothing to buy yet: tick a room and enter sizes.</td></tr>';
+ b+='<tr class="tot"><td>Materials</td><td></td><td></td><td class="n">'+peso(mat)+'</td><td></td></tr>';
+ b+='<tr><td>Labour '+(q>0?'(quoted)':'('+fx(num(S.lab.lo),1)+'–'+fx(num(S.lab.hi),1)+'% of materials)')+'</td><td></td><td></td><td class="n">'+(q>0?peso(q):peso(lo)+'–'+peso(hi))+'</td><td>'+(q>0?tag('local'):'')+'</td></tr>';
+ b+='<tr class="tot"><td>Total</td><td></td><td></td><td class="n">'+(q>0?peso(mat+q):peso(mat+lo)+'–'+peso(mat+hi))+'</td><td></td></tr></tbody>';
+ $('buy').innerHTML=b;
+ txt.push('','Materials: '+peso(mat),'Labour: '+(q>0?peso(q)+' (quoted)':peso(lo)+'–'+peso(hi)+' ('+num(S.lab.lo)+'–'+num(S.lab.hi)+'% of materials)'),'Total: '+(q>0?peso(mat+q):peso(mat+lo)+'–'+peso(mat+hi)));
+ lastText=txt.join('\n');
+ function st(v,l){return '<div class="stat"><b>'+v+'</b><span>'+l+'</span></div>'}
+ $('stats').innerHTML=st(peso(matF),'Floor materials, '+fx(tot.fa,1)+' m²')+st(peso(matC),'Ceiling materials, '+fx(tot.ca,1)+' m²')+st(q>0?peso(q):peso(lo)+'–'+peso(hi),q>0?'Labour (quoted)':'Labour at '+num(S.lab.lo)+'–'+num(S.lab.hi)+'%')+st(q>0?peso(mat+q):peso(mat+lo)+'–'+peso(mat+hi),'Total');
+ var w=[];
+ if(S.c.preset===0&&num(C.price)===236.25)w.push('The ₱236.25 Decolite price was a sale that ran to 30 Nov 2026. The regular price is ₱315; check what the shop charges now.');
+ if(S.fex[0].on&&rs.some(function(r){return r.id==='roof'}))w.push('Rooftop room: the floor follows the roof slab\'s fall to the drain, so check whether a self-leveller is wanted there before buying it.');
+ if(F.per==='box'&&!(num(F.box)>0))w.push('Enter how many pieces come in a box.');
+ $('warn').innerHTML=w.map(function(t){return '<p class="warn">'+esc(t)+'</p>'}).join('');
+}
+$('copy').onclick=function(){var done=function(){$('copied').textContent='Copied.';setTimeout(function(){$('copied').textContent=''},2000)};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(lastText).then(done,function(){$('copied').textContent='Could not copy.'})}else{$('copied').textContent='Could not copy.'}};
+function init(){presets();drawRooms();drawEx('fEx',S.fex);drawEx('cEx',S.cex);fill()}
+init();calc();
+})();
+</script>
