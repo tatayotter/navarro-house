@@ -79,7 +79,7 @@ The first 3 walls (firewall C1–C4, annex side C4–C6 full height, outer side 
 - **Expansion bolts, bought 2 Dec (Local):** 30 pcs at ₱20 = ₱600 (estimate was ₱1,350–2,100).
 - **Still to buy for the framing:** 3 more pcs 2×2 (₱1,815).
 - **Welder:** ₱16,000 (Local) for framing and cladding the 3 walls, including priming, the stair-opening frame, flashings, sealant and using our rods and discs. ₱5,000 downpayment paid 1 Dec; balance ₱11,000.
-- **Cladding (quoted 1 Dec, Local, ₱16,049.80):** white 0.40 mm pre-painted steel in the supplier's ceiling-panel profile (chosen for the look; no light grey available), 1.08 m effective width, 31.71 m cut to length (₱380/m, ₱12,049.80); 20 bent flashings of 8 ft (₱3,700); delivery ₱300. No foam closure. Still to buy: tek screws and 3 tubes of PU sealant.
+- **Cladding and flashings: PAID 2 Dec (Local, ₱16,049.80), delivery Friday 4 Dec:** white 0.40 mm pre-painted steel in the supplier's ceiling-panel profile (chosen for the look; no light grey available), 1.08 m effective width, 31.71 m cut to length (₱380/m, ₱12,049.80); 20 bent flashings of 8 ft (₱3,700); delivery ₱300. No foam closure. Still to buy: tek screws and 3 tubes of PU sealant.
 - **3 walls in total:** about ₱53k–55k with labour, under the ₱57k–69k planned.
 
 ![Framing of the 3 outer walls, studs at 50 cm plus board-joint studs](rooftop-framing-3walls.png)
