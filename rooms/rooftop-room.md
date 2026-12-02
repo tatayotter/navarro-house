@@ -54,6 +54,8 @@ Every head sits on one 2.10 line. The look: black aluminium frames, clear glass 
 
 ## Rooftop T&B
 
+![Rooftop T&B plan with measurements, 2.00 × 1.25 inside](rooftop-tb-plan.png)
+
 - **Size and spot:** 2.00 × 1.25 m inside, in the outer corner, 3.55 to 4.80 m from the firewall. It sticks out 1.13 m past the room front onto the covered deck.
 - **Wet wall:** 15 cm thick on its back side (3.40–3.55 m): two rows of 2×2 steel, Hardiflex on the room side, 9 mm fibre-cement, waterproofing and tiles on the T&B side, on a 10 cm concrete curb, with an access panel on the room side behind the lavatory. It holds every water, drain and vent pipe.
 - **Fixtures, one row on the wet wall facing the street:** faucet (about 1.0–1.1 m; shower head about 2.0 m; optional pail tap 0.6 m) with a wall-side linear drain, then a rear-outlet WC (centre 1.15 m from the outer wall), then the lavatory at the door end. Open shower strip 0.75 m along the outer wall, no glass screen.
