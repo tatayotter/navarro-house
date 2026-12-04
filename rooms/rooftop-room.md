@@ -75,6 +75,8 @@ About 31 lengths of 2×2 and 11 lengths of 2×3 (6 m), down from 32 and 12: the 
 
 The first 3 walls (firewall C1–C4, annex side C4–C6 full height, outer side C1 to the T&B front post) are under way.
 
+- **4 Dec:** the welder is putting up the stud framing on the annex-side wall: studs and girts on the 1 m half wall, plumbed with a level. Cladding sheets and flashings (paid 2 Dec) arrive today.
+
 - **Framing, bought 1 Dec (Local, ₱16,175 incl. ₱200 delivery):** 8 pcs 2×3 at ₱720, 13 pcs 2×2 at ₱605, angle bar, welding rod, discs, grinding stone, red primer. Rods, discs and stones also come from the stair job's leftovers, plus 1 spare 2×2.
 - **Expansion bolts, bought 2 Dec (Local):** 30 pcs at ₱20 = ₱600 (estimate was ₱1,350–2,100).
 - **Still to buy for the framing:** 3 more pcs 2×2 (₱1,815).

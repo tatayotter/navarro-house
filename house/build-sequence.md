@@ -12,7 +12,7 @@ summary: The order of the whole renovation, from the steel stair to the last fix
 | | Step | What to do now |
 |---|---|---|
 | ✅ **Done** | **Phase 1 stair: finished and paid in full (1 Dec)** | The slab over the stair was **not cut** (the neighbour did not allow it), so headroom over step 3 stays about 182 cm: pad the slab edge and paint it a bright colour. |
-| 👉 **Now** | **2.6 Rooftop outer walls: framing and white cladding (started 1 Dec)** | Framing bought, welder hired (₱16,000, ₱5,000 paid), cladding and flashings paid ₱16,049.80, delivery Fri 4 Dec. 30 bolts bought 2 Dec (₱600). Still to buy: 3 pcs 2×2. Details on the [rooftop room page](../rooms/rooftop-room.html). |
+| 👉 **Now** | **2.6 Rooftop outer walls: framing and white cladding (started 1 Dec)** | **4 Dec: stud framing going up on the annex-side wall** (studs, girts, plumbed with a level). Framing bought, welder hired (₱16,000, ₱5,000 paid), cladding and flashings paid ₱16,049.80, delivery Fri 4 Dec. 30 bolts bought 2 Dec (₱600). Still to buy: 3 pcs 2×2. Details on the [rooftop room page](../rooms/rooftop-room.html). |
 | ⏭ **Next up** | 1.6a Rooftop stair opening, 1.8 guard rails, 1.9 door steps | Cut the open stair opening at the stair's left turn, rail the open edges, then the 2 steps up to deck level. |
 | 📏 **Do anytime now** | Open items below | Rooftop measurements, local quotes, electrician's check. They unlock Phases 2 to 4. |
 
